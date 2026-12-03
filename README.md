@@ -56,6 +56,6 @@ To rebuild the [supplement](Supplement/Supplement.tex), run `--stage typeset` wi
 
 ## Experimental record
 
-The [baseline package](Reproducibility/baseline) preserves the historical and extension experiments and their original documentation, which covers 2,424 flights. The [follow-up protocol](Reproducibility/evidence/followup/protocol.json), [failed diagnostic](Reproducibility/evidence/followup/LF-R02-E01/incident.md) and [channel audit](Reproducibility/evidence/followup/channel-audit/report.md) document the later experiments. Run `--stage sources` to check the registered follow-up inputs using the checkout alone.
+The [baseline package](Reproducibility/baseline) preserves the historical and extension experiments and their original documentation, which covers 2,424 flights. The [follow-up protocol](Reproducibility/evidence/followup/protocol.json), [failed diagnostic](Reproducibility/evidence/followup/LF-R02-E01/incident.md) and [channel audit](Reproducibility/evidence/followup/channel-audit/report.md) document the later experiments. The original Chinese reports include paths from the study workstation. Use the [raw-trajectory instructions](#recalculate-from-raw-trajectories) to rerun the analysis. To check the registered follow-up inputs from the repository root, run `& $studyPython .\Reproducibility\reproduce.py --stage sources`.
 
 Third-party components carry their [original licenses](Reproducibility/baseline/provenance/SOURCES_AND_LICENSES.md). The authors have not assigned a public reuse license to their original code or data.

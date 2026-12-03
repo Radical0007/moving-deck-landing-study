@@ -21,8 +21,8 @@ import extension_figures
 def historical_interaction():
     """Draw S2 with the paper's cohort names and slowdown notation."""
     save = original.save
-    titles = {"Primary cohort (C1)": "Historical cohort C1",
-              "Replication cohort (C2)": "Historical cohort C2"}
+    titles = {"Primary cohort (C1)": "Exploratory cohort C1 (E2a)",
+              "Replication cohort (C2)": "Exploratory cohort C2 (E2b)"}
 
     def save_with_paper_labels(fig, index):
         for label in fig.texts:

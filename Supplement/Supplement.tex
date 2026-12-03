@@ -2,13 +2,14 @@
 \usepackage[T1]{fontenc}\usepackage{tgpagella,amsmath,amssymb,booktabs,tabularx,array,graphicx,xcolor,enumitem,fancyhdr}
 \usepackage[top=20mm,bottom=21mm,left=21mm,right=21mm,headheight=13pt]{geometry}
 \usepackage[hidelinks,pdfauthor={Yi Jiang, Boling Wang, and Yanan Luo},pdftitle={Supplementary material: Forecast Accuracy, Reference-Channel Sensitivity, and Endpoint Divergence in Moving-Deck Quadrotor Landing under Intermittent Observations}]{hyperref}
-\setlength{\parindent}{0pt}\setlength{\parskip}{4.7pt}\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.16}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4.3pt}\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.14}
 \pagestyle{fancy}\fancyhf{}\lhead{\small Moving-deck landing}\rhead{\small Supplementary material}\cfoot{\small S\thepage}
 \newcommand{\sect}[1]{\section*{#1}}\newcommand{\sub}[1]{\subsection*{#1}}
 \newcommand{\ca}{\mathcal P_{\rm CA}}\newcommand{\cv}{\mathcal P_{\rm CV}}\newcommand{\pk}{\mathcal P_{\rm K}}
 \begin{document}
 \sect{S1. Physical system and information available}
 {\raggedright\large\emph{Forecast Accuracy, Reference-Channel Sensitivity, and Endpoint Divergence in Moving-Deck Quadrotor Landing under Intermittent Observations}\par}
+{\raggedright\small Yi Jiang, Boling Wang$^{*}$, and Yanan Luo --- School of Computer and Information Security, University of Emergency Management, Beijing 101601, China\par}
 \sub{Manuscript study ID crosswalk}
 Tables, figures, and CSV files in this supplement retain the original archived run IDs for exact traceability to the \texttt{data-v1} repository. Manuscript study IDs map as: \textbf{E1a}~=~\texttt{A1}, \textbf{E1b}~=~\texttt{A2}, \textbf{E1c}~=~\texttt{B0/B1}, \textbf{E2a}~=~\texttt{C1}, \textbf{E2b}~=~\texttt{C2}, \textbf{E2c}~=~\texttt{C3} (40-scenario validation), \textbf{E3}~=~\texttt{R02} (offline outcome breakdown: \texttt{R03}), \textbf{E4}~=~six sensitivity sweeps (\texttt{S1}--\texttt{S6} in CSVs; offline deadline rescoring: \texttt{R01}), and \textbf{E5}~=~\texttt{D}. Manuscript forecast losses $\mathcal{L}_{\mathrm{path}}$ and $\mathcal{L}_{\mathrm{fix}}$ correspond to $\mathcal{L}_{\mathrm{A}}$ and $\mathcal{L}_{\mathrm{D}}$ in archived tables.
 
@@ -24,8 +25,8 @@ Offline scorer & Saved physical deck/vehicle states, contact geometry, support, 
 \sub{Plant, actuator and estimator parameters}
 \begin{tabularx}{\textwidth}{@{}p{31mm}X@{}}\toprule
 Component & Values and implementation \\ \midrule
-Vehicle and drive & Mass 0.027 kg, inertia diagonal $(1.4,1.4,2.17)\,10^{-5}$ kg\,m$^2$. The URDF collision cylinder has radius 0.06 m and height 0.025 m. A 50 N prismatic drive moves a 2.0 kg, $0.50\times0.50\times0.05$ m box. Top height is 0.25 m.\\
-Material and thrust & Deck and vehicle lateral friction 0.8 and 0.5, restitution 0. Applied RPM lies in $[0,21702.64]$. Lift and yaw reaction coefficients are $3.16\,10^{-10}$ N/RPM$^2$ and $7.94\,10^{-12}$ N\,m/RPM$^2$. Forces update each physics step.\\
+Vehicle and drive & Mass 0.027 kg, inertia diagonal $(1.4,1.4,2.17)\times 10^{-5}$ kg\,m$^2$. The URDF collision cylinder has radius 0.06 m and height 0.025 m. A 50 N prismatic drive moves a 2.0 kg, $0.50\times0.50\times0.05$ m box. Top height is 0.25 m.\\
+Material and thrust & Deck and vehicle lateral friction 0.8 and 0.5, restitution 0. Applied RPM lies in $[0,21702.64]$. Lift and yaw reaction coefficients are $3.16\times 10^{-10}$ N/RPM$^2$ and $7.94\times 10^{-12}$ N\,m/RPM$^2$. Forces update each physics step.\\
 Estimator prior & Positions initialize at the first observation, other coordinates at zero. All six models start with weight $1/6$. Covariances per axis are diagonal: CV $(R,0.25)$, CA/Singer $(R,0.25,1)$, periodic $(R,0.25,0.25,0.25)$. $R=0.015^2$ m$^2$.\\
 Process noise & CV velocity diffusion is 0.5 m$^2$/s$^3$. CA acceleration diffusions are 0.1, 1 and 10 m$^2$/s$^5$. Singer acceleration diffusion is 0.5 m$^2$/s$^5$ with 1 s correlation time. Periodic drift/velocity-quadrature diffusions are 0.05, 0.02, 0.02 m$^2$/s$^3$ at fixed 0.250 Hz.\\
 Numerical steps & Gaussian log-likelihoods combine the two axes, log-sum-exp normalizes the weights, and the measurement update uses Joseph form. The mixture includes within-model and between-model covariance.\\ \bottomrule
@@ -33,7 +34,7 @@ Numerical steps & Gaussian log-likelihoods combine the two axes, log-sum-exp nor
 
 The pinned engine reported 50 solver iterations, 0 additional substeps, one non-contact inner iteration, gravity $-9.8$ m/s$^2$ and a fixed $1/240$ s step. These values were queried in a freshly initialized copy of the archived world. Contact ERP and solver residual tolerances were not logged per flight.
 
-\clearpage\sect{S1. Control and endpoint implementation}
+\clearpage\sect{S1 (continued). Control and endpoint implementation}
 \sub{One physics tick}
 At tick $k$ the available state is $x_k$. Every tenth tick consumes its scheduled noise index. A released measurement updates the estimator and fit history. A withheld observation advances filter time and leaves its measurement update empty. Before first contact, every twentieth tick computes the 12-node horizontal reference and the SLSQP command from $x_k$, then evaluates the supervisor. Every fifth tick the PID reads the horizontal one-step target, the interpolated vertical reference and the feedforward force $m[u_x,u_y,0]$. The held RPMs and rail command advance the world to $x_{k+1}$, where contact is first tested.
 \sub{Supervisor pseudocode at a 12 Hz update}
@@ -68,9 +69,9 @@ Sensitivity & 20 & 960 & 944 & 944 & 411 \\
 
 Exposure means an available fit was used at least once under the assigned post-branch policy. For A1 the distinct archived indicator of an altered first forecast is supplied separately. \texttt{allocation\_exposure.csv} resolves these counts by regime, schedule and method, and marks the reused C2 rows for a full D comparison.
 \sub{Matching and internal-state reconstruction}
-Vehicle and deck states through $k_B$ (inclusive), applied commands before $k_B$, released observations, potential noise, prior outer updates, gate/dwell and regression traces were compared elementwise, with matching NaNs at matching locations. Post-intervention controls were excluded. A1/A2 also supply the original estimator, PID, MPC and supervisor digests. Historical B/C have additional optimizer snapshots. For B, C, D and the sensitivity settings, one representative per block was replayed from the identical archived filter, optimization and PID inputs. The six component states and covariances, weights, shifted warm start, previous control and PID integrals were reconstructed and hashed. All other arms were linked by exact recorded input histories. 752 recorded blocks and 520 reconstructed blocks were checked. Maximum absolute discrepancies in the stored estimator diagnostics, optimization outputs and RPM requests were all zero. Raw comparison counts, tolerances and internal hashes accompany the tables.
+Vehicle and deck states through $k_B$ (inclusive), applied commands before $k_B$, released observations, potential noise, prior outer updates, gate/dwell and regression traces were compared elementwise, with matching NaNs at matching locations. Post-intervention controls were excluded. A1/A2 also supply the original estimator, PID, MPC and supervisor digests. Exploratory cohorts B and C have additional optimizer snapshots. For B, C, D and the sensitivity settings, one representative per block was replayed from the identical archived filter, optimization and PID inputs. The six component states and covariances, weights, shifted warm start, previous control and PID integrals were reconstructed and hashed. All other arms were linked by exact recorded input histories. 752 recorded blocks and 520 reconstructed blocks were checked. Maximum absolute discrepancies in the stored estimator diagnostics, optimization outputs and RPM requests were all zero. Raw comparison counts, tolerances and internal hashes accompany the tables.
 
-\sub{Local freeze and historical decisions}
+\sub{Local freeze and prior protocol decisions}
 The extension fixed the first 20 sensitivity IDs before execution. The only primary rule was a positive lower endpoint of the two-sided interval for C3 $\Delta$. Neither an external registration nor a prospective power calculation is documented. All original decision codes, conditions and outcomes are supplied in the protocol inventory and gate CSVs. A1 and A2 missed their task-increment gates. The developmental B0 passed its own gates. B1 missed its joint confirmation, C1 did not meet its composite reversal/exit criterion, and the C2/D diagnostic did not distinguish decisive repair from persistence. These earlier rules remain attached to the corresponding cohorts.
 \par The local plan was sealed at 2026-11-30 02:42:48.630029 UTC. The run receipt began at 02:43:06.766423 UTC. Plan SHA-256 is \texttt{a071a6b3632cbd6d189d83cc2ea6b16c}\allowbreak\texttt{8f6ebe04302b016b4a2fbfbc38710ac8}. Verified per-flight starts and recorded elapsed times accompany the supplement.
 \clearpage\sect{S3. Forecast estimands and coverage}
@@ -100,7 +101,7 @@ Feasible contact & CA & 459/480 & 79/80 & 0.01817 & 0.06701 & 0.03801 \\
 Each row pair above represents 40 scorable scenarios. An available-target row permits future physical state after touchdown, provided the fit was issued at a real update. The branch-only analysis uses the first shared fit in each block. A complete-window row (horizon code 0 in the CSV) requires every one of the 12 nodes. For that summary we weight the last node twice and divide by 13. The reported component errors are mean vector norms. The controller-weighted preview-error score at a single node is $4e_p^2+2e_v^2$, averaged with the same weights. All individual nodes, both source policies and both motion regimes are supplied for the reference and all six sensitivities.
 \sub{Exclusion accounting}
 A common realized A landmark requires a fork, a target before contact, a target within the horizon and a stored forecast for all compared arms. The assigned forecast includes the prescribed fallback when used. A competing arm's absence is a distinct reason. D preserves the original shadow evaluator's reason code. For C3/S the first applicable reason is no branch, no issued update, unavailable fit, target past the mask's deadline, then competing first contact. An issued update must have a saved future state for each eligible target. Coverage reports all mutually exclusive counts and the number of retained schedules and scenarios per condition.
-Historical A and D node-level scores are tabulated separately for the same 12 horizons. In D, complete-window tracking-weighted errors on the transition CA source were 0.04642 for CA, 0.08742 for CV and 0.00097 for the command-aware operator. The archived three-horizon forecasts were also checked directly against the raw future deck states.
+Baseline A and D node-level scores are tabulated separately for the same 12 horizons. In D, complete-window tracking-weighted errors on the transition CA source were 0.04642 for CA, 0.08742 for CV and 0.00097 for the command-aware operator. The archived three-horizon forecasts were also checked directly against the raw future deck states.
 \clearpage\sect{S4. Recovery, support and numerical control}
 Conditional quantities include the number of flights in which the relevant event occurred. Recovery duration accumulates all held recovery intervals from launch to first contact or the mission cutoff. A negative contact headroom means that even an uninterrupted 120-state support run could not finish before the deadline.
 \sub{C3 distributions}
@@ -112,7 +113,7 @@ Exits per flight & 1 [1, 2] & 1 [1, 2] & 2 [1, 2] & 1 [1, 2] \\
 Time in recovery (s) & 3.21 [1.25, 5] & 3.54 [1.5, 5.44] & 3.42 [1.48, 5.19] & 3.25 [1.25, 5.17] \\
 Qualified contact (s) & 10.81 [10.4, 11.41] & 10.66 [9.9, 11.49] & 10.89 [10.4, 11.39] & 10.81 [10.4, 11.4] \\
 Completion (s) & 11.15 [10.72, 11.51] & 11.05 [10.26, 11.3] & 11.14 [10.8, 11.63] & 11.15 [10.55, 11.65] \\
-Contact headroom (s) & 0.54 [-0.06, 0.95] & 0.69 [-0.14, 1.45] & 0.46 [-0.04, 0.95] & 0.54 [-0.05, 0.95] \\
+Contact headroom (s) & 0.54 [$-$0.06, 0.95] & 0.69 [$-$0.14, 1.45] & 0.46 [$-$0.04, 0.95] & 0.54 [$-$0.05, 0.95] \\
 Time after completion (s) & 0.85 [0.49, 1.28] & 0.95 [0.7, 1.74] & 0.86 [0.37, 1.2] & 0.85 [0.35, 1.45] \\
 \bottomrule\end{tabular*}\end{center}
 
@@ -136,9 +137,9 @@ Trans. CV & 10689 & 0 & 0 & 1.289 & $7.02\times10^{-9}$ \\
 The simulation host was an Intel Core i5-14600KF with one BLAS thread per process. The 12 Hz MPC clock is a scheduler setting. Host solver times do not establish a full onboard sensing-to-control deadline. Upstream CF2X assets and control code are pinned at commit \texttt{781e4340fd1a83d643ae8f874b9ec0172d0a99d3}. The local feedforward, rail, sensing, estimator, supervisor, operator selection, endpoint and archive adapters are identified in the reproduction source manifest.
 \sub{Mechanism and selection}
 The 378 F2 flights had 809 exits. Position alone accounted for 629 events, speed alone 170 and position plus speed 10. None included age. Repeated exits within a flight are descriptive. No outage-free arm was assigned. The five D opportunities were selected on conventional-arm outcomes and improvement in the fixed-input prediction. Three completed with the privileged preview. Two remained incomplete. These selected counts do not estimate a population repair probability.
-\clearpage\sect{S5. Historical controls and factorial comparisons}
+\clearpage\sect{S5. Exploratory control traces and factorial comparisons}
 \includegraphics[width=\linewidth]{figures/figS1_control.pdf}
-\textbf{Figure S1.} Longitudinal acceleration command and position margin from aligned historical C2/D records. The panels show S-04 under LL and EE and S-09 under EE. Curves terminate at the last available control update. The horizontal red line marks the position-margin gate. These cases illustrate both repair and persistence.
+\textbf{Figure S1.} Longitudinal acceleration command and position margin from aligned C2/D records. The panels show S-04 under LL and EE and S-09 under EE. Curves terminate at the last available control update. The horizontal red line marks the position-margin gate. These cases illustrate both repair and persistence.
 \vspace{5mm}
 
 \includegraphics[width=\linewidth]{figures/figS2_historical_interaction.pdf}
