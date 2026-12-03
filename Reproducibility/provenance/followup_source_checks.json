@@ -1,0 +1,73 @@
+{
+  "seals": [
+    {
+      "seal": "freeze.json",
+      "utc": "2026-11-30T04:51:51.561258+00:00",
+      "sha256": "e3cd79f774536dc4fb2b6f2740c9ed93dad592cc28387f94ce84d5edcb83ada2",
+      "checked_pins": 8,
+      "omitted_administrative_pins": [
+        "web/LF_DECISION_001.txt"
+      ]
+    },
+    {
+      "seal": "LF-R02-E01/execution_freeze.json",
+      "utc": "2026-11-30T05:12:05.618224+00:00",
+      "sha256": "781d6b75851b80645cb925bdf994753c98a7d9279db08d1eecbb843d4faec697",
+      "checked_pins": 43,
+      "omitted_administrative_pins": [
+        "../web/LF_DECISION_002.txt"
+      ]
+    },
+    {
+      "seal": "channel-audit/audit_freeze.json",
+      "utc": "2026-11-30T05:30:38.407746+00:00",
+      "sha256": "29fee268bed88dc6f77a10611556db6711da81a14c631de0567d1fe81074a61d",
+      "checked_pins": 16,
+      "omitted_administrative_pins": [
+        "../web/LF_DECISION_003.txt"
+      ]
+    },
+    {
+      "seal": "cross-cohort/freeze.json",
+      "utc": "2026-11-30T05:46:37.929575+00:00",
+      "sha256": "e2443bebba3c0b4052c8a612d11be1a2cad8d8ecb886e394a27361a69fa9d2f5",
+      "checked_pins": 19,
+      "omitted_administrative_pins": [
+        "../web/LF_DECISION_004.txt"
+      ]
+    }
+  ],
+  "additional_cross_checks": 4,
+  "delivered_index_entries": 81,
+  "original_index_entries": 109,
+  "omitted_administrative_entries": [
+    "AUTHORIZATION.md",
+    "decision.json",
+    "evidence_index.md",
+    "jobs.jsonl",
+    "resources.jsonl",
+    "STATE.md",
+    "web/binding.json",
+    "web/LF_DECISION_001.txt",
+    "web/LF_DECISION_002.txt",
+    "web/LF_DECISION_003.txt",
+    "web/LF_DECISION_004.txt",
+    "web/LF_DECISION_005.txt",
+    "web/previous_DEC131.txt",
+    "web/R02_A01_decision_receipt.json",
+    "web/R02_A01_report.txt",
+    "web/R02_A01_report_receipt.json",
+    "web/R02_decision_receipt.json",
+    "web/R02_report.txt",
+    "web/R02_report_receipt.json",
+    "web/R03_decision_receipt.json",
+    "web/R03_report.txt",
+    "web/R03_report_receipt.json",
+    "web/result_decision_receipt.json",
+    "web/result_receipt.json",
+    "web/result_report.txt",
+    "web/start_decision_receipt.json",
+    "web/start_receipt.json",
+    "web/start_report.txt"
+  ]
+}

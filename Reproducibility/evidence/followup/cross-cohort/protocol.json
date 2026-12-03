@@ -1,0 +1,653 @@
+{
+  "campaign": "LANDING_FOLLOWUP_20261130",
+  "decision_id": "LF_DECISION_004",
+  "previous_decision_id": "LF_DECISION_003",
+  "in_reply_to_report_id": "LANDING_FOLLOWUP_R02_A01_REPORT_001",
+  "work_unit_id": "LF-R03-A01",
+  "action": "CLOSE_VELOCITY_DOMINANCE_AND_AUTHORIZE_FIXED_CONTACT_DEADLINE_CROSS_COHORT_ATTRIBUTION",
+  "campaign_status": "ACTIVE_BOUNDED_FINAL_TIMING_MECHANISM_DIAGNOSTIC",
+  "scientific_dispatch": "LF_R03_READ_ONLY",
+  "decision_status": "CONDITIONAL_AUTHORIZED_READ_ONLY",
+  "R02_final_adjudication": {
+    "accepted": true,
+    "technical_audit_recovery": "PASS",
+    "scientific_status": "ORIGINAL_MOTION_PREVIEW_EFFECT_INSUFFICIENT_FOR_CHANNEL_ATTRIBUTION",
+    "binding_original_execution_SHA256": "781d6b75851b80645cb925bdf994753c98a7d9279db08d1eecbb843d4faec697",
+    "binding_corrected_audit_SHA256": "29fee268bed88dc6f77a10611556db6711da81a14c631de0567d1fe81074a61d",
+    "gates": {
+      "G0": "PASS",
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "FAIL",
+      "G5": "FAIL",
+      "G6": "FAIL",
+      "G7": "PASS"
+    },
+    "accepted_integrity": {
+      "native_tasks": 320,
+      "independent_base_scenarios": 20,
+      "matched_eight_arm_blocks": 40,
+      "verified_common_prefixes": "40/40",
+      "independent_scores_matching_native": "320/320",
+      "outer_control_records": 42336,
+      "consumed_preview_node_checks": 508032,
+      "unknown_preview_states": 0,
+      "maximum_reported_preview_reconstruction_error": 0,
+      "severe_events": 0,
+      "new_physics_during_audit": 0,
+      "new_fitting_during_audit": 0
+    },
+    "technical_ruling": "接受原审计错误已经得到源精确处理。恢复前合法H与真实基线回退能够被正确区分。原物理登记退出1永久保留，新只读审计不增加物理样本。",
+    "original_archive_limitation": "320份NPZ具有原冻结哈希绑定；部分JSON只有本轮现时指纹，不得宣称这些JSON均具有独立的历史逐文件哈希证明。"
+  },
+  "independent_arithmetic_verification": {
+    "performed": true,
+    "input": "本报告内联的20个基础身份、40个观测合同、320个二元任务结果。",
+    "method": "独立解析全部20行，按原八臂顺序计算配对效果、三因素交互、身份方向、20次留一，并使用原种子2026113002执行一次10000次完整身份重采样复算。",
+    "arm_order": [
+      "N00",
+      "N10",
+      "N01",
+      "N11",
+      "L00",
+      "L10",
+      "L01",
+      "L11"
+    ],
+    "verified_success_counts": [
+      12,
+      25,
+      18,
+      25,
+      17,
+      22,
+      22,
+      21
+    ],
+    "verified_total_successes": 162,
+    "verified_effects_percentage_points": {
+      "D_N": -32.5,
+      "D_L": -10,
+      "I_full": 22.5,
+      "I_v": 2.5,
+      "I_p": 20,
+      "I_joint": 0,
+      "I_v_minus_I_p": -17.5,
+      "velocity_interaction_position_present": 2.5,
+      "velocity_interaction_position_absent": 2.5,
+      "position_interaction_velocity_present": 20,
+      "position_interaction_velocity_absent": 20
+    },
+    "verified_bootstrap_intervals_percentage_points": {
+      "I_full": [
+        10,
+        35
+      ],
+      "I_v": [
+        -6.25,
+        11.25
+      ],
+      "I_p": [
+        10,
+        31.25
+      ],
+      "I_joint": [
+        -20,
+        20
+      ],
+      "I_v_minus_I_p": [
+        -32.5,
+        -5
+      ]
+    },
+    "verified_identity_directions": {
+      "I_full_positive_negative_zero": [
+        8,
+        0,
+        12
+      ],
+      "I_v_positive_negative_zero": [
+        4,
+        2,
+        14
+      ],
+      "I_p_positive_negative_zero": [
+        9,
+        0,
+        11
+      ]
+    },
+    "verified_schedule_effects": {
+      "EE": {
+        "I_full_pp": 30,
+        "I_v_pp": 2.5,
+        "I_p_pp": 27.5
+      },
+      "LL": {
+        "I_full_pp": 15,
+        "I_v_pp": 2.5,
+        "I_p_pp": 12.5
+      }
+    },
+    "verified_leave_one_ranges_percentage_points": {
+      "I_full": [
+        18.421053,
+        23.684211
+      ],
+      "I_v": [
+        0,
+        5.263158
+      ],
+      "I_p": [
+        17.105263,
+        21.052632
+      ]
+    },
+    "verified_pairwise_counts": {
+      "order": [
+        "gross_gain",
+        "gross_loss",
+        "both_success",
+        "both_failure"
+      ],
+      "N00_vs_N11": [
+        0,
+        13,
+        12,
+        15
+      ],
+      "L00_vs_L11": [
+        2,
+        6,
+        15,
+        17
+      ],
+      "N10_vs_N11": [
+        0,
+        0,
+        25,
+        15
+      ],
+      "L10_vs_L11": [
+        3,
+        2,
+        19,
+        16
+      ],
+      "N01_vs_N11": [
+        0,
+        7,
+        18,
+        15
+      ],
+      "L01_vs_L11": [
+        4,
+        3,
+        18,
+        15
+      ]
+    },
+    "factor_decomposition_check": "I_full=I_v+I_p在全部区块、身份及总体成立。",
+    "arithmetic_conflicts": 0,
+    "boundary": "本次网页独立复算只验证内联二元结果及其统计推导，没有直接访问本地NPZ，因此不能代替原生物理、接触几何或控制记录审计。"
+  },
+  "scientific_ruling": {
+    "velocity_channel_dominance": "CLOSED_NOT_SUPPORTED",
+    "reason": "I_v仅2.5个百分点，描述区间包含零，原G5全部八项未通过。名义运动中仅移除速度传播的N10与N11甚至40/40逐对任务结果相同。",
+    "position_channel_evidence": "SUBSTANTIVE_DESCRIPTIVE_COMPETING_EFFECT",
+    "position_share_of_observed_full_interaction": 0.8888888889,
+    "position_channel_confirmation": "NOT_ADMITTED",
+    "position_boundary": "位置通道贡献20个百分点，占本次正向交互的88.9%。原对称描述门确实具有支持，但原G4先行失败，因此不能将竞争解释重新宣布为预定位置主导机制成功。",
+    "original_motion_effect": "POSITIVE_INTERACTION_REPRODUCED_BUT_GROUP_DIRECTION_NOT_REPRODUCED",
+    "interaction_boundary": "正向差中之差可以由两个负向组内效应的大小不同产生。本轮名义V−C为−32.5个百分点，减速V−C为−10个百分点，不存在组内效果反号。",
+    "causal_boundary": "八臂真实干预建立了指定目标通道的闭环总效应，但代数平均贡献不是自然因果中介，也不证明某个混合目标属于自洽运动预测模型。",
+    "critical_lesson": "速度通道具有较大的直接目标梯度，并没有在实际完整任务交互中表现出相应主导作用。不能用同状态梯度大小替代真实任务评价。"
+  },
+  "new_decisive_observation": {
+    "source": "R02报告中的及时合格接触数、迟到合格接触数及完整任务数。",
+    "definition": {
+      "Y": "原完整任务成功。",
+      "Q": "首次原始平台接触合格且不晚于2724tick。",
+      "Z": "首次原始平台接触合格且不晚于实际12秒记录终点2880tick。",
+      "E": "首次合格接触发生于(2724,2880]。"
+    },
+    "derived_R02_counts_pending_raw_record_verification": {
+      "arm_order": [
+        "N00",
+        "N10",
+        "N01",
+        "N11",
+        "L00",
+        "L10",
+        "L01",
+        "L11"
+      ],
+      "Y_equals_Q": [
+        12,
+        25,
+        18,
+        25,
+        17,
+        22,
+        22,
+        21
+      ],
+      "E_late_qualified_contacts": [
+        8,
+        9,
+        7,
+        8,
+        11,
+        6,
+        11,
+        4
+      ],
+      "Z_all_observed_qualified_contacts": [
+        20,
+        34,
+        25,
+        33,
+        28,
+        28,
+        33,
+        25
+      ]
+    },
+    "transition_original_CV_contrast": {
+      "timely_qualified_contact_difference": "-4/40",
+      "all_observed_qualified_contact_difference": "+3/40",
+      "late_contact_difference": "+7/40",
+      "exact_relation": "-4 = 3 - 7"
+    },
+    "nominal_original_CV_contrast": {
+      "timely_qualified_contact_difference": "-13/40",
+      "all_observed_qualified_contact_difference": "-13/40",
+      "late_contact_difference": "0/40"
+    },
+    "observed_contact_interaction_percentage_points": {
+      "I_full_Y": 22.5,
+      "I_full_Z": 40,
+      "I_v_Z": 2.5,
+      "I_p_Z": 37.5
+    },
+    "scientific_importance": "减速组00相对11的完整任务劣势，并不对应实际记录范围内更少的合格接触。原边际计数反而显示00产生更多合格接触，只是更多触地落在无法完成固定停桨及支撑的时段。",
+    "important_boundary": "Z不是新的任务成功指标。迟到合格接触也不等于延长任务后必然成功。这里仅使用已经真实观察到的接触事实进行必要条件账本分解，不对12秒之后的轨迹进行补造。"
+  },
+  "scientific_priority_decision": {
+    "decision": "批准一次最终有界的跨人群只读诊断。将实际合格接触时钟分解作为主要检验，将分叉前参考时间裕量作为预定的次要竞争解释。",
+    "why_not_use_margin_only": [
+      "分叉前参考时间裕量不是实际机体最短触地时间，也不是物理可达性证书。",
+      "C3与R02是不同基础场景人口，按裕量比较只能检查构成差异，不能直接识别裕量的因果作用。",
+      "此前参考余量代理已经受到多轮反证，仅重复其与最终成功的相关性价值较低。",
+      "本轮已经存在更直接的真实迟触地差额，可以先进行精确事件分解，再判断前态裕量是否解释剩余跨人群差异。"
+    ],
+    "unique_question": "C3减速条件下V−C为正、R02减速条件下V−C为负，这20个百分点的跨人口差异，有多少来自实际合格接触出现数量的差别，有多少来自这些接触落在固定完成时钟之外；事前参考时间裕量是否能够进一步解释该差异？",
+    "why_this_is_not_another_deadline_sweep": "所有任务保持原12秒终点和2724tick及时触地条件。只读取已经观察到的2725至2880tick合格接触事件，不扫描新的任务时限，不生成任何新的完整成功标签。",
+    "new_physics_authorized": false,
+    "new_training_authorized": false,
+    "new_control_algorithm_authorized": false
+  },
+  "LF_R03_protocol": {
+    "protocol_id": "LF-R03-FIXED-ENDPOINT-LATE-CONTACT-AND-PRESTATE-MARGIN-ATTRIBUTION-v1",
+    "execution_type": "FROZEN_READ_ONLY_CROSS_COHORT_DIAGNOSTIC",
+    "execution_authority": "EXISTING_LOCAL_CODEX_ONLY",
+    "freeze_before_archive_analysis": true,
+    "fixed_population": {
+      "C3": {
+        "independent_base_scenarios": 40,
+        "observation_schedules": [
+          "EE",
+          "LL"
+        ],
+        "matched_four_arm_blocks": 80,
+        "native_records": 320,
+        "arms": [
+          "NC",
+          "NV",
+          "LC",
+          "LV"
+        ]
+      },
+      "R02": {
+        "independent_base_scenarios": 20,
+        "observation_schedules": [
+          "EE",
+          "LL"
+        ],
+        "matched_four_arm_blocks": 40,
+        "native_records": 160,
+        "arms": [
+          "N11",
+          "N00",
+          "L11",
+          "L00"
+        ]
+      },
+      "total_existing_native_records": 480,
+      "total_distinct_base_scenarios": 60,
+      "population_guard": [
+        "C3固定使用全部40个原基础场景，不事后选择R01中有利的20个场景。",
+        "R02固定使用原完整C/V端点四臂，不根据混合通道结果重新选择人口。",
+        "R01共享12秒参考记录若属于C3，只计一次。",
+        "全部未触发、晚接触、无接触及反向结果保留。",
+        "两个人口分别报告，不合并为同一60身份推断总体。"
+      ]
+    }
+  },
+  "stage_0_source_admission": {
+    "required_checks": [
+      "核对全部480份固定记录及原独立评分。",
+      "确认C3与R02的原C/V端点实现、运动N/L、观测合同、物理、监督器及评分合同可比。",
+      "确认两个人口的真实身份生成方式及可能存在的配置差异。",
+      "确认原12秒任务时钟、首次接触资格、36步停桨和120步连续支撑完全保持。",
+      "核对每条记录是否保存首次实际下降、后段分叉、原参考高度和全部真实接触事件。",
+      "保存原评分和实际必要条件，不重新运行完整原生评分器。"
+    ],
+    "failure_action": "若发现实质控制合同差异或必要原始字段缺失，则停止相应跨人口归因，不用名称相同替代科学可比性证明。"
+  },
+  "stage_1_exact_contact_time_decomposition": {
+    "fixed_endpoint": {
+      "task_end_tick": 2880,
+      "latest_eligible_first_contact_tick": 2724
+    },
+    "variables": {
+      "Y": "原已有完整任务成功标签。",
+      "Z": "原记录终点前首次原始平台接触满足全部原资格。",
+      "E": "首次合格接触发生于(2724,2880]。",
+      "U": "已经及时合格接触但未完成原任务。"
+    },
+    "required_identity": "Y=Z-E-U",
+    "identity_guard": "必须依据真实原评分语义核验该恒等式。若存在其他独立硬失败或冲突，保留对应记录并按实际必要条件说明，不强行填成恒等式。",
+    "paired_effect_definition": "对于人口c、运动m和变量X，D_c,m(X)=mean(X_V-X_C)。",
+    "cross_cohort_gap": {
+      "definition": "G_X=D_R02,L(X)-D_C3,L(X)",
+      "known_Y_gap": -0.2,
+      "exact_decomposition": "G_Y=G_Z-G_E-G_U"
+    },
+    "required_analysis": [
+      "分别核对两个人口各四臂Y、Z、E、U及无接触、非合格首次接触类别。",
+      "完整报告N和L的逐对毛增、毛失、同成、同败。",
+      "给出V及时而C迟到、C及时而V迟到、两者迟到及无接触的实际配对表。",
+      "报告全部跨人口效应差的逐臂带符号贡献。",
+      "报告EE及LL分合同结果。",
+      "重新核对R02减速组−4/40及时差与+3/40观察期合格接触差。",
+      "所有真实接触时钟来自原记录，不对未接触任务赋予虚构时钟。",
+      "全部事件分解保持基础身份统计单位。"
+    ],
+    "primary_timing_explanation_gate": {
+      "conditions": [
+        "实际全部固定记录的端点账本完整。",
+        "跨人口减速组Z效应差绝对值不超过5个百分点。",
+        "迟到接触项-G_E与原−20个百分点跨人口Y差同方向，且贡献至少15个百分点。",
+        "及时接触后未完成项G_U的绝对值不超过5个百分点。"
+      ],
+      "interpretation_if_pass": "在原12秒记录的有限人口中，迟到合格接触构成能够解释大部分跨人口组内效果差异的实际事件成分。",
+      "interpretation_if_fail": "不能用观察到的迟到接触差异充分解释两个群体的完整任务方向差异，保留实际合格接触数量和其他失败的残余贡献。",
+      "boundary": "这是精确有限人口分解及事前材料性判断，不是统计等效检验，也不是延长期限的真实控制反事实。"
+    }
+  },
+  "stage_2_preintervention_reference_margin_test": {
+    "purpose": "检验两个群体的分叉前时间构成差异，是否足以描述性解释减速条件任务作用方向的冲突。",
+    "only_allowed_covariate": "共同下降转移tD实际命令完成之后、后段干预tB之前的原参考完成时间裕量。",
+    "definition": {
+      "T_ref": "从该共同真实参考状态出发，在后续原资格持续有效的条件下，依据原离散参考递推首次到达原底部参考的理论时钟。",
+      "margin_ticks": "M=2724-T_ref"
+    },
+    "source_guard": [
+      "只使用实际共同前缀及原参考递推。",
+      "使用纯整数时钟和解析算术，不重新执行监督器闭环。",
+      "真实参考高度与实际机体高度严格区分。",
+      "若原源不能唯一确定T_ref，则标记不可辨识。",
+      "没有实际首次下降的任务不伪造裕量。",
+      "不得将后续实际退出、实际接触、预测误差或完整成功用于定义M。"
+    ],
+    "matching_design": {
+      "independent_matching_unit": "完整基础场景，而不是单个EE或LL合同。",
+      "matching_variables": [
+        "M_EE",
+        "M_LL"
+      ],
+      "fixed_caliper_ticks": 60,
+      "caliper_rationale": "原连续资格时钟本身为60tick，采用这一既有时间尺度，不根据本轮任务结果选择阈值。",
+      "eligible_edge": "两个场景在EE和LL两个合同上的绝对裕量差均不超过60tick。",
+      "matching_rule": "固定C3为参照池，R02为匹配目标。使用无放回、最大基数二部匹配；按最大裕量差、两合同绝对差之和及固定身份顺序确定邻接遍历和并列规则。禁止使用任务标签决定匹配。",
+      "maximum_candidate_identity_pairs": 800,
+      "minimum_matched_R02_identities": 16,
+      "minimum_matched_contract_blocks": 32,
+      "freeze": "所有可用裕量、匹配边、最终匹配及匹配代码实际写盘并冻结SHA256之后，才读取与匹配关联的任务结果。",
+      "important_boundary": "原人口的汇总结果已经暴露，因此本轮不是未知标签的正式独立确认。冻结匹配的目的只是防止根据逐身份结果选择匹配。"
+    },
+    "matched_decomposition": {
+      "D_C": "C3全部人口的减速组Y配对效应。",
+      "D_R": "R02全部人口的减速组Y配对效应。",
+      "D_Cm": "匹配后C3身份的相同配对效应。",
+      "D_Rm": "匹配后R02身份的相同配对效应。",
+      "identity": "D_R-D_C=(D_R-D_Rm)+(D_Rm-D_Cm)+(D_Cm-D_C)",
+      "composition_component": "(D_R-D_Rm)+(D_Cm-D_C)",
+      "matched_residual": "D_Rm-D_Cm"
+    },
+    "margin_explanation_gate": {
+      "conditions": [
+        "达到至少16个匹配R02身份及32个完整合同区块。",
+        "所有匹配距离满足固定60tick条件。",
+        "匹配后减速组Y效应差绝对值不超过5个百分点。",
+        "构成差异成分与原跨人口差同方向，且绝对值至少15个百分点。",
+        "Z、E、U在相同匹配人口中完成对应的实际事件分解。"
+      ],
+      "pass_interpretation": "跨人口差异与指定参考时间裕量构成解释相容。",
+      "falsification_condition": "在达到匹配覆盖的前提下，匹配后效果差仍至少10个百分点，则不支持该单一参考裕量作为充分描述。",
+      "mixed_result": "其余结果记为有限或混合证据。",
+      "insufficient_overlap": "未达到匹配覆盖时记NOT_IDENTIFIABLE，不扩大caliper，不改用其他变量，不增加样本。"
+    },
+    "causal_boundary": "即使匹配后差异明显缩小，也不能证明时间裕量是跨人口效果差异的因果来源。匹配无法消除未记录前态、相位、估计误差或后续闭环反馈等全部差异。"
+  },
+  "scientific_gates": {
+    "G0": "原人口、原科学合同、实际源和固定事件语义准入。",
+    "G1": "全部480条固定记录及原Y标签完成核验，原C3和R02任务计数不变。",
+    "G2": "全部Z、E、U及配对时间分类完成，逐任务恒等式和总体分解通过。",
+    "G3": "按stage_1原材料性门判定迟触地解释是否充分。",
+    "G4": "固定分叉前裕量可辨识、匹配冻结及实际共同支持成立。",
+    "G5": "按stage_2固定门判定裕量构成解释、残余差异或混合结果。",
+    "G6": "完整反例、固定人口、信息边界、真实资源及标准JSON导出通过。",
+    "important_boundary": "G3与G5分别报告，不允许通过其中一个结果掩盖另一个失败。没有匹配支持不能取消已经成立的实际接触事件分解。",
+    "threshold_disclosure": "5个百分点残差、15个百分点解释尺度、60tick匹配caliper和16身份覆盖均为本次新增事前诊断标准，不修改R02原G4至G6，也不是总体统计等效标准。"
+  },
+  "statistical_policy": {
+    "independent_unit": "基础场景。",
+    "aggregation": "先在各身份内对EE与LL等权，再在相应人口中按身份等权。",
+    "new_bootstrap_replicates": 0,
+    "new_hypothesis_tests": 0,
+    "new_model_fits": 0,
+    "required_outputs": [
+      "原两个完整人口的实际效果及固定分解。",
+      "场景级迟到接触贡献及反向案例。",
+      "固定匹配人口与完整人口的明确区别。",
+      "实际匹配距离及未匹配身份。",
+      "全人口、匹配人口和跨人口残余效果。",
+      "不将匹配后的场景对称为原生共同前缀配对。"
+    ]
+  },
+  "resource_limits": {
+    "new_window": "SINGLE_BOUNDED_FINAL_CROSS_COHORT_DIAGNOSTIC",
+    "clock_start": "原本地主控首次完整读取LF_DECISION_004的真实UTC。",
+    "maximum_total_elapsed_seconds": 1800,
+    "maximum_preparation_seconds": 300,
+    "maximum_registered_execution_seconds": 600,
+    "maximum_registered_jobs": 1,
+    "maximum_registered_CPU_core_seconds": 60,
+    "maximum_administrative_CPU_core_seconds": 5,
+    "maximum_process_RSS_bytes": 1073741824,
+    "maximum_new_retained_bytes": 30000000,
+    "maximum_new_peak_storage_bytes": 30000000,
+    "maximum_existing_native_records": 480,
+    "maximum_existing_physics_step_records": 1382400,
+    "maximum_existing_outer_control_records": 69120,
+    "maximum_existing_base_scenarios": 60,
+    "maximum_contact_endpoint_ledgers": 480,
+    "maximum_prestate_margin_records": 120,
+    "maximum_candidate_identity_matching_edges": 800,
+    "maximum_fixed_arithmetic_fixtures": 24,
+    "maximum_new_world_initializations": 0,
+    "maximum_new_physics_steps": 0,
+    "maximum_new_SLSQP_calls": 0,
+    "maximum_historical_controller_replays": 0,
+    "maximum_historical_estimator_replays": 0,
+    "maximum_historical_native_rescoring": 0,
+    "maximum_new_model_fits": 0,
+    "maximum_new_training_runs": 0,
+    "maximum_parameter_search_trials": 0,
+    "maximum_new_bootstrap_replicates": 0,
+    "maximum_new_hypothesis_tests": 0,
+    "maximum_GPU_seconds": 0,
+    "maximum_old_sealed_asset_access": 0,
+    "execution_concurrency": 1,
+    "registered_job_id": "LF-R03-A01-J0001",
+    "execution_order": [
+      "原源与固定人口准入。",
+      "提取分叉前裕量并冻结匹配。",
+      "读取真实端点、接触及任务结果。",
+      "完成全部精确分解及原固定门。",
+      "独立核验和证据导出。"
+    ],
+    "first_integrated_cost_block": "原名册第一个C3身份及第一个R02身份，共16条固定记录，计入全量。只用于工程及成本检查，不依据效果方向决定是否继续。",
+    "audit_reserve_CPU_core_seconds": 10,
+    "audit_reserve_wall_seconds": 90,
+    "stop_rules": [
+      "原固定档案或科学合同无法核验。",
+      "实际端点存在无法解释的完整性冲突。",
+      "必要前态裕量无法获得时，停止裕量子分析，但保留可独立完成的接触事件分解。",
+      "共同支持不足时停止匹配解释，不放宽阈值。",
+      "触发实际资源硬帽。",
+      "完成全部固定分析。"
+    ],
+    "maximum_additional_technical_recoveries": 0,
+    "old_unused_budget_transfer": 0
+  },
+  "outcome_policy": {
+    "timing_and_margin_supported": {
+      "status": "DEADLINE_CONTACT_ATTRIBUTION_WITH_COMPATIBLE_PRESTATE_MARGIN_COMPOSITION",
+      "allowed_claim": "观察到的跨人口方向差异主要由固定完成时钟附近的接触事件构成，且与预定参考裕量构成差异相容。",
+      "prohibited_claim": "已经证明参考裕量是唯一因果机制。"
+    },
+    "timing_supported_margin_not_supported": {
+      "status": "LATE_CONTACT_ATTRIBUTION_SUPPORTED_PRESTATE_MARGIN_INSUFFICIENT",
+      "allowed_claim": "真实迟触地事件解释大部分完整任务差异，但指定前态裕量不足以解释其来源。"
+    },
+    "timing_not_supported": {
+      "status": "DEADLINE_CONTACT_ATTRIBUTION_NOT_SUFFICIENT",
+      "action": "保留不同人口的实际合格接触数量及残余作用差异，不继续增加时限、裕量或风险代理寻找阳性。"
+    },
+    "insufficient_information": {
+      "status": "LIMITED_EVENT_ATTRIBUTION_WITH_UNIDENTIFIABLE_CROSS_COHORT_MECHANISM",
+      "action": "保留所有可辨识结果及实际缺项，不补飞或扩大匹配人口。"
+    },
+    "resource_or_integrity_failure": {
+      "status": "INCONCLUSIVE_LF_R03_EXECUTION",
+      "action": "保存真实已处理分母，不追加登记。"
+    },
+    "after_R03": "关闭当前时限与位置速度通道的继续搜索路线，返回网页作研究贡献终审。不自动授权LF-R04，不再以额外同类分析挽救原速度或位置主导假设。"
+  },
+  "research_maturity_and_publication_judgment": {
+    "maturity": "SUBSTANTIVE_EMPIRICAL_FOLLOWUP_WITH_UNCONFIRMED_CHANNEL_DOMINANCE",
+    "research_maturity_score_out_of_100": 76,
+    "score_interpretation": "这是科研裁决者对当前独立后续研究成熟度的主观评价，不是统计指标或期刊录用概率。",
+    "already_supported_contributions": [
+      "C3在40个独立场景上再次获得指定运动与预测方式的真实任务交互。",
+      "R01通过480个实际跨时限配对，将评价截止作用与已记录闭环轨迹变化明确区分。",
+      "R02完成320条真实八臂通道干预，得到位置和速度预测通道的实际任务效应分解。",
+      "R02反证由较大直接速度梯度推断速度通道必然主导完整任务的假设。",
+      "在R02固定人口中，位置通道的观察交互贡献明显大于速度通道，但原正式准入不足。",
+      "不同人口可以保持正向总体交互，却出现不同的减速组内任务效果方向。"
+    ],
+    "not_established": [
+      "速度预测通道主导。",
+      "经过原完整科学门确认的位置预测通道主导。",
+      "普适的位置速度前视作用规律。",
+      "跨人口组内作用冲突的完整因果解释。",
+      "新的可部署预测控制算法。",
+      "超越成熟鲁棒MPC的性能证据。",
+      "真实硬件或跨平台普适性。"
+    ],
+    "standalone_new_paper_readiness": "NOT_YET_APPROVED",
+    "publication_ruling": "当前后续研究具有实质机制增量，但其独立论文定位仍需谨慎。单独发表时限截断或普通八臂消融，原创性可能不足。若R03能够将真实触地时间结构与跨人口作用差异联系起来，则可以进一步评估以控制通道、完成时钟及条件任务效用为中心的独立经验研究。即使R03未通过，现有负结果和受控干预仍有科研价值，不需要再制造阳性。",
+    "new_literature_verification_performed": false,
+    "novelty_boundary": "本轮未开展新的系统性文献排重。上述成熟度判断基于实际研究证据，不代表已确认新的论文首创性。",
+    "old_M04_W02": "CLOSED_UNCHANGED"
+  },
+  "historical_ledger": {
+    "cumulative_unique_native_tasks": 2744,
+    "cumulative_base_scenarios": 178,
+    "R02_original_physical_execution": {
+      "registered_jobs": 1,
+      "exit_code": 1,
+      "physically_completed_tasks": 320,
+      "measured_CPU_core_seconds": 155.078125,
+      "actual_charged_CPU_core_seconds": null,
+      "wall_seconds": 159.516,
+      "peak_memory_bytes": 126144512,
+      "retained_bytes_at_sampling": 246847056
+    },
+    "R02_read_only_audit": {
+      "registered_jobs": 1,
+      "measured_process_CPU_core_seconds": 3.96875,
+      "rounded_CPU_proxy_core_seconds": 4,
+      "actual_charged_CPU_core_seconds": null,
+      "wall_seconds": 3.875,
+      "peak_memory_bytes": 84697088,
+      "retained_bytes_before_final_receipt": 1675852
+    },
+    "R01_measured_CPU_core_seconds": 4.671875,
+    "total_reported_measured_followup_CPU_core_seconds": 163.71875,
+    "administrative_CPU_core_seconds": null,
+    "running_scientific_jobs": 0,
+    "accounting_boundary": "实际进程CPU、向上取整代理、外部计费及行政预留分别记录，不将未知费用填零。"
+  },
+  "artifact_requirements": {
+    "unique_next_report_id": "LANDING_FOLLOWUP_R03_A01_REPORT_001",
+    "required_deliverables": [
+      "实际冻结协议及SHA256。",
+      "480份固定档案和原控制合同索引。",
+      "全部原Y与实际Z/E/U端点账本。",
+      "C3与R02的精确接触时钟效应分解。",
+      "全部迟到配对、反向接触及实际缺项。",
+      "固定共同前态参考裕量及计算依据。",
+      "事前匹配文件、SHA256和共同支持结果。",
+      "完整人口与匹配人口的任务差异分解。",
+      "G0至G6实际结果。",
+      "真实资源回执。",
+      "限定贡献终审所需的唯一建议。"
+    ]
+  },
+  "verification_and_disclosure": {
+    "limitations": [
+      "本次已经实际独立复算20行二元结果、八臂边际、主要配对、10000次固定身份重采样和20次留一，均与报告一致。",
+      "新增迟到接触分解目前依据报告给出的边际数推导，尚未直接核验逐条接触事件。",
+      "没有直接访问本地原始NPZ、C3原档或修订审计器。",
+      "本次选择观察期内合格接触账本及固定裕量匹配，属于新的事前诊断设计。",
+      "参考时间裕量并非真实物理可达性保证。",
+      "跨人口匹配不能独立识别前态裕量的因果作用。",
+      "本次没有新增文献核查或原创性确认。"
+    ]
+  },
+  "final_state": {
+    "M04": "CLOSED_UNCHANGED",
+    "LF-R01": "CLOSED_PASS_DEADLINE_ONLY_EXPLANATION",
+    "LF-R02-E01": "CLOSED_PHYSICAL_EXPERIMENT_COMPLETE_ORIGINAL_AUDIT_FAILURE_PRESERVED",
+    "LF-R02-A01": "CLOSED_INDEPENDENT_AUDIT_COMPLETE",
+    "velocity_channel_dominance": "REFUTED_AT_PRESPECIFIED_ADMISSION_SCALE",
+    "position_channel_dominance": "DESCRIPTIVE_EVIDENCE_NOT_CONFIRMED",
+    "original_G4_G5_G6": "FAILED_PRESERVED",
+    "LF-R03-A01": "CONDITIONAL_AUTHORIZED_READ_ONLY",
+    "LF-R04": "NOT_AUTHORIZED",
+    "maximum_new_registered_jobs": 1,
+    "maximum_registered_CPU_core_seconds": 60,
+    "maximum_total_elapsed_seconds": 1800,
+    "new_physics_authorized": 0,
+    "new_training_authorized": 0,
+    "execution_authority": "EXISTING_LOCAL_CODEX_ONLY",
+    "second_executor_authorized": false,
+    "automatic_followup_execution": false,
+    "scientific_judgment": "速度通道主导假设正式关闭，不改旗为位置主导。本轮真正值得继续研究的发现，是R02减速组在固定完整任务终点下表现为V劣于C，但在已经实际观察到的全部合格接触中，V反而多出三个任务。这比再次比较预测误差或单纯计算分叉前参考裕量具有更直接的辨别价值。批准最后一次跨人口只读诊断，先精确分离真实接触数量、迟触地及接触后任务损失，再利用固定的共同前态时间裕量检查人口构成解释。如果该解释成立，就获得从评价时钟到实际控制通道及任务完成的更完整证据；如果不成立，就保留实际条件差异并结束当前路线。无论哪种结果，都不修改旧科学门、不补飞、不增加预测复杂度、不重开M04。"
+  }
+}

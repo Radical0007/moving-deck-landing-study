@@ -1,0 +1,801 @@
+{
+  "status": "PASS_PHASE_DEPENDENT_ACCELERATION_PREVIEW_CAUSAL_MECHANISM_DEVELOPMENT",
+  "gates": {
+    "G0": true,
+    "G1": true,
+    "G2": true,
+    "G3": true,
+    "G4": true,
+    "G5": true,
+    "G6": true,
+    "G7": true
+  },
+  "fixed_base_groups": 10,
+  "planned": 80,
+  "actual": 80,
+  "panel": {
+    "low": {
+      "methods": {
+        "CC": {
+          "n": 10,
+          "success": 0,
+          "timely": 0
+        },
+        "CV": {
+          "n": 10,
+          "success": 3,
+          "timely": 3
+        },
+        "VV": {
+          "n": 10,
+          "success": 5,
+          "timely": 5
+        },
+        "VC": {
+          "n": 10,
+          "success": 1,
+          "timely": 1
+        }
+      },
+      "C_pre": {
+        "n": 10,
+        "net": 3,
+        "gross_gain": 3,
+        "gross_loss": 0,
+        "both_success": 0,
+        "both_fail": 7,
+        "gain_ids": [
+          108301,
+          108304,
+          108305
+        ],
+        "loss_ids": [],
+        "exposure": 10,
+        "exposure_ids": [
+          108301,
+          108302,
+          108303,
+          108304,
+          108305
+        ],
+        "different_command_ids": [
+          108301,
+          108302,
+          108303,
+          108304,
+          108305
+        ],
+        "fewer_exits": 7,
+        "more_exits": 0,
+        "fewer_exit_ids": [
+          108301,
+          108302,
+          108304,
+          108305
+        ],
+        "strict_ids": [
+          108301,
+          108304,
+          108305
+        ],
+        "exit_reduction": 8
+      },
+      "V_pre": {
+        "n": 10,
+        "net": 4,
+        "gross_gain": 4,
+        "gross_loss": 0,
+        "both_success": 1,
+        "both_fail": 5,
+        "gain_ids": [
+          108301,
+          108302,
+          108303,
+          108304
+        ],
+        "loss_ids": [],
+        "exposure": 10,
+        "exposure_ids": [
+          108301,
+          108302,
+          108303,
+          108304,
+          108305
+        ],
+        "different_command_ids": [
+          108301,
+          108302,
+          108303,
+          108304,
+          108305
+        ],
+        "fewer_exits": 5,
+        "more_exits": 0,
+        "fewer_exit_ids": [
+          108301,
+          108302,
+          108303,
+          108304,
+          108305
+        ],
+        "strict_ids": [
+          108301,
+          108302,
+          108303,
+          108304
+        ],
+        "exit_reduction": 6
+      },
+      "complete": 10,
+      "pre_C_post": 1,
+      "pre_V_post": 2,
+      "interaction": 1
+    },
+    "nominal": {
+      "methods": {
+        "CC": {
+          "n": 4,
+          "success": 2,
+          "timely": 2
+        },
+        "CV": {
+          "n": 4,
+          "success": 3,
+          "timely": 3
+        },
+        "VV": {
+          "n": 4,
+          "success": 1,
+          "timely": 1
+        },
+        "VC": {
+          "n": 4,
+          "success": 3,
+          "timely": 3
+        }
+      },
+      "C_pre": {
+        "n": 4,
+        "net": 1,
+        "gross_gain": 1,
+        "gross_loss": 0,
+        "both_success": 2,
+        "both_fail": 1,
+        "gain_ids": [
+          108201
+        ],
+        "loss_ids": [],
+        "exposure": 4,
+        "exposure_ids": [
+          108201,
+          108202
+        ],
+        "different_command_ids": [
+          108201,
+          108202
+        ],
+        "fewer_exits": 1,
+        "more_exits": 1,
+        "fewer_exit_ids": [
+          108201
+        ],
+        "strict_ids": [
+          108201
+        ],
+        "exit_reduction": 0
+      },
+      "V_pre": {
+        "n": 4,
+        "net": -2,
+        "gross_gain": 0,
+        "gross_loss": 2,
+        "both_success": 1,
+        "both_fail": 1,
+        "gain_ids": [],
+        "loss_ids": [
+          108201
+        ],
+        "exposure": 4,
+        "exposure_ids": [
+          108201,
+          108202
+        ],
+        "different_command_ids": [
+          108201,
+          108202
+        ],
+        "fewer_exits": 0,
+        "more_exits": 2,
+        "fewer_exit_ids": [],
+        "strict_ids": [],
+        "exit_reduction": -2
+      },
+      "complete": 4,
+      "pre_C_post": 1,
+      "pre_V_post": -2,
+      "interaction": -3
+    },
+    "high": {
+      "methods": {
+        "CC": {
+          "n": 4,
+          "success": 0,
+          "timely": 0
+        },
+        "CV": {
+          "n": 4,
+          "success": 0,
+          "timely": 0
+        },
+        "VV": {
+          "n": 4,
+          "success": 0,
+          "timely": 0
+        },
+        "VC": {
+          "n": 4,
+          "success": 0,
+          "timely": 0
+        }
+      },
+      "C_pre": {
+        "n": 4,
+        "net": 0,
+        "gross_gain": 0,
+        "gross_loss": 0,
+        "both_success": 0,
+        "both_fail": 4,
+        "gain_ids": [],
+        "loss_ids": [],
+        "exposure": 4,
+        "exposure_ids": [
+          108311,
+          108312
+        ],
+        "different_command_ids": [
+          108311,
+          108312
+        ],
+        "fewer_exits": 0,
+        "more_exits": 1,
+        "fewer_exit_ids": [],
+        "strict_ids": [],
+        "exit_reduction": -1
+      },
+      "V_pre": {
+        "n": 4,
+        "net": 0,
+        "gross_gain": 0,
+        "gross_loss": 0,
+        "both_success": 0,
+        "both_fail": 4,
+        "gain_ids": [],
+        "loss_ids": [],
+        "exposure": 4,
+        "exposure_ids": [
+          108311,
+          108312
+        ],
+        "different_command_ids": [
+          108311,
+          108312
+        ],
+        "fewer_exits": 0,
+        "more_exits": 0,
+        "fewer_exit_ids": [],
+        "strict_ids": [],
+        "exit_reduction": 0
+      },
+      "complete": 4,
+      "pre_C_post": 0,
+      "pre_V_post": 0,
+      "interaction": 0
+    },
+    "constant": {
+      "methods": {
+        "CC": {
+          "n": 2,
+          "success": 2,
+          "timely": 2
+        },
+        "CV": {
+          "n": 2,
+          "success": 2,
+          "timely": 2
+        },
+        "VV": {
+          "n": 2,
+          "success": 2,
+          "timely": 2
+        },
+        "VC": {
+          "n": 2,
+          "success": 2,
+          "timely": 2
+        }
+      },
+      "C_pre": {
+        "n": 2,
+        "net": 0,
+        "gross_gain": 0,
+        "gross_loss": 0,
+        "both_success": 2,
+        "both_fail": 0,
+        "gain_ids": [],
+        "loss_ids": [],
+        "exposure": 2,
+        "exposure_ids": [
+          108101
+        ],
+        "different_command_ids": [
+          108101
+        ],
+        "fewer_exits": 0,
+        "more_exits": 0,
+        "fewer_exit_ids": [],
+        "strict_ids": [],
+        "exit_reduction": 0
+      },
+      "V_pre": {
+        "n": 2,
+        "net": 0,
+        "gross_gain": 0,
+        "gross_loss": 0,
+        "both_success": 2,
+        "both_fail": 0,
+        "gain_ids": [],
+        "loss_ids": [],
+        "exposure": 2,
+        "exposure_ids": [
+          108101
+        ],
+        "different_command_ids": [
+          108101
+        ],
+        "fewer_exits": 0,
+        "more_exits": 0,
+        "fewer_exit_ids": [],
+        "strict_ids": [],
+        "exit_reduction": 0
+      },
+      "complete": 2,
+      "pre_C_post": 0,
+      "pre_V_post": 0,
+      "interaction": 0
+    }
+  },
+  "leave_one_low_identity": {
+    "108301": {
+      "C_pre": {
+        "n": 8,
+        "net": 2,
+        "gross_gain": 2,
+        "gross_loss": 0,
+        "both_success": 0,
+        "both_fail": 6,
+        "gain_ids": [
+          108304,
+          108305
+        ],
+        "loss_ids": [],
+        "exposure": 8,
+        "exposure_ids": [
+          108302,
+          108303,
+          108304,
+          108305
+        ],
+        "different_command_ids": [
+          108302,
+          108303,
+          108304,
+          108305
+        ],
+        "fewer_exits": 6,
+        "more_exits": 0,
+        "fewer_exit_ids": [
+          108302,
+          108304,
+          108305
+        ],
+        "strict_ids": [
+          108304,
+          108305
+        ],
+        "exit_reduction": 7
+      },
+      "V_pre": {
+        "n": 8,
+        "net": 3,
+        "gross_gain": 3,
+        "gross_loss": 0,
+        "both_success": 1,
+        "both_fail": 4,
+        "gain_ids": [
+          108302,
+          108303,
+          108304
+        ],
+        "loss_ids": [],
+        "exposure": 8,
+        "exposure_ids": [
+          108302,
+          108303,
+          108304,
+          108305
+        ],
+        "different_command_ids": [
+          108302,
+          108303,
+          108304,
+          108305
+        ],
+        "fewer_exits": 4,
+        "more_exits": 0,
+        "fewer_exit_ids": [
+          108302,
+          108303,
+          108304,
+          108305
+        ],
+        "strict_ids": [
+          108302,
+          108303,
+          108304
+        ],
+        "exit_reduction": 5
+      }
+    },
+    "108302": {
+      "C_pre": {
+        "n": 8,
+        "net": 3,
+        "gross_gain": 3,
+        "gross_loss": 0,
+        "both_success": 0,
+        "both_fail": 5,
+        "gain_ids": [
+          108301,
+          108304,
+          108305
+        ],
+        "loss_ids": [],
+        "exposure": 8,
+        "exposure_ids": [
+          108301,
+          108303,
+          108304,
+          108305
+        ],
+        "different_command_ids": [
+          108301,
+          108303,
+          108304,
+          108305
+        ],
+        "fewer_exits": 5,
+        "more_exits": 0,
+        "fewer_exit_ids": [
+          108301,
+          108304,
+          108305
+        ],
+        "strict_ids": [
+          108301,
+          108304,
+          108305
+        ],
+        "exit_reduction": 6
+      },
+      "V_pre": {
+        "n": 8,
+        "net": 3,
+        "gross_gain": 3,
+        "gross_loss": 0,
+        "both_success": 1,
+        "both_fail": 4,
+        "gain_ids": [
+          108301,
+          108303,
+          108304
+        ],
+        "loss_ids": [],
+        "exposure": 8,
+        "exposure_ids": [
+          108301,
+          108303,
+          108304,
+          108305
+        ],
+        "different_command_ids": [
+          108301,
+          108303,
+          108304,
+          108305
+        ],
+        "fewer_exits": 4,
+        "more_exits": 0,
+        "fewer_exit_ids": [
+          108301,
+          108303,
+          108304,
+          108305
+        ],
+        "strict_ids": [
+          108301,
+          108303,
+          108304
+        ],
+        "exit_reduction": 5
+      }
+    },
+    "108303": {
+      "C_pre": {
+        "n": 8,
+        "net": 3,
+        "gross_gain": 3,
+        "gross_loss": 0,
+        "both_success": 0,
+        "both_fail": 5,
+        "gain_ids": [
+          108301,
+          108304,
+          108305
+        ],
+        "loss_ids": [],
+        "exposure": 8,
+        "exposure_ids": [
+          108301,
+          108302,
+          108304,
+          108305
+        ],
+        "different_command_ids": [
+          108301,
+          108302,
+          108304,
+          108305
+        ],
+        "fewer_exits": 7,
+        "more_exits": 0,
+        "fewer_exit_ids": [
+          108301,
+          108302,
+          108304,
+          108305
+        ],
+        "strict_ids": [
+          108301,
+          108304,
+          108305
+        ],
+        "exit_reduction": 8
+      },
+      "V_pre": {
+        "n": 8,
+        "net": 3,
+        "gross_gain": 3,
+        "gross_loss": 0,
+        "both_success": 1,
+        "both_fail": 4,
+        "gain_ids": [
+          108301,
+          108302,
+          108304
+        ],
+        "loss_ids": [],
+        "exposure": 8,
+        "exposure_ids": [
+          108301,
+          108302,
+          108304,
+          108305
+        ],
+        "different_command_ids": [
+          108301,
+          108302,
+          108304,
+          108305
+        ],
+        "fewer_exits": 4,
+        "more_exits": 0,
+        "fewer_exit_ids": [
+          108301,
+          108302,
+          108304,
+          108305
+        ],
+        "strict_ids": [
+          108301,
+          108302,
+          108304
+        ],
+        "exit_reduction": 5
+      }
+    },
+    "108304": {
+      "C_pre": {
+        "n": 8,
+        "net": 2,
+        "gross_gain": 2,
+        "gross_loss": 0,
+        "both_success": 0,
+        "both_fail": 6,
+        "gain_ids": [
+          108301,
+          108305
+        ],
+        "loss_ids": [],
+        "exposure": 8,
+        "exposure_ids": [
+          108301,
+          108302,
+          108303,
+          108305
+        ],
+        "different_command_ids": [
+          108301,
+          108302,
+          108303,
+          108305
+        ],
+        "fewer_exits": 5,
+        "more_exits": 0,
+        "fewer_exit_ids": [
+          108301,
+          108302,
+          108305
+        ],
+        "strict_ids": [
+          108301,
+          108305
+        ],
+        "exit_reduction": 5
+      },
+      "V_pre": {
+        "n": 8,
+        "net": 3,
+        "gross_gain": 3,
+        "gross_loss": 0,
+        "both_success": 1,
+        "both_fail": 4,
+        "gain_ids": [
+          108301,
+          108302,
+          108303
+        ],
+        "loss_ids": [],
+        "exposure": 8,
+        "exposure_ids": [
+          108301,
+          108302,
+          108303,
+          108305
+        ],
+        "different_command_ids": [
+          108301,
+          108302,
+          108303,
+          108305
+        ],
+        "fewer_exits": 4,
+        "more_exits": 0,
+        "fewer_exit_ids": [
+          108301,
+          108302,
+          108303,
+          108305
+        ],
+        "strict_ids": [
+          108301,
+          108302,
+          108303
+        ],
+        "exit_reduction": 5
+      }
+    },
+    "108305": {
+      "C_pre": {
+        "n": 8,
+        "net": 2,
+        "gross_gain": 2,
+        "gross_loss": 0,
+        "both_success": 0,
+        "both_fail": 6,
+        "gain_ids": [
+          108301,
+          108304
+        ],
+        "loss_ids": [],
+        "exposure": 8,
+        "exposure_ids": [
+          108301,
+          108302,
+          108303,
+          108304
+        ],
+        "different_command_ids": [
+          108301,
+          108302,
+          108303,
+          108304
+        ],
+        "fewer_exits": 5,
+        "more_exits": 0,
+        "fewer_exit_ids": [
+          108301,
+          108302,
+          108304
+        ],
+        "strict_ids": [
+          108301,
+          108304
+        ],
+        "exit_reduction": 6
+      },
+      "V_pre": {
+        "n": 8,
+        "net": 4,
+        "gross_gain": 4,
+        "gross_loss": 0,
+        "both_success": 0,
+        "both_fail": 4,
+        "gain_ids": [
+          108301,
+          108302,
+          108303,
+          108304
+        ],
+        "loss_ids": [],
+        "exposure": 8,
+        "exposure_ids": [
+          108301,
+          108302,
+          108303,
+          108304
+        ],
+        "different_command_ids": [
+          108301,
+          108302,
+          108303,
+          108304
+        ],
+        "fewer_exits": 4,
+        "more_exits": 0,
+        "fewer_exit_ids": [
+          108301,
+          108302,
+          108303,
+          108304
+        ],
+        "strict_ids": [
+          108301,
+          108302,
+          108303,
+          108304
+        ],
+        "exit_reduction": 4
+      }
+    }
+  },
+  "operations": {
+    "episodes": 80,
+    "mpc_episodes": 80,
+    "world": 80,
+    "measurement": 23040,
+    "outer": 10871,
+    "solves": 10871,
+    "bottom_start": 10871,
+    "bottom_iter": 80816,
+    "bottom_returns": 10871,
+    "inner": 43473,
+    "phys": 230400,
+    "fits": 4151
+  },
+  "new_severe": [],
+  "errors": [],
+  "independent_QR": 4151,
+  "audit_CPU_s": 0.796875,
+  "audit_wall_s": 0.7939371999818832,
+  "training": 0
+}

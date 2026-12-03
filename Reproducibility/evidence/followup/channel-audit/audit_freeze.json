@@ -1,0 +1,27 @@
+{
+  "job": "LF-R02-A01-J0001",
+  "sha256": {
+    "complete_audit.py": "e449e87b68ba103c3971b7c224d4408b30c51cefb5872d47ad7d4f4fd40b225f",
+    "corrected_diagnostics.py": "bec7c2f2f25da6db41c0620b28ece3b6599209f831489fafbe39e69f8f2acf8c",
+    "preview_states.py": "8e94dbdbdf9e600966129f96c6943b152e4bebfa3fb792a3cd78fb3cc865dd8b",
+    "audit_fixtures.py": "4b60d263b4c5180f5d9acedf26d93115d1afb64f33b7c095b681140550e67dd8",
+    "protocol.json": "1af8f8162c3e47295c050f51482697c7020af335719c920a55b06b60b503b24f",
+    "..\\web\\LF_DECISION_003.txt": "2439da40310b5a9114be188b4e7531ea55f9f0e9e6b3e5f87fe26000c3e60e10",
+    "..\\event_clock.py": "8d24b599d032f8eadc70a8cce1ed1f572ae67d6987dae096dc7993d207d93056",
+    "..\\prefix_comparison.py": "3cbab4ebc7c86d3c69d2d8a12caf3a9f4089bedb24f68237d743d1b055d65a68",
+    "..\\LF-R02-E01\\diagnostics.py": "9a57b62c0c2bab01e59dbcacc0a5f15bafbd727571512d90b68476cff14e181b",
+    "..\\LF-R02-E01\\factorial.py": "69aadd9ef9538a988e9aa3a8138e5fd9175b2cc9f28ea194973bc6d28b87ce45",
+    "..\\LF-R02-E01\\channel_driver.py": "8398b7c65bdbadba0df1e667710a9aea04f3a554050a8b06cfc6cb6755fe58d5",
+    "..\\LF-R02-E01\\protocol.json": "7f35b0c24112f8a0d0f046f17bdb66d09f59873cb1f01d49b1b10b0a5050aed8",
+    "..\\LF-R02-E01\\roster.json": "9cd7b18ac51f9b704c3448856ff551d0ea2a54439d5ee8f3c22a23d9bc2c2a2d",
+    "..\\LF-R02-E01\\LF-R02-E01-J0001\\resource_receipt.json": "98b6f9c59043bdd3905d83fead2007e0e60efb3bc91bdcd8ad10c615ac7cd355",
+    "..\\LF-R02-E01\\LF-R02-E01-J0001\\failure.log": "de39fb336250b6c874616f93653a513158144d6985627c5308c2a4a435dcce0d",
+    "..\\LF-R02-E01\\LF-R02-E01-J0001\\flights.jsonl": "4ac9f389f18bdfe57ca5759742e83f78803dfb6b39be3105e2d55e3e575c068a",
+    "..\\LF-R02-E01\\execution_freeze.json": "781d6b75851b80645cb925bdf994753c98a7d9279db08d1eecbb843d4faec697"
+  },
+  "utc": "2026-11-30T05:30:38.407746+00:00",
+  "diff_sha256": "361282572a224b27af30ff504b7c688d522eb1d4e3d00e7d6d48e422c1792374",
+  "original_statistic_sha256": "69aadd9ef9538a988e9aa3a8138e5fd9175b2cc9f28ea194973bc6d28b87ce45",
+  "read1": "2026-11-30T05:26:33.792000+00:00",
+  "original_flight_freeze_sha256": "781d6b75851b80645cb925bdf994753c98a7d9279db08d1eecbb843d4faec697"
+}

@@ -1,0 +1,16 @@
+{
+  "status_counts": {
+    "BASELINE_INACTIVE": 26880,
+    "VALID_H_BEFORE_RECOVERY": 2880,
+    "VALID_C_AFTER_RECOVERY_BEFORE_CHANNEL_SWITCH": 2800,
+    "VALID_POST_BRANCH_00": 2618,
+    "VALID_POST_BRANCH_10": 2344,
+    "VALID_POST_BRANCH_01": 2430,
+    "VALID_POST_BRANCH_11": 2384
+  },
+  "unknown_rows": 0,
+  "original_registration_preserved": true,
+  "fixed_formula_max_abs": 0.0,
+  "old_raw_written": 0,
+  "science_status": "ORIGINAL_MOTION_PREVIEW_EFFECT_INSUFFICIENT_FOR_CHANNEL_ATTRIBUTION"
+}

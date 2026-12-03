@@ -1,0 +1,27 @@
+{
+  "sha256": {
+    "study.py": "235fbde4928a487183ff487e38515a07d254fde4a0fa8f9180db3c7577cc0c9f",
+    "protocol.json": "987a274caba611831437e6b970f4a878400d21ec45ff0267278443b9ffb6b877",
+    "..\\web\\LF_DECISION_004.txt": "b13c49fcb78473c6c6cf68c286df06cde9790226f2755db668e5a448e9e1ca85",
+    "..\\event_clock.py": "8d24b599d032f8eadc70a8cce1ed1f572ae67d6987dae096dc7993d207d93056",
+    "..\\..\\Drones_Final_Submission\\Reproducibility\\protocols\\extension\\plan.json": "a071a6b3632cbd6d189d83cc2ea6b16c8f6ebe04302b016b4a2fbfbc38710ac8",
+    "..\\..\\Drones_Final_Submission\\Reproducibility\\manifest\\new_raw_files.csv": "80ab31d5b5245973851aab91d34f6746e4411eae8d1369fce4e89604463442f1",
+    "..\\..\\Drones_Final_Submission\\Reproducibility\\statistics\\extension_trials.csv": "6f2b59239eb0df4a5f652b9860ee49144e114666708798cf430688e8e417ac46",
+    "..\\LF-R02-E01\\roster.json": "9cd7b18ac51f9b704c3448856ff551d0ea2a54439d5ee8f3c22a23d9bc2c2a2d",
+    "..\\LF-R02-E01\\execution_freeze.json": "781d6b75851b80645cb925bdf994753c98a7d9279db08d1eecbb843d4faec697",
+    "..\\LF-R02-E01\\channel_driver.py": "8398b7c65bdbadba0df1e667710a9aea04f3a554050a8b06cfc6cb6755fe58d5",
+    "..\\channel-audit\\file_identities.jsonl": "65e81e828ad7de0ac46c0499bffebd3ada97e1366c75a44cf3dc1423e4276ff1",
+    "..\\channel-audit\\LF-R02-A01-J0001\\independent_blocks.jsonl": "9abdc4d51688c03b19606fbabe2d91fefefbc70d5bc18a428d0bd6ad560e1d2a",
+    "..\\..\\Drones_Final_Submission\\Reproducibility\\extension\\run.py": "c600fc85c079d6c3d1cd047003f959285c6ee7ec788783d1e00d3f33614aee22",
+    "..\\..\\Drones_Final_Submission\\Reproducibility\\extension\\flight.py": "701acc3cb1684feca5627ffd1cb39dd1fb474d78619b9314b1c254e152560821",
+    "..\\..\\Drones_Final_Submission\\Reproducibility\\extension\\episode_driver.py": "18f77f5101a11be03607fdc2e99a3e32d429e7a074b5327927e48d94d4616035",
+    "..\\..\\Drones_Final_Submission\\Reproducibility\\extension\\storage.py": "3ae30ff87d11ada22c57915741022863aed2e8c8c0232690854d16ddf7b33325",
+    "..\\..\\Drones_Final_Submission\\Reproducibility\\source\\native\\control6.py": "6f2479c90e2d2be47ac1a246c80d303b5b952aa9935036776332caac08388ccb",
+    "..\\..\\Drones_Final_Submission\\Reproducibility\\source\\native\\control7.py": "4fdaa34f9db20b8e29669701f54ffbdb4059afa523d50e0efde52b210c84472a",
+    "..\\..\\Drones_Final_Submission\\Reproducibility\\source\\native\\motion110.py": "db552afcb38028c400a33d067ec5812a1384e05d3cbbf6e0aab18063925d2b74",
+    "..\\..\\Drones_Final_Submission\\Reproducibility\\landing_repro\\operators.py": "cdce33f0db16ae834ac29ff2ec567f0ab6ab3e677d85db84615f82ffabde4df2"
+  },
+  "utc": "2026-11-30T05:46:37.929575+00:00",
+  "source": "original StudySupervisor.choose descent floor and post-command gate[7]",
+  "matching": "R02 and C3 IDs ascending; adjacency by max distance, sum, then fixed C3 ID; augmenting paths."
+}

@@ -1,0 +1,1308 @@
+{
+  "effects": {
+    "11": {
+      "A": 0.05,
+      "B": 0.05,
+      "R": 0.0
+    },
+    "12": {
+      "A": 0.325,
+      "B": 0.325,
+      "R": 0.0
+    },
+    "13": {
+      "A": 0.4,
+      "B": 0.4,
+      "R": 0.0
+    }
+  },
+  "changes": {
+    "11_12": {
+      "net_units": 11,
+      "arm_units": {
+        "NC": 16,
+        "NV": -4,
+        "LC": -13,
+        "LV": 12
+      },
+      "positive": 9,
+      "negative": 1,
+      "tied": 10,
+      "largest_absolute_scenarios": [
+        730000003,
+        730000009,
+        730000013
+      ],
+      "largest_abs_share": 0.15384615384615385,
+      "largest_abs_units": 2.0,
+      "largest_abs_over_abs_net": 0.18181818181818182,
+      "loo_range": [
+        0.23684210526315788,
+        0.3157894736842105
+      ],
+      "actual_change": 0.275,
+      "clock_change": 0.275,
+      "residual_change": 0.0
+    },
+    "12_13": {
+      "net_units": 3,
+      "arm_units": {
+        "NC": 12,
+        "NV": -9,
+        "LC": -10,
+        "LV": 10
+      },
+      "positive": 6,
+      "negative": 4,
+      "tied": 10,
+      "largest_absolute_scenarios": [
+        730000019
+      ],
+      "largest_abs_share": 0.23076923076923078,
+      "largest_abs_units": 3.0,
+      "largest_abs_over_abs_net": 1.0,
+      "loo_range": [
+        0.0,
+        0.13157894736842105
+      ],
+      "actual_change": 0.075,
+      "clock_change": 0.075,
+      "residual_change": 0.0
+    },
+    "11_13": {
+      "net_units": 14,
+      "arm_units": {
+        "NC": 28,
+        "NV": -13,
+        "LC": -23,
+        "LV": 22
+      },
+      "positive": 10,
+      "negative": 1,
+      "tied": 9,
+      "largest_absolute_scenarios": [
+        730000019
+      ],
+      "largest_abs_share": 0.1875,
+      "largest_abs_units": 3.0,
+      "largest_abs_over_abs_net": 0.21428571428571427,
+      "loo_range": [
+        0.2894736842105263,
+        0.39473684210526316
+      ],
+      "actual_change": 0.35,
+      "clock_change": 0.35,
+      "residual_change": 0.0
+    }
+  },
+  "completion_bands": {
+    "by_11": 24,
+    "none": 50,
+    "12_to_13": 41,
+    "11_to_12": 45
+  },
+  "zero_at_11": {
+    "within_schedule_equal_contrasts": 5,
+    "all_eight_fail": 13
+  },
+  "stratified_gross": [
+    {
+      "view": "actual",
+      "deadline": 11,
+      "schedule": "EE",
+      "regime": "L",
+      "classification": "V_gain",
+      "count": 3
+    },
+    {
+      "view": "actual",
+      "deadline": 11,
+      "schedule": "EE",
+      "regime": "L",
+      "classification": "both_complete",
+      "count": 4
+    },
+    {
+      "view": "actual",
+      "deadline": 11,
+      "schedule": "EE",
+      "regime": "L",
+      "classification": "both_fail",
+      "count": 13
+    },
+    {
+      "view": "actual",
+      "deadline": 11,
+      "schedule": "EE",
+      "regime": "N",
+      "classification": "V_gain",
+      "count": 1
+    },
+    {
+      "view": "actual",
+      "deadline": 11,
+      "schedule": "EE",
+      "regime": "N",
+      "classification": "both_complete",
+      "count": 6
+    },
+    {
+      "view": "actual",
+      "deadline": 11,
+      "schedule": "EE",
+      "regime": "N",
+      "classification": "both_fail",
+      "count": 13
+    },
+    {
+      "view": "actual",
+      "deadline": 11,
+      "schedule": "LL",
+      "regime": "L",
+      "classification": "both_fail",
+      "count": 20
+    },
+    {
+      "view": "actual",
+      "deadline": 11,
+      "schedule": "LL",
+      "regime": "N",
+      "classification": "both_fail",
+      "count": 20
+    },
+    {
+      "view": "actual",
+      "deadline": 11,
+      "schedule": "all",
+      "regime": "L",
+      "classification": "V_gain",
+      "count": 3
+    },
+    {
+      "view": "actual",
+      "deadline": 11,
+      "schedule": "all",
+      "regime": "L",
+      "classification": "both_complete",
+      "count": 4
+    },
+    {
+      "view": "actual",
+      "deadline": 11,
+      "schedule": "all",
+      "regime": "L",
+      "classification": "both_fail",
+      "count": 33
+    },
+    {
+      "view": "actual",
+      "deadline": 11,
+      "schedule": "all",
+      "regime": "N",
+      "classification": "V_gain",
+      "count": 1
+    },
+    {
+      "view": "actual",
+      "deadline": 11,
+      "schedule": "all",
+      "regime": "N",
+      "classification": "both_complete",
+      "count": 6
+    },
+    {
+      "view": "actual",
+      "deadline": 11,
+      "schedule": "all",
+      "regime": "N",
+      "classification": "both_fail",
+      "count": 33
+    },
+    {
+      "view": "actual",
+      "deadline": 12,
+      "schedule": "EE",
+      "regime": "L",
+      "classification": "V_gain",
+      "count": 5
+    },
+    {
+      "view": "actual",
+      "deadline": 12,
+      "schedule": "EE",
+      "regime": "L",
+      "classification": "V_loss",
+      "count": 2
+    },
+    {
+      "view": "actual",
+      "deadline": 12,
+      "schedule": "EE",
+      "regime": "L",
+      "classification": "both_complete",
+      "count": 8
+    },
+    {
+      "view": "actual",
+      "deadline": 12,
+      "schedule": "EE",
+      "regime": "L",
+      "classification": "both_fail",
+      "count": 5
+    },
+    {
+      "view": "actual",
+      "deadline": 12,
+      "schedule": "EE",
+      "regime": "N",
+      "classification": "V_gain",
+      "count": 2
+    },
+    {
+      "view": "actual",
+      "deadline": 12,
+      "schedule": "EE",
+      "regime": "N",
+      "classification": "V_loss",
+      "count": 7
+    },
+    {
+      "view": "actual",
+      "deadline": 12,
+      "schedule": "EE",
+      "regime": "N",
+      "classification": "both_complete",
+      "count": 8
+    },
+    {
+      "view": "actual",
+      "deadline": 12,
+      "schedule": "EE",
+      "regime": "N",
+      "classification": "both_fail",
+      "count": 3
+    },
+    {
+      "view": "actual",
+      "deadline": 12,
+      "schedule": "LL",
+      "regime": "L",
+      "classification": "V_loss",
+      "count": 1
+    },
+    {
+      "view": "actual",
+      "deadline": 12,
+      "schedule": "LL",
+      "regime": "L",
+      "classification": "both_complete",
+      "count": 6
+    },
+    {
+      "view": "actual",
+      "deadline": 12,
+      "schedule": "LL",
+      "regime": "L",
+      "classification": "both_fail",
+      "count": 13
+    },
+    {
+      "view": "actual",
+      "deadline": 12,
+      "schedule": "LL",
+      "regime": "N",
+      "classification": "V_loss",
+      "count": 6
+    },
+    {
+      "view": "actual",
+      "deadline": 12,
+      "schedule": "LL",
+      "regime": "N",
+      "classification": "both_complete",
+      "count": 1
+    },
+    {
+      "view": "actual",
+      "deadline": 12,
+      "schedule": "LL",
+      "regime": "N",
+      "classification": "both_fail",
+      "count": 13
+    },
+    {
+      "view": "actual",
+      "deadline": 12,
+      "schedule": "all",
+      "regime": "L",
+      "classification": "V_gain",
+      "count": 5
+    },
+    {
+      "view": "actual",
+      "deadline": 12,
+      "schedule": "all",
+      "regime": "L",
+      "classification": "V_loss",
+      "count": 3
+    },
+    {
+      "view": "actual",
+      "deadline": 12,
+      "schedule": "all",
+      "regime": "L",
+      "classification": "both_complete",
+      "count": 14
+    },
+    {
+      "view": "actual",
+      "deadline": 12,
+      "schedule": "all",
+      "regime": "L",
+      "classification": "both_fail",
+      "count": 18
+    },
+    {
+      "view": "actual",
+      "deadline": 12,
+      "schedule": "all",
+      "regime": "N",
+      "classification": "V_gain",
+      "count": 2
+    },
+    {
+      "view": "actual",
+      "deadline": 12,
+      "schedule": "all",
+      "regime": "N",
+      "classification": "V_loss",
+      "count": 13
+    },
+    {
+      "view": "actual",
+      "deadline": 12,
+      "schedule": "all",
+      "regime": "N",
+      "classification": "both_complete",
+      "count": 9
+    },
+    {
+      "view": "actual",
+      "deadline": 12,
+      "schedule": "all",
+      "regime": "N",
+      "classification": "both_fail",
+      "count": 16
+    },
+    {
+      "view": "actual",
+      "deadline": 13,
+      "schedule": "EE",
+      "regime": "L",
+      "classification": "V_gain",
+      "count": 4
+    },
+    {
+      "view": "actual",
+      "deadline": 13,
+      "schedule": "EE",
+      "regime": "L",
+      "classification": "V_loss",
+      "count": 1
+    },
+    {
+      "view": "actual",
+      "deadline": 13,
+      "schedule": "EE",
+      "regime": "L",
+      "classification": "both_complete",
+      "count": 14
+    },
+    {
+      "view": "actual",
+      "deadline": 13,
+      "schedule": "EE",
+      "regime": "L",
+      "classification": "both_fail",
+      "count": 1
+    },
+    {
+      "view": "actual",
+      "deadline": 13,
+      "schedule": "EE",
+      "regime": "N",
+      "classification": "V_gain",
+      "count": 1
+    },
+    {
+      "view": "actual",
+      "deadline": 13,
+      "schedule": "EE",
+      "regime": "N",
+      "classification": "V_loss",
+      "count": 6
+    },
+    {
+      "view": "actual",
+      "deadline": 13,
+      "schedule": "EE",
+      "regime": "N",
+      "classification": "both_complete",
+      "count": 13
+    },
+    {
+      "view": "actual",
+      "deadline": 13,
+      "schedule": "LL",
+      "regime": "L",
+      "classification": "V_gain",
+      "count": 2
+    },
+    {
+      "view": "actual",
+      "deadline": 13,
+      "schedule": "LL",
+      "regime": "L",
+      "classification": "V_loss",
+      "count": 3
+    },
+    {
+      "view": "actual",
+      "deadline": 13,
+      "schedule": "LL",
+      "regime": "L",
+      "classification": "both_complete",
+      "count": 9
+    },
+    {
+      "view": "actual",
+      "deadline": 13,
+      "schedule": "LL",
+      "regime": "L",
+      "classification": "both_fail",
+      "count": 6
+    },
+    {
+      "view": "actual",
+      "deadline": 13,
+      "schedule": "LL",
+      "regime": "N",
+      "classification": "V_loss",
+      "count": 9
+    },
+    {
+      "view": "actual",
+      "deadline": 13,
+      "schedule": "LL",
+      "regime": "N",
+      "classification": "both_complete",
+      "count": 6
+    },
+    {
+      "view": "actual",
+      "deadline": 13,
+      "schedule": "LL",
+      "regime": "N",
+      "classification": "both_fail",
+      "count": 5
+    },
+    {
+      "view": "actual",
+      "deadline": 13,
+      "schedule": "all",
+      "regime": "L",
+      "classification": "V_gain",
+      "count": 6
+    },
+    {
+      "view": "actual",
+      "deadline": 13,
+      "schedule": "all",
+      "regime": "L",
+      "classification": "V_loss",
+      "count": 4
+    },
+    {
+      "view": "actual",
+      "deadline": 13,
+      "schedule": "all",
+      "regime": "L",
+      "classification": "both_complete",
+      "count": 23
+    },
+    {
+      "view": "actual",
+      "deadline": 13,
+      "schedule": "all",
+      "regime": "L",
+      "classification": "both_fail",
+      "count": 7
+    },
+    {
+      "view": "actual",
+      "deadline": 13,
+      "schedule": "all",
+      "regime": "N",
+      "classification": "V_gain",
+      "count": 1
+    },
+    {
+      "view": "actual",
+      "deadline": 13,
+      "schedule": "all",
+      "regime": "N",
+      "classification": "V_loss",
+      "count": 15
+    },
+    {
+      "view": "actual",
+      "deadline": 13,
+      "schedule": "all",
+      "regime": "N",
+      "classification": "both_complete",
+      "count": 19
+    },
+    {
+      "view": "actual",
+      "deadline": 13,
+      "schedule": "all",
+      "regime": "N",
+      "classification": "both_fail",
+      "count": 5
+    },
+    {
+      "view": "long",
+      "deadline": 11,
+      "schedule": "EE",
+      "regime": "L",
+      "classification": "V_gain",
+      "count": 3
+    },
+    {
+      "view": "long",
+      "deadline": 11,
+      "schedule": "EE",
+      "regime": "L",
+      "classification": "both_complete",
+      "count": 4
+    },
+    {
+      "view": "long",
+      "deadline": 11,
+      "schedule": "EE",
+      "regime": "L",
+      "classification": "both_fail",
+      "count": 13
+    },
+    {
+      "view": "long",
+      "deadline": 11,
+      "schedule": "EE",
+      "regime": "N",
+      "classification": "V_gain",
+      "count": 1
+    },
+    {
+      "view": "long",
+      "deadline": 11,
+      "schedule": "EE",
+      "regime": "N",
+      "classification": "both_complete",
+      "count": 6
+    },
+    {
+      "view": "long",
+      "deadline": 11,
+      "schedule": "EE",
+      "regime": "N",
+      "classification": "both_fail",
+      "count": 13
+    },
+    {
+      "view": "long",
+      "deadline": 11,
+      "schedule": "LL",
+      "regime": "L",
+      "classification": "both_fail",
+      "count": 20
+    },
+    {
+      "view": "long",
+      "deadline": 11,
+      "schedule": "LL",
+      "regime": "N",
+      "classification": "both_fail",
+      "count": 20
+    },
+    {
+      "view": "long",
+      "deadline": 11,
+      "schedule": "all",
+      "regime": "L",
+      "classification": "V_gain",
+      "count": 3
+    },
+    {
+      "view": "long",
+      "deadline": 11,
+      "schedule": "all",
+      "regime": "L",
+      "classification": "both_complete",
+      "count": 4
+    },
+    {
+      "view": "long",
+      "deadline": 11,
+      "schedule": "all",
+      "regime": "L",
+      "classification": "both_fail",
+      "count": 33
+    },
+    {
+      "view": "long",
+      "deadline": 11,
+      "schedule": "all",
+      "regime": "N",
+      "classification": "V_gain",
+      "count": 1
+    },
+    {
+      "view": "long",
+      "deadline": 11,
+      "schedule": "all",
+      "regime": "N",
+      "classification": "both_complete",
+      "count": 6
+    },
+    {
+      "view": "long",
+      "deadline": 11,
+      "schedule": "all",
+      "regime": "N",
+      "classification": "both_fail",
+      "count": 33
+    },
+    {
+      "view": "long",
+      "deadline": 12,
+      "schedule": "EE",
+      "regime": "L",
+      "classification": "V_gain",
+      "count": 5
+    },
+    {
+      "view": "long",
+      "deadline": 12,
+      "schedule": "EE",
+      "regime": "L",
+      "classification": "V_loss",
+      "count": 2
+    },
+    {
+      "view": "long",
+      "deadline": 12,
+      "schedule": "EE",
+      "regime": "L",
+      "classification": "both_complete",
+      "count": 8
+    },
+    {
+      "view": "long",
+      "deadline": 12,
+      "schedule": "EE",
+      "regime": "L",
+      "classification": "both_fail",
+      "count": 5
+    },
+    {
+      "view": "long",
+      "deadline": 12,
+      "schedule": "EE",
+      "regime": "N",
+      "classification": "V_gain",
+      "count": 2
+    },
+    {
+      "view": "long",
+      "deadline": 12,
+      "schedule": "EE",
+      "regime": "N",
+      "classification": "V_loss",
+      "count": 7
+    },
+    {
+      "view": "long",
+      "deadline": 12,
+      "schedule": "EE",
+      "regime": "N",
+      "classification": "both_complete",
+      "count": 8
+    },
+    {
+      "view": "long",
+      "deadline": 12,
+      "schedule": "EE",
+      "regime": "N",
+      "classification": "both_fail",
+      "count": 3
+    },
+    {
+      "view": "long",
+      "deadline": 12,
+      "schedule": "LL",
+      "regime": "L",
+      "classification": "V_loss",
+      "count": 1
+    },
+    {
+      "view": "long",
+      "deadline": 12,
+      "schedule": "LL",
+      "regime": "L",
+      "classification": "both_complete",
+      "count": 6
+    },
+    {
+      "view": "long",
+      "deadline": 12,
+      "schedule": "LL",
+      "regime": "L",
+      "classification": "both_fail",
+      "count": 13
+    },
+    {
+      "view": "long",
+      "deadline": 12,
+      "schedule": "LL",
+      "regime": "N",
+      "classification": "V_loss",
+      "count": 6
+    },
+    {
+      "view": "long",
+      "deadline": 12,
+      "schedule": "LL",
+      "regime": "N",
+      "classification": "both_complete",
+      "count": 1
+    },
+    {
+      "view": "long",
+      "deadline": 12,
+      "schedule": "LL",
+      "regime": "N",
+      "classification": "both_fail",
+      "count": 13
+    },
+    {
+      "view": "long",
+      "deadline": 12,
+      "schedule": "all",
+      "regime": "L",
+      "classification": "V_gain",
+      "count": 5
+    },
+    {
+      "view": "long",
+      "deadline": 12,
+      "schedule": "all",
+      "regime": "L",
+      "classification": "V_loss",
+      "count": 3
+    },
+    {
+      "view": "long",
+      "deadline": 12,
+      "schedule": "all",
+      "regime": "L",
+      "classification": "both_complete",
+      "count": 14
+    },
+    {
+      "view": "long",
+      "deadline": 12,
+      "schedule": "all",
+      "regime": "L",
+      "classification": "both_fail",
+      "count": 18
+    },
+    {
+      "view": "long",
+      "deadline": 12,
+      "schedule": "all",
+      "regime": "N",
+      "classification": "V_gain",
+      "count": 2
+    },
+    {
+      "view": "long",
+      "deadline": 12,
+      "schedule": "all",
+      "regime": "N",
+      "classification": "V_loss",
+      "count": 13
+    },
+    {
+      "view": "long",
+      "deadline": 12,
+      "schedule": "all",
+      "regime": "N",
+      "classification": "both_complete",
+      "count": 9
+    },
+    {
+      "view": "long",
+      "deadline": 12,
+      "schedule": "all",
+      "regime": "N",
+      "classification": "both_fail",
+      "count": 16
+    },
+    {
+      "view": "long",
+      "deadline": 13,
+      "schedule": "EE",
+      "regime": "L",
+      "classification": "V_gain",
+      "count": 4
+    },
+    {
+      "view": "long",
+      "deadline": 13,
+      "schedule": "EE",
+      "regime": "L",
+      "classification": "V_loss",
+      "count": 1
+    },
+    {
+      "view": "long",
+      "deadline": 13,
+      "schedule": "EE",
+      "regime": "L",
+      "classification": "both_complete",
+      "count": 14
+    },
+    {
+      "view": "long",
+      "deadline": 13,
+      "schedule": "EE",
+      "regime": "L",
+      "classification": "both_fail",
+      "count": 1
+    },
+    {
+      "view": "long",
+      "deadline": 13,
+      "schedule": "EE",
+      "regime": "N",
+      "classification": "V_gain",
+      "count": 1
+    },
+    {
+      "view": "long",
+      "deadline": 13,
+      "schedule": "EE",
+      "regime": "N",
+      "classification": "V_loss",
+      "count": 6
+    },
+    {
+      "view": "long",
+      "deadline": 13,
+      "schedule": "EE",
+      "regime": "N",
+      "classification": "both_complete",
+      "count": 13
+    },
+    {
+      "view": "long",
+      "deadline": 13,
+      "schedule": "LL",
+      "regime": "L",
+      "classification": "V_gain",
+      "count": 2
+    },
+    {
+      "view": "long",
+      "deadline": 13,
+      "schedule": "LL",
+      "regime": "L",
+      "classification": "V_loss",
+      "count": 3
+    },
+    {
+      "view": "long",
+      "deadline": 13,
+      "schedule": "LL",
+      "regime": "L",
+      "classification": "both_complete",
+      "count": 9
+    },
+    {
+      "view": "long",
+      "deadline": 13,
+      "schedule": "LL",
+      "regime": "L",
+      "classification": "both_fail",
+      "count": 6
+    },
+    {
+      "view": "long",
+      "deadline": 13,
+      "schedule": "LL",
+      "regime": "N",
+      "classification": "V_loss",
+      "count": 9
+    },
+    {
+      "view": "long",
+      "deadline": 13,
+      "schedule": "LL",
+      "regime": "N",
+      "classification": "both_complete",
+      "count": 6
+    },
+    {
+      "view": "long",
+      "deadline": 13,
+      "schedule": "LL",
+      "regime": "N",
+      "classification": "both_fail",
+      "count": 5
+    },
+    {
+      "view": "long",
+      "deadline": 13,
+      "schedule": "all",
+      "regime": "L",
+      "classification": "V_gain",
+      "count": 6
+    },
+    {
+      "view": "long",
+      "deadline": 13,
+      "schedule": "all",
+      "regime": "L",
+      "classification": "V_loss",
+      "count": 4
+    },
+    {
+      "view": "long",
+      "deadline": 13,
+      "schedule": "all",
+      "regime": "L",
+      "classification": "both_complete",
+      "count": 23
+    },
+    {
+      "view": "long",
+      "deadline": 13,
+      "schedule": "all",
+      "regime": "L",
+      "classification": "both_fail",
+      "count": 7
+    },
+    {
+      "view": "long",
+      "deadline": 13,
+      "schedule": "all",
+      "regime": "N",
+      "classification": "V_gain",
+      "count": 1
+    },
+    {
+      "view": "long",
+      "deadline": 13,
+      "schedule": "all",
+      "regime": "N",
+      "classification": "V_loss",
+      "count": 15
+    },
+    {
+      "view": "long",
+      "deadline": 13,
+      "schedule": "all",
+      "regime": "N",
+      "classification": "both_complete",
+      "count": 19
+    },
+    {
+      "view": "long",
+      "deadline": 13,
+      "schedule": "all",
+      "regime": "N",
+      "classification": "both_fail",
+      "count": 5
+    }
+  ],
+  "pair_transitions": [
+    {
+      "lo": 11,
+      "hi": 12,
+      "regime": "L",
+      "label": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+      "n": 9
+    },
+    {
+      "lo": 11,
+      "hi": 12,
+      "regime": "L",
+      "label": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+      "n": 3
+    },
+    {
+      "lo": 11,
+      "hi": 12,
+      "regime": "L",
+      "label": "ORIGINAL_TIE_BECOMES_V_ADVANTAGE",
+      "n": 3
+    },
+    {
+      "lo": 11,
+      "hi": 12,
+      "regime": "L",
+      "label": "PAIR_EFFECT_PERSISTS",
+      "n": 24
+    },
+    {
+      "lo": 11,
+      "hi": 12,
+      "regime": "L",
+      "label": "V_ADVANTAGE_DISAPPEARS",
+      "n": 1
+    },
+    {
+      "lo": 11,
+      "hi": 12,
+      "regime": "N",
+      "label": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+      "n": 3
+    },
+    {
+      "lo": 11,
+      "hi": 12,
+      "regime": "N",
+      "label": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+      "n": 13
+    },
+    {
+      "lo": 11,
+      "hi": 12,
+      "regime": "N",
+      "label": "ORIGINAL_TIE_BECOMES_V_ADVANTAGE",
+      "n": 1
+    },
+    {
+      "lo": 11,
+      "hi": 12,
+      "regime": "N",
+      "label": "PAIR_EFFECT_PERSISTS",
+      "n": 23
+    },
+    {
+      "lo": 11,
+      "hi": 13,
+      "regime": "L",
+      "label": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+      "n": 17
+    },
+    {
+      "lo": 11,
+      "hi": 13,
+      "regime": "L",
+      "label": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+      "n": 4
+    },
+    {
+      "lo": 11,
+      "hi": 13,
+      "regime": "L",
+      "label": "ORIGINAL_TIE_BECOMES_V_ADVANTAGE",
+      "n": 5
+    },
+    {
+      "lo": 11,
+      "hi": 13,
+      "regime": "L",
+      "label": "PAIR_EFFECT_PERSISTS",
+      "n": 12
+    },
+    {
+      "lo": 11,
+      "hi": 13,
+      "regime": "L",
+      "label": "V_ADVANTAGE_DISAPPEARS",
+      "n": 2
+    },
+    {
+      "lo": 11,
+      "hi": 13,
+      "regime": "N",
+      "label": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+      "n": 12
+    },
+    {
+      "lo": 11,
+      "hi": 13,
+      "regime": "N",
+      "label": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+      "n": 15
+    },
+    {
+      "lo": 11,
+      "hi": 13,
+      "regime": "N",
+      "label": "ORIGINAL_TIE_BECOMES_V_ADVANTAGE",
+      "n": 1
+    },
+    {
+      "lo": 11,
+      "hi": 13,
+      "regime": "N",
+      "label": "PAIR_EFFECT_PERSISTS",
+      "n": 11
+    },
+    {
+      "lo": 11,
+      "hi": 13,
+      "regime": "N",
+      "label": "V_ADVANTAGE_DISAPPEARS",
+      "n": 1
+    },
+    {
+      "lo": 12,
+      "hi": 13,
+      "regime": "L",
+      "label": "C_ADVANTAGE_DISAPPEARS",
+      "n": 2
+    },
+    {
+      "lo": 12,
+      "hi": 13,
+      "regime": "L",
+      "label": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+      "n": 5
+    },
+    {
+      "lo": 12,
+      "hi": 13,
+      "regime": "L",
+      "label": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+      "n": 3
+    },
+    {
+      "lo": 12,
+      "hi": 13,
+      "regime": "L",
+      "label": "ORIGINAL_TIE_BECOMES_V_ADVANTAGE",
+      "n": 3
+    },
+    {
+      "lo": 12,
+      "hi": 13,
+      "regime": "L",
+      "label": "PAIR_EFFECT_PERSISTS",
+      "n": 25
+    },
+    {
+      "lo": 12,
+      "hi": 13,
+      "regime": "L",
+      "label": "V_ADVANTAGE_DISAPPEARS",
+      "n": 2
+    },
+    {
+      "lo": 12,
+      "hi": 13,
+      "regime": "N",
+      "label": "C_ADVANTAGE_DISAPPEARS",
+      "n": 5
+    },
+    {
+      "lo": 12,
+      "hi": 13,
+      "regime": "N",
+      "label": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+      "n": 4
+    },
+    {
+      "lo": 12,
+      "hi": 13,
+      "regime": "N",
+      "label": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+      "n": 7
+    },
+    {
+      "lo": 12,
+      "hi": 13,
+      "regime": "N",
+      "label": "PAIR_EFFECT_PERSISTS",
+      "n": 23
+    },
+    {
+      "lo": 12,
+      "hi": 13,
+      "regime": "N",
+      "label": "V_ADVANTAGE_DISAPPEARS",
+      "n": 1
+    }
+  ],
+  "n_steps_where_interaction_changes": 55,
+  "job": "LF-R01-A01-J0001",
+  "status": "PASS_DEADLINE_ONLY_EXPLANATION_WITH_EVENT_LOCALIZATION",
+  "gates": {
+    "G0": true,
+    "G1": true,
+    "G2": true,
+    "G3": true,
+    "G4": true,
+    "G5": true
+  },
+  "prefix_classifications": {
+    "EXACT_RECORDED_PREFIX_MATCH": 480
+  },
+  "off_diagonal_agreements": 480,
+  "off_diagonal_counts": [
+    {
+      "lo": 11,
+      "hi": 12,
+      "long_minus_actual": 0,
+      "n": 160
+    },
+    {
+      "lo": 11,
+      "hi": 13,
+      "long_minus_actual": 0,
+      "n": 160
+    },
+    {
+      "lo": 12,
+      "hi": 13,
+      "long_minus_actual": 0,
+      "n": 160
+    }
+  ],
+  "unique_task_accounting": {
+    "historical_unique": 1144,
+    "historical_ids": 118,
+    "extension_unique": 1280,
+    "extension_ids": 40,
+    "total_unique": 2424,
+    "distinct_base_ids": 158,
+    "reference_C3_all": 320,
+    "shared_reference_160_counted_once": true
+  },
+  "independent_scenarios": 20,
+  "denominators": {
+    "scenarios": 20,
+    "records": 480,
+    "physical_steps": 1382400,
+    "observation_rows": 138240,
+    "actual_inner_calls": 257253,
+    "actual_outer_calls": 64340,
+    "comparisons": 480,
+    "paired_physics_steps": 1305600,
+    "endpoint_cells": 960,
+    "sweep_indicators": 76960
+  }
+}

@@ -1,0 +1,3 @@
+# R104 投递后文献核对
+
+Kholosi、Yayla、Söken 与 Kutlu，Ocean Engineering 368，128335，期刊期次为 2026-11-15。出版社可检索预览及作者所属高校摘要显示，该方法滚动更新预测触地时机，以在线估计的垂向响应调整下降，再用 Tau 层修正终端定时并降低冲击速度。已报告蒙特卡洛和 X-Plane 软件在环。预览明确将其建模范围集中于舰面垂向运动，终端横向制导由已有自动驾驶仪承担。直接打开出版社全文返回 403，未核实完整对照和所有评分细节。一般性的触地时刻预测、滚动更新或 Tau 终端修正均不能作为当前研究的原创依据。此处只为下一次原网页裁决补充依据，R104 原投递正文及哈希未修改。 [出版社预览](https://www.sciencedirect.com/science/article/abs/pii/S0029801826041697) · [METU 研究信息库](https://avesis.metu.edu.tr/yayin/27a2c5f4-6aa3-4595-ad1e-20474ae61415/adaptive-vtol-landing-scheduling-on-moving-marine-platforms-using-predictive-planning-and-tau-based-descent-refinement)

@@ -1,0 +1,322 @@
+[
+  {
+    "base": 108301,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108301,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108301,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108301,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108201,
+    "schedule": "EE",
+    "stratum": "nominal",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108201,
+    "schedule": "EE",
+    "stratum": "nominal",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108201,
+    "schedule": "LL",
+    "stratum": "nominal",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108201,
+    "schedule": "LL",
+    "stratum": "nominal",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108311,
+    "schedule": "EE",
+    "stratum": "high",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108311,
+    "schedule": "EE",
+    "stratum": "high",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108311,
+    "schedule": "LL",
+    "stratum": "high",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108311,
+    "schedule": "LL",
+    "stratum": "high",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108302,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108302,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108302,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108302,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108303,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108303,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108303,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108303,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108101,
+    "schedule": "EE",
+    "stratum": "constant",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108101,
+    "schedule": "EE",
+    "stratum": "constant",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108101,
+    "schedule": "LL",
+    "stratum": "constant",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108101,
+    "schedule": "LL",
+    "stratum": "constant",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108202,
+    "schedule": "EE",
+    "stratum": "nominal",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108202,
+    "schedule": "EE",
+    "stratum": "nominal",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108202,
+    "schedule": "LL",
+    "stratum": "nominal",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108202,
+    "schedule": "LL",
+    "stratum": "nominal",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108304,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108304,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108304,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108304,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108312,
+    "schedule": "EE",
+    "stratum": "high",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108312,
+    "schedule": "EE",
+    "stratum": "high",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108312,
+    "schedule": "LL",
+    "stratum": "high",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108312,
+    "schedule": "LL",
+    "stratum": "high",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108305,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108305,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108305,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 108305,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  }
+]

@@ -1,0 +1,1134 @@
+{
+  "status": "DEADLINE_CONTACT_ATTRIBUTION_NOT_SUFFICIENT",
+  "full": {
+    "C3": {
+      "arms": {
+        "NC": {
+          "Y": 47,
+          "Z": 65,
+          "E": 18,
+          "U": 0,
+          "n": 80,
+          "categories": {
+            "TIMELY": 47,
+            "NONE": 15,
+            "LATE": 18
+          }
+        },
+        "NV": {
+          "Y": 27,
+          "Z": 41,
+          "E": 14,
+          "U": 0,
+          "n": 80,
+          "categories": {
+            "TIMELY": 27,
+            "NONE": 39,
+            "LATE": 14
+          }
+        },
+        "LC": {
+          "Y": 33,
+          "Z": 45,
+          "E": 12,
+          "U": 0,
+          "n": 80,
+          "categories": {
+            "TIMELY": 33,
+            "NONE": 35,
+            "LATE": 12
+          }
+        },
+        "LV": {
+          "Y": 41,
+          "Z": 57,
+          "E": 16,
+          "U": 0,
+          "n": 80,
+          "categories": {
+            "TIMELY": 41,
+            "NONE": 23,
+            "LATE": 16
+          }
+        }
+      },
+      "paired": {
+        "N": {
+          "Y": {
+            "gain": 3,
+            "loss": 23,
+            "both_1": 24,
+            "both_0": 30,
+            "D": -0.25
+          },
+          "Z": {
+            "gain": 2,
+            "loss": 26,
+            "both_1": 39,
+            "both_0": 13,
+            "D": -0.3
+          },
+          "E": {
+            "gain": 4,
+            "loss": 8,
+            "both_1": 10,
+            "both_0": 58,
+            "D": -0.05
+          },
+          "U": {
+            "gain": 0,
+            "loss": 0,
+            "both_1": 0,
+            "both_0": 80,
+            "D": 0.0
+          },
+          "contact_pairs_V_C": {
+            "TIMELY/TIMELY": 24,
+            "NONE/NONE": 13,
+            "LATE/LATE": 10,
+            "NONE/TIMELY": 19,
+            "NONE/LATE": 7,
+            "LATE/TIMELY": 4,
+            "TIMELY/LATE": 1,
+            "TIMELY/NONE": 2
+          }
+        },
+        "L": {
+          "Y": {
+            "gain": 13,
+            "loss": 5,
+            "both_1": 28,
+            "both_0": 34,
+            "D": 0.1
+          },
+          "Z": {
+            "gain": 19,
+            "loss": 7,
+            "both_1": 38,
+            "both_0": 16,
+            "D": 0.15
+          },
+          "E": {
+            "gain": 12,
+            "loss": 8,
+            "both_1": 4,
+            "both_0": 56,
+            "D": 0.05
+          },
+          "U": {
+            "gain": 0,
+            "loss": 0,
+            "both_1": 0,
+            "both_0": 80,
+            "D": 0.0
+          },
+          "contact_pairs_V_C": {
+            "TIMELY/TIMELY": 28,
+            "NONE/NONE": 16,
+            "TIMELY/NONE": 10,
+            "LATE/LATE": 4,
+            "NONE/LATE": 5,
+            "LATE/TIMELY": 3,
+            "NONE/TIMELY": 2,
+            "LATE/NONE": 9,
+            "TIMELY/LATE": 3
+          }
+        }
+      }
+    },
+    "R02": {
+      "arms": {
+        "NC": {
+          "Y": 25,
+          "Z": 33,
+          "E": 8,
+          "U": 0,
+          "n": 40,
+          "categories": {
+            "TIMELY": 25,
+            "LATE": 8,
+            "NONE": 7
+          }
+        },
+        "NV": {
+          "Y": 12,
+          "Z": 20,
+          "E": 8,
+          "U": 0,
+          "n": 40,
+          "categories": {
+            "NONE": 20,
+            "TIMELY": 12,
+            "LATE": 8
+          }
+        },
+        "LC": {
+          "Y": 21,
+          "Z": 25,
+          "E": 4,
+          "U": 0,
+          "n": 40,
+          "categories": {
+            "TIMELY": 21,
+            "LATE": 4,
+            "NONE": 15
+          }
+        },
+        "LV": {
+          "Y": 17,
+          "Z": 28,
+          "E": 11,
+          "U": 0,
+          "n": 40,
+          "categories": {
+            "LATE": 11,
+            "NONE": 12,
+            "TIMELY": 17
+          }
+        }
+      },
+      "paired": {
+        "N": {
+          "Y": {
+            "gain": 0,
+            "loss": 13,
+            "both_1": 12,
+            "both_0": 15,
+            "D": -0.325
+          },
+          "Z": {
+            "gain": 1,
+            "loss": 14,
+            "both_1": 19,
+            "both_0": 6,
+            "D": -0.325
+          },
+          "E": {
+            "gain": 3,
+            "loss": 3,
+            "both_1": 5,
+            "both_0": 29,
+            "D": 0.0
+          },
+          "U": {
+            "gain": 0,
+            "loss": 0,
+            "both_1": 0,
+            "both_0": 40,
+            "D": 0.0
+          },
+          "contact_pairs_V_C": {
+            "NONE/TIMELY": 11,
+            "NONE/LATE": 3,
+            "TIMELY/TIMELY": 12,
+            "NONE/NONE": 6,
+            "LATE/TIMELY": 2,
+            "LATE/LATE": 5,
+            "LATE/NONE": 1
+          }
+        },
+        "L": {
+          "Y": {
+            "gain": 2,
+            "loss": 6,
+            "both_1": 15,
+            "both_0": 17,
+            "D": -0.1
+          },
+          "Z": {
+            "gain": 8,
+            "loss": 5,
+            "both_1": 20,
+            "both_0": 7,
+            "D": 0.075
+          },
+          "E": {
+            "gain": 9,
+            "loss": 2,
+            "both_1": 2,
+            "both_0": 27,
+            "D": 0.175
+          },
+          "U": {
+            "gain": 0,
+            "loss": 0,
+            "both_1": 0,
+            "both_0": 40,
+            "D": 0.0
+          },
+          "contact_pairs_V_C": {
+            "LATE/TIMELY": 3,
+            "NONE/LATE": 2,
+            "TIMELY/TIMELY": 15,
+            "NONE/NONE": 7,
+            "TIMELY/NONE": 2,
+            "LATE/NONE": 6,
+            "NONE/TIMELY": 3,
+            "LATE/LATE": 2
+          }
+        }
+      }
+    }
+  },
+  "by_schedule": {
+    "C3": {
+      "EE": {
+        "arms": {
+          "NC": {
+            "Y": 34,
+            "Z": 38,
+            "E": 4,
+            "U": 0,
+            "n": 40,
+            "categories": {
+              "TIMELY": 34,
+              "LATE": 4,
+              "NONE": 2
+            }
+          },
+          "NV": {
+            "Y": 24,
+            "Z": 28,
+            "E": 4,
+            "U": 0,
+            "n": 40,
+            "categories": {
+              "TIMELY": 24,
+              "NONE": 12,
+              "LATE": 4
+            }
+          },
+          "LC": {
+            "Y": 21,
+            "Z": 27,
+            "E": 6,
+            "U": 0,
+            "n": 40,
+            "categories": {
+              "TIMELY": 21,
+              "NONE": 13,
+              "LATE": 6
+            }
+          },
+          "LV": {
+            "Y": 29,
+            "Z": 35,
+            "E": 6,
+            "U": 0,
+            "n": 40,
+            "categories": {
+              "TIMELY": 29,
+              "NONE": 5,
+              "LATE": 6
+            }
+          }
+        },
+        "paired": {
+          "N": {
+            "Y": {
+              "gain": 3,
+              "loss": 13,
+              "both_1": 21,
+              "both_0": 3,
+              "D": -0.25
+            },
+            "Z": {
+              "gain": 2,
+              "loss": 12,
+              "both_1": 26,
+              "both_0": 0,
+              "D": -0.25
+            },
+            "E": {
+              "gain": 3,
+              "loss": 3,
+              "both_1": 1,
+              "both_0": 33,
+              "D": 0.0
+            },
+            "U": {
+              "gain": 0,
+              "loss": 0,
+              "both_1": 0,
+              "both_0": 40,
+              "D": 0.0
+            },
+            "contact_pairs_V_C": {
+              "TIMELY/TIMELY": 21,
+              "NONE/TIMELY": 10,
+              "NONE/LATE": 2,
+              "LATE/TIMELY": 3,
+              "TIMELY/LATE": 1,
+              "TIMELY/NONE": 2,
+              "LATE/LATE": 1
+            }
+          },
+          "L": {
+            "Y": {
+              "gain": 12,
+              "loss": 4,
+              "both_1": 17,
+              "both_0": 7,
+              "D": 0.2
+            },
+            "Z": {
+              "gain": 11,
+              "loss": 3,
+              "both_1": 24,
+              "both_0": 2,
+              "D": 0.2
+            },
+            "E": {
+              "gain": 5,
+              "loss": 5,
+              "both_1": 1,
+              "both_0": 29,
+              "D": 0.0
+            },
+            "U": {
+              "gain": 0,
+              "loss": 0,
+              "both_1": 0,
+              "both_0": 40,
+              "D": 0.0
+            },
+            "contact_pairs_V_C": {
+              "TIMELY/TIMELY": 17,
+              "TIMELY/NONE": 9,
+              "NONE/LATE": 2,
+              "LATE/TIMELY": 3,
+              "NONE/TIMELY": 1,
+              "NONE/NONE": 2,
+              "LATE/LATE": 1,
+              "LATE/NONE": 2,
+              "TIMELY/LATE": 3
+            }
+          }
+        }
+      },
+      "LL": {
+        "arms": {
+          "NC": {
+            "Y": 13,
+            "Z": 27,
+            "E": 14,
+            "U": 0,
+            "n": 40,
+            "categories": {
+              "NONE": 13,
+              "LATE": 14,
+              "TIMELY": 13
+            }
+          },
+          "NV": {
+            "Y": 3,
+            "Z": 13,
+            "E": 10,
+            "U": 0,
+            "n": 40,
+            "categories": {
+              "NONE": 27,
+              "LATE": 10,
+              "TIMELY": 3
+            }
+          },
+          "LC": {
+            "Y": 12,
+            "Z": 18,
+            "E": 6,
+            "U": 0,
+            "n": 40,
+            "categories": {
+              "NONE": 22,
+              "LATE": 6,
+              "TIMELY": 12
+            }
+          },
+          "LV": {
+            "Y": 12,
+            "Z": 22,
+            "E": 10,
+            "U": 0,
+            "n": 40,
+            "categories": {
+              "NONE": 18,
+              "LATE": 10,
+              "TIMELY": 12
+            }
+          }
+        },
+        "paired": {
+          "N": {
+            "Y": {
+              "gain": 0,
+              "loss": 10,
+              "both_1": 3,
+              "both_0": 27,
+              "D": -0.25
+            },
+            "Z": {
+              "gain": 0,
+              "loss": 14,
+              "both_1": 13,
+              "both_0": 13,
+              "D": -0.35
+            },
+            "E": {
+              "gain": 1,
+              "loss": 5,
+              "both_1": 9,
+              "both_0": 25,
+              "D": -0.1
+            },
+            "U": {
+              "gain": 0,
+              "loss": 0,
+              "both_1": 0,
+              "both_0": 40,
+              "D": 0.0
+            },
+            "contact_pairs_V_C": {
+              "NONE/NONE": 13,
+              "LATE/LATE": 9,
+              "NONE/TIMELY": 9,
+              "LATE/TIMELY": 1,
+              "NONE/LATE": 5,
+              "TIMELY/TIMELY": 3
+            }
+          },
+          "L": {
+            "Y": {
+              "gain": 1,
+              "loss": 1,
+              "both_1": 11,
+              "both_0": 27,
+              "D": 0.0
+            },
+            "Z": {
+              "gain": 8,
+              "loss": 4,
+              "both_1": 14,
+              "both_0": 14,
+              "D": 0.1
+            },
+            "E": {
+              "gain": 7,
+              "loss": 3,
+              "both_1": 3,
+              "both_0": 27,
+              "D": 0.1
+            },
+            "U": {
+              "gain": 0,
+              "loss": 0,
+              "both_1": 0,
+              "both_0": 40,
+              "D": 0.0
+            },
+            "contact_pairs_V_C": {
+              "NONE/NONE": 14,
+              "LATE/LATE": 3,
+              "TIMELY/TIMELY": 11,
+              "NONE/TIMELY": 1,
+              "LATE/NONE": 7,
+              "NONE/LATE": 3,
+              "TIMELY/NONE": 1
+            }
+          }
+        }
+      }
+    },
+    "R02": {
+      "EE": {
+        "arms": {
+          "NC": {
+            "Y": 19,
+            "Z": 20,
+            "E": 1,
+            "U": 0,
+            "n": 20,
+            "categories": {
+              "TIMELY": 19,
+              "LATE": 1
+            }
+          },
+          "NV": {
+            "Y": 10,
+            "Z": 13,
+            "E": 3,
+            "U": 0,
+            "n": 20,
+            "categories": {
+              "NONE": 7,
+              "TIMELY": 10,
+              "LATE": 3
+            }
+          },
+          "LC": {
+            "Y": 17,
+            "Z": 18,
+            "E": 1,
+            "U": 0,
+            "n": 20,
+            "categories": {
+              "TIMELY": 17,
+              "NONE": 2,
+              "LATE": 1
+            }
+          },
+          "LV": {
+            "Y": 14,
+            "Z": 18,
+            "E": 4,
+            "U": 0,
+            "n": 20,
+            "categories": {
+              "LATE": 4,
+              "TIMELY": 14,
+              "NONE": 2
+            }
+          }
+        },
+        "paired": {
+          "N": {
+            "Y": {
+              "gain": 0,
+              "loss": 9,
+              "both_1": 10,
+              "both_0": 1,
+              "D": -0.45
+            },
+            "Z": {
+              "gain": 0,
+              "loss": 7,
+              "both_1": 13,
+              "both_0": 0,
+              "D": -0.35
+            },
+            "E": {
+              "gain": 2,
+              "loss": 0,
+              "both_1": 1,
+              "both_0": 17,
+              "D": 0.1
+            },
+            "U": {
+              "gain": 0,
+              "loss": 0,
+              "both_1": 0,
+              "both_0": 20,
+              "D": 0.0
+            },
+            "contact_pairs_V_C": {
+              "NONE/TIMELY": 7,
+              "TIMELY/TIMELY": 10,
+              "LATE/TIMELY": 2,
+              "LATE/LATE": 1
+            }
+          },
+          "L": {
+            "Y": {
+              "gain": 1,
+              "loss": 4,
+              "both_1": 13,
+              "both_0": 2,
+              "D": -0.15
+            },
+            "Z": {
+              "gain": 2,
+              "loss": 2,
+              "both_1": 16,
+              "both_0": 0,
+              "D": 0.0
+            },
+            "E": {
+              "gain": 4,
+              "loss": 1,
+              "both_1": 0,
+              "both_0": 15,
+              "D": 0.15
+            },
+            "U": {
+              "gain": 0,
+              "loss": 0,
+              "both_1": 0,
+              "both_0": 20,
+              "D": 0.0
+            },
+            "contact_pairs_V_C": {
+              "LATE/TIMELY": 3,
+              "TIMELY/TIMELY": 13,
+              "TIMELY/NONE": 1,
+              "NONE/LATE": 1,
+              "LATE/NONE": 1,
+              "NONE/TIMELY": 1
+            }
+          }
+        }
+      },
+      "LL": {
+        "arms": {
+          "NC": {
+            "Y": 6,
+            "Z": 13,
+            "E": 7,
+            "U": 0,
+            "n": 20,
+            "categories": {
+              "LATE": 7,
+              "NONE": 7,
+              "TIMELY": 6
+            }
+          },
+          "NV": {
+            "Y": 2,
+            "Z": 7,
+            "E": 5,
+            "U": 0,
+            "n": 20,
+            "categories": {
+              "NONE": 13,
+              "TIMELY": 2,
+              "LATE": 5
+            }
+          },
+          "LC": {
+            "Y": 4,
+            "Z": 7,
+            "E": 3,
+            "U": 0,
+            "n": 20,
+            "categories": {
+              "LATE": 3,
+              "NONE": 13,
+              "TIMELY": 4
+            }
+          },
+          "LV": {
+            "Y": 3,
+            "Z": 10,
+            "E": 7,
+            "U": 0,
+            "n": 20,
+            "categories": {
+              "NONE": 10,
+              "TIMELY": 3,
+              "LATE": 7
+            }
+          }
+        },
+        "paired": {
+          "N": {
+            "Y": {
+              "gain": 0,
+              "loss": 4,
+              "both_1": 2,
+              "both_0": 14,
+              "D": -0.2
+            },
+            "Z": {
+              "gain": 1,
+              "loss": 7,
+              "both_1": 6,
+              "both_0": 6,
+              "D": -0.3
+            },
+            "E": {
+              "gain": 1,
+              "loss": 3,
+              "both_1": 4,
+              "both_0": 12,
+              "D": -0.1
+            },
+            "U": {
+              "gain": 0,
+              "loss": 0,
+              "both_1": 0,
+              "both_0": 20,
+              "D": 0.0
+            },
+            "contact_pairs_V_C": {
+              "NONE/LATE": 3,
+              "NONE/NONE": 6,
+              "TIMELY/TIMELY": 2,
+              "LATE/LATE": 4,
+              "NONE/TIMELY": 4,
+              "LATE/NONE": 1
+            }
+          },
+          "L": {
+            "Y": {
+              "gain": 1,
+              "loss": 2,
+              "both_1": 2,
+              "both_0": 15,
+              "D": -0.05
+            },
+            "Z": {
+              "gain": 6,
+              "loss": 3,
+              "both_1": 4,
+              "both_0": 7,
+              "D": 0.15
+            },
+            "E": {
+              "gain": 5,
+              "loss": 1,
+              "both_1": 2,
+              "both_0": 12,
+              "D": 0.2
+            },
+            "U": {
+              "gain": 0,
+              "loss": 0,
+              "both_1": 0,
+              "both_0": 20,
+              "D": 0.0
+            },
+            "contact_pairs_V_C": {
+              "NONE/LATE": 1,
+              "NONE/NONE": 7,
+              "TIMELY/NONE": 1,
+              "LATE/NONE": 5,
+              "NONE/TIMELY": 2,
+              "LATE/LATE": 2,
+              "TIMELY/TIMELY": 2
+            }
+          }
+        }
+      }
+    }
+  },
+  "gaps": {
+    "N": {
+      "Y": -0.07500000000000001,
+      "Z": -0.025000000000000022,
+      "E": 0.05,
+      "U": 0.0
+    },
+    "L": {
+      "Y": -0.2,
+      "Z": -0.075,
+      "E": 0.12499999999999999,
+      "U": 0.0
+    }
+  },
+  "matched": {
+    "C3": {
+      "arms": {
+        "NC": {
+          "Y": 19,
+          "Z": 28,
+          "E": 9,
+          "U": 0,
+          "n": 32,
+          "categories": {
+            "TIMELY": 19,
+            "LATE": 9,
+            "NONE": 4
+          }
+        },
+        "NV": {
+          "Y": 10,
+          "Z": 18,
+          "E": 8,
+          "U": 0,
+          "n": 32,
+          "categories": {
+            "TIMELY": 10,
+            "LATE": 8,
+            "NONE": 14
+          }
+        },
+        "LC": {
+          "Y": 13,
+          "Z": 18,
+          "E": 5,
+          "U": 0,
+          "n": 32,
+          "categories": {
+            "NONE": 14,
+            "LATE": 5,
+            "TIMELY": 13
+          }
+        },
+        "LV": {
+          "Y": 18,
+          "Z": 26,
+          "E": 8,
+          "U": 0,
+          "n": 32,
+          "categories": {
+            "TIMELY": 18,
+            "LATE": 8,
+            "NONE": 6
+          }
+        }
+      },
+      "paired": {
+        "N": {
+          "Y": {
+            "gain": 1,
+            "loss": 10,
+            "both_1": 9,
+            "both_0": 12,
+            "D": -0.28125
+          },
+          "Z": {
+            "gain": 1,
+            "loss": 11,
+            "both_1": 17,
+            "both_0": 3,
+            "D": -0.3125
+          },
+          "E": {
+            "gain": 2,
+            "loss": 3,
+            "both_1": 6,
+            "both_0": 21,
+            "D": -0.03125
+          },
+          "U": {
+            "gain": 0,
+            "loss": 0,
+            "both_1": 0,
+            "both_0": 32,
+            "D": 0.0
+          },
+          "contact_pairs_V_C": {
+            "TIMELY/TIMELY": 9,
+            "LATE/LATE": 6,
+            "NONE/TIMELY": 8,
+            "LATE/TIMELY": 2,
+            "NONE/LATE": 3,
+            "NONE/NONE": 3,
+            "TIMELY/NONE": 1
+          }
+        },
+        "L": {
+          "Y": {
+            "gain": 7,
+            "loss": 2,
+            "both_1": 11,
+            "both_0": 12,
+            "D": 0.15625
+          },
+          "Z": {
+            "gain": 11,
+            "loss": 3,
+            "both_1": 15,
+            "both_0": 3,
+            "D": 0.25
+          },
+          "E": {
+            "gain": 7,
+            "loss": 4,
+            "both_1": 1,
+            "both_0": 20,
+            "D": 0.09375
+          },
+          "U": {
+            "gain": 0,
+            "loss": 0,
+            "both_1": 0,
+            "both_0": 32,
+            "D": 0.0
+          },
+          "contact_pairs_V_C": {
+            "TIMELY/NONE": 5,
+            "LATE/LATE": 1,
+            "LATE/TIMELY": 1,
+            "NONE/TIMELY": 1,
+            "TIMELY/TIMELY": 11,
+            "LATE/NONE": 6,
+            "NONE/LATE": 2,
+            "NONE/NONE": 3,
+            "TIMELY/LATE": 2
+          }
+        }
+      }
+    },
+    "R02": {
+      "arms": {
+        "NC": {
+          "Y": 21,
+          "Z": 28,
+          "E": 7,
+          "U": 0,
+          "n": 32,
+          "categories": {
+            "TIMELY": 21,
+            "LATE": 7,
+            "NONE": 4
+          }
+        },
+        "NV": {
+          "Y": 9,
+          "Z": 16,
+          "E": 7,
+          "U": 0,
+          "n": 32,
+          "categories": {
+            "NONE": 16,
+            "LATE": 7,
+            "TIMELY": 9
+          }
+        },
+        "LC": {
+          "Y": 17,
+          "Z": 21,
+          "E": 4,
+          "U": 0,
+          "n": 32,
+          "categories": {
+            "TIMELY": 17,
+            "LATE": 4,
+            "NONE": 11
+          }
+        },
+        "LV": {
+          "Y": 14,
+          "Z": 24,
+          "E": 10,
+          "U": 0,
+          "n": 32,
+          "categories": {
+            "LATE": 10,
+            "NONE": 8,
+            "TIMELY": 14
+          }
+        }
+      },
+      "paired": {
+        "N": {
+          "Y": {
+            "gain": 0,
+            "loss": 12,
+            "both_1": 9,
+            "both_0": 11,
+            "D": -0.375
+          },
+          "Z": {
+            "gain": 1,
+            "loss": 13,
+            "both_1": 15,
+            "both_0": 3,
+            "D": -0.375
+          },
+          "E": {
+            "gain": 3,
+            "loss": 3,
+            "both_1": 4,
+            "both_0": 22,
+            "D": 0.0
+          },
+          "U": {
+            "gain": 0,
+            "loss": 0,
+            "both_1": 0,
+            "both_0": 32,
+            "D": 0.0
+          },
+          "contact_pairs_V_C": {
+            "NONE/TIMELY": 10,
+            "NONE/LATE": 3,
+            "LATE/TIMELY": 2,
+            "TIMELY/TIMELY": 9,
+            "LATE/LATE": 4,
+            "NONE/NONE": 3,
+            "LATE/NONE": 1
+          }
+        },
+        "L": {
+          "Y": {
+            "gain": 2,
+            "loss": 5,
+            "both_1": 12,
+            "both_0": 13,
+            "D": -0.09375
+          },
+          "Z": {
+            "gain": 7,
+            "loss": 4,
+            "both_1": 17,
+            "both_0": 4,
+            "D": 0.09375
+          },
+          "E": {
+            "gain": 8,
+            "loss": 2,
+            "both_1": 2,
+            "both_0": 20,
+            "D": 0.1875
+          },
+          "U": {
+            "gain": 0,
+            "loss": 0,
+            "both_1": 0,
+            "both_0": 32,
+            "D": 0.0
+          },
+          "contact_pairs_V_C": {
+            "LATE/TIMELY": 3,
+            "NONE/LATE": 2,
+            "TIMELY/TIMELY": 12,
+            "TIMELY/NONE": 2,
+            "LATE/NONE": 5,
+            "NONE/NONE": 4,
+            "NONE/TIMELY": 2,
+            "LATE/LATE": 2
+          }
+        }
+      }
+    }
+  },
+  "decomposition": {
+    "Y": {
+      "components": [
+        -0.0062500000000000056,
+        -0.25,
+        0.056249999999999994
+      ],
+      "composition": 0.04999999999999999,
+      "residual": -0.25
+    },
+    "Z": {
+      "components": [
+        -0.018750000000000003,
+        -0.15625,
+        0.1
+      ],
+      "composition": 0.08125,
+      "residual": -0.15625
+    },
+    "E": {
+      "components": [
+        -0.012500000000000011,
+        0.09375,
+        0.04375
+      ],
+      "composition": 0.031249999999999986,
+      "residual": 0.09375
+    },
+    "U": {
+      "components": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "composition": 0.0,
+      "residual": 0.0
+    }
+  },
+  "matched_identities": 16,
+  "margin_result": "INSUFFICIENT",
+  "gates": {
+    "G0": true,
+    "G1": true,
+    "G2": true,
+    "G3": false,
+    "G4": true,
+    "G5": false,
+    "G6": true
+  }
+}

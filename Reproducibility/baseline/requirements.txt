@@ -1,0 +1,17 @@
+# CPython 3.11. Original numerical/controller versions, pinned portable plotting dependencies.
+numpy==1.26.3
+scipy==1.14.1
+gymnasium==0.29.1
+cloudpickle==3.1.1
+farama-notifications==0.0.4
+typing-extensions==4.15.0
+matplotlib==3.9.4
+pillow==11.3.0
+contourpy==1.3.1
+cycler==0.12.1
+fonttools==4.55.3
+kiwisolver==1.4.8
+packaging==24.2
+pyparsing==3.2.3
+python-dateutil==2.9.0.post0
+six==1.17.0

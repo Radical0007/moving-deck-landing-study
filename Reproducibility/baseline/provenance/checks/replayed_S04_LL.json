@@ -1,0 +1,34 @@
+{
+  "status": "COMPLETE",
+  "planned": 1,
+  "completed": 1,
+  "exact_archived_score_matches": 1,
+  "measured_process_CPU_seconds": 0.484375,
+  "measured_wall_seconds": 0.4874871000065468,
+  "new_trial_scores": [
+    {
+      "case_id": "R111_111204_LL_LK",
+      "base": 111204,
+      "contract": "LL",
+      "method": "LK",
+      "round": "R111",
+      "expected_score": {
+        "success": true,
+        "contact_tick": 2697,
+        "stable_ticks": 147,
+        "completion_tick": 2853,
+        "severe": {
+          "ground": false,
+          "impact": false,
+          "tilt": false,
+          "numerical": false
+        },
+        "qualifying_contact": true,
+        "failure": null
+      },
+      "matches_archived_score": true,
+      "raw_path": "raw/R111_111204_LL_LK.npz",
+      "raw_sha256": "da8e1077f1c5ea9ad8f521a8fa2c03b96bf3c637bd6744fe611fc0b27b1faae7"
+    }
+  ]
+}

@@ -1,0 +1,5282 @@
+[
+  {
+    "cohort": "C3",
+    "base": 730000001,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-01_Baseline_EE_NV",
+    "C": "C3-01_Baseline_EE_NC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2254,
+      2253
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000001,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-01_Baseline_EE_LV",
+    "C": "C3-01_Baseline_EE_LC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2253,
+      2254
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000001,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-01_Baseline_LL_NV",
+    "C": "C3-01_Baseline_LL_NC",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000001,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-01_Baseline_LL_LV",
+    "C": "C3-01_Baseline_LL_LC",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1384303079,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "LF02-01_EE_N00",
+    "C": "LF02-01_EE_N11",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2496
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1384303079,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "LF02-01_EE_L00",
+    "C": "LF02-01_EE_L11",
+    "category": [
+      "LATE",
+      "TIMELY"
+    ],
+    "contact": [
+      2837,
+      2677
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": 0,
+      "E": 1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1384303079,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "LF02-01_LL_N00",
+    "C": "LF02-01_LL_N11",
+    "category": [
+      "NONE",
+      "LATE"
+    ],
+    "contact": [
+      null,
+      2775
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": -1,
+      "E": -1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1384303079,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "LF02-01_LL_L00",
+    "C": "LF02-01_LL_L11",
+    "category": [
+      "NONE",
+      "LATE"
+    ],
+    "contact": [
+      null,
+      2774
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": -1,
+      "E": -1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000002,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-02_Baseline_EE_NV",
+    "C": "C3-02_Baseline_EE_NC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2238,
+      2236
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000002,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-02_Baseline_EE_LV",
+    "C": "C3-02_Baseline_EE_LC",
+    "category": [
+      "TIMELY",
+      "NONE"
+    ],
+    "contact": [
+      2237,
+      null
+    ],
+    "delta": {
+      "Y": 1,
+      "Z": 1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000002,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-02_Baseline_LL_NV",
+    "C": "C3-02_Baseline_LL_NC",
+    "category": [
+      "LATE",
+      "LATE"
+    ],
+    "contact": [
+      2758,
+      2757
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000002,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-02_Baseline_LL_LV",
+    "C": "C3-02_Baseline_LL_LC",
+    "category": [
+      "LATE",
+      "LATE"
+    ],
+    "contact": [
+      2759,
+      2757
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000003,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-03_Baseline_EE_NV",
+    "C": "C3-03_Baseline_EE_NC",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2614
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000003,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-03_Baseline_EE_LV",
+    "C": "C3-03_Baseline_EE_LC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2615,
+      2614
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000003,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-03_Baseline_LL_NV",
+    "C": "C3-03_Baseline_LL_NC",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2695
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000003,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-03_Baseline_LL_LV",
+    "C": "C3-03_Baseline_LL_LC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2694,
+      2693
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000004,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-04_Baseline_EE_NV",
+    "C": "C3-04_Baseline_EE_NC",
+    "category": [
+      "NONE",
+      "LATE"
+    ],
+    "contact": [
+      null,
+      2856
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": -1,
+      "E": -1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000004,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-04_Baseline_EE_LV",
+    "C": "C3-04_Baseline_EE_LC",
+    "category": [
+      "NONE",
+      "LATE"
+    ],
+    "contact": [
+      null,
+      2855
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": -1,
+      "E": -1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000004,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-04_Baseline_LL_NV",
+    "C": "C3-04_Baseline_LL_NC",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000004,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-04_Baseline_LL_LV",
+    "C": "C3-04_Baseline_LL_LC",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000005,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-05_Baseline_EE_NV",
+    "C": "C3-05_Baseline_EE_NC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2313,
+      2316
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000005,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-05_Baseline_EE_LV",
+    "C": "C3-05_Baseline_EE_LC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2314,
+      2315
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000005,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-05_Baseline_LL_NV",
+    "C": "C3-05_Baseline_LL_NC",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000005,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-05_Baseline_LL_LV",
+    "C": "C3-05_Baseline_LL_LC",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000006,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-06_Baseline_EE_NV",
+    "C": "C3-06_Baseline_EE_NC",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2615
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000006,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-06_Baseline_EE_LV",
+    "C": "C3-06_Baseline_EE_LC",
+    "category": [
+      "LATE",
+      "TIMELY"
+    ],
+    "contact": [
+      2877,
+      2616
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": 0,
+      "E": 1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000006,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-06_Baseline_LL_NV",
+    "C": "C3-06_Baseline_LL_NC",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2580
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000006,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-06_Baseline_LL_LV",
+    "C": "C3-06_Baseline_LL_LC",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2579
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000007,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-07_Baseline_EE_NV",
+    "C": "C3-07_Baseline_EE_NC",
+    "category": [
+      "LATE",
+      "TIMELY"
+    ],
+    "contact": [
+      2879,
+      2533
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": 0,
+      "E": 1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000007,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-07_Baseline_EE_LV",
+    "C": "C3-07_Baseline_EE_LC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2698,
+      2535
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000007,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-07_Baseline_LL_NV",
+    "C": "C3-07_Baseline_LL_NC",
+    "category": [
+      "LATE",
+      "LATE"
+    ],
+    "contact": [
+      2756,
+      2757
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000007,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-07_Baseline_LL_LV",
+    "C": "C3-07_Baseline_LL_LC",
+    "category": [
+      "LATE",
+      "NONE"
+    ],
+    "contact": [
+      2756,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 1,
+      "E": 1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000008,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-08_Baseline_EE_NV",
+    "C": "C3-08_Baseline_EE_NC",
+    "category": [
+      "TIMELY",
+      "LATE"
+    ],
+    "contact": [
+      2416,
+      2798
+    ],
+    "delta": {
+      "Y": 1,
+      "Z": 0,
+      "E": -1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000008,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-08_Baseline_EE_LV",
+    "C": "C3-08_Baseline_EE_LC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2415,
+      2678
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000008,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-08_Baseline_LL_NV",
+    "C": "C3-08_Baseline_LL_NC",
+    "category": [
+      "LATE",
+      "LATE"
+    ],
+    "contact": [
+      2833,
+      2836
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000008,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-08_Baseline_LL_LV",
+    "C": "C3-08_Baseline_LL_LC",
+    "category": [
+      "LATE",
+      "LATE"
+    ],
+    "contact": [
+      2832,
+      2835
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000009,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-09_Baseline_EE_NV",
+    "C": "C3-09_Baseline_EE_NC",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2497
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000009,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-09_Baseline_EE_LV",
+    "C": "C3-09_Baseline_EE_LC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2497,
+      2498
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000009,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-09_Baseline_LL_NV",
+    "C": "C3-09_Baseline_LL_NC",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2520
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000009,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-09_Baseline_LL_LV",
+    "C": "C3-09_Baseline_LL_LC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2519,
+      2520
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000010,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-10_Baseline_EE_NV",
+    "C": "C3-10_Baseline_EE_NC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2299,
+      2298
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000010,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-10_Baseline_EE_LV",
+    "C": "C3-10_Baseline_EE_LC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2298,
+      2299
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000010,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-10_Baseline_LL_NV",
+    "C": "C3-10_Baseline_LL_NC",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2714
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000010,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-10_Baseline_LL_LV",
+    "C": "C3-10_Baseline_LL_LC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2718,
+      2713
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000011,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-11_Baseline_EE_NV",
+    "C": "C3-11_Baseline_EE_NC",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2634
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000011,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-11_Baseline_EE_LV",
+    "C": "C3-11_Baseline_EE_LC",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2636
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000011,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-11_Baseline_LL_NV",
+    "C": "C3-11_Baseline_LL_NC",
+    "category": [
+      "LATE",
+      "TIMELY"
+    ],
+    "contact": [
+      2878,
+      2519
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": 0,
+      "E": 1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000011,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-11_Baseline_LL_LV",
+    "C": "C3-11_Baseline_LL_LC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2519,
+      2518
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000012,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-12_Baseline_EE_NV",
+    "C": "C3-12_Baseline_EE_NC",
+    "category": [
+      "TIMELY",
+      "NONE"
+    ],
+    "contact": [
+      2694,
+      null
+    ],
+    "delta": {
+      "Y": 1,
+      "Z": 1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000012,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-12_Baseline_EE_LV",
+    "C": "C3-12_Baseline_EE_LC",
+    "category": [
+      "TIMELY",
+      "NONE"
+    ],
+    "contact": [
+      2694,
+      null
+    ],
+    "delta": {
+      "Y": 1,
+      "Z": 1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000012,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-12_Baseline_LL_NV",
+    "C": "C3-12_Baseline_LL_NC",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000012,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-12_Baseline_LL_LV",
+    "C": "C3-12_Baseline_LL_LC",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000013,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-13_Baseline_EE_NV",
+    "C": "C3-13_Baseline_EE_NC",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2594
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000013,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-13_Baseline_EE_LV",
+    "C": "C3-13_Baseline_EE_LC",
+    "category": [
+      "TIMELY",
+      "NONE"
+    ],
+    "contact": [
+      2595,
+      null
+    ],
+    "delta": {
+      "Y": 1,
+      "Z": 1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000013,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-13_Baseline_LL_NV",
+    "C": "C3-13_Baseline_LL_NC",
+    "category": [
+      "NONE",
+      "LATE"
+    ],
+    "contact": [
+      null,
+      2738
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": -1,
+      "E": -1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000013,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-13_Baseline_LL_LV",
+    "C": "C3-13_Baseline_LL_LC",
+    "category": [
+      "NONE",
+      "LATE"
+    ],
+    "contact": [
+      null,
+      2738
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": -1,
+      "E": -1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000014,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-14_Baseline_EE_NV",
+    "C": "C3-14_Baseline_EE_NC",
+    "category": [
+      "NONE",
+      "LATE"
+    ],
+    "contact": [
+      null,
+      2817
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": -1,
+      "E": -1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000014,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-14_Baseline_EE_LV",
+    "C": "C3-14_Baseline_EE_LC",
+    "category": [
+      "NONE",
+      "LATE"
+    ],
+    "contact": [
+      null,
+      2814
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": -1,
+      "E": -1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000014,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-14_Baseline_LL_NV",
+    "C": "C3-14_Baseline_LL_NC",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2580
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000014,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-14_Baseline_LL_LV",
+    "C": "C3-14_Baseline_LL_LC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2579,
+      2580
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000015,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-15_Baseline_EE_NV",
+    "C": "C3-15_Baseline_EE_NC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2555,
+      2555
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000015,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-15_Baseline_EE_LV",
+    "C": "C3-15_Baseline_EE_LC",
+    "category": [
+      "TIMELY",
+      "NONE"
+    ],
+    "contact": [
+      2557,
+      null
+    ],
+    "delta": {
+      "Y": 1,
+      "Z": 1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000015,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-15_Baseline_LL_NV",
+    "C": "C3-15_Baseline_LL_NC",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000015,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-15_Baseline_LL_LV",
+    "C": "C3-15_Baseline_LL_LC",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000016,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-16_Baseline_EE_NV",
+    "C": "C3-16_Baseline_EE_NC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2595,
+      2595
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000016,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-16_Baseline_EE_LV",
+    "C": "C3-16_Baseline_EE_LC",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000016,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-16_Baseline_LL_NV",
+    "C": "C3-16_Baseline_LL_NC",
+    "category": [
+      "NONE",
+      "LATE"
+    ],
+    "contact": [
+      null,
+      2736
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": -1,
+      "E": -1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000016,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-16_Baseline_LL_LV",
+    "C": "C3-16_Baseline_LL_LC",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000017,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-17_Baseline_EE_NV",
+    "C": "C3-17_Baseline_EE_NC",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2597
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000017,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-17_Baseline_EE_LV",
+    "C": "C3-17_Baseline_EE_LC",
+    "category": [
+      "LATE",
+      "LATE"
+    ],
+    "contact": [
+      2838,
+      2775
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000017,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-17_Baseline_LL_NV",
+    "C": "C3-17_Baseline_LL_NC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2559,
+      2557
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000017,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-17_Baseline_LL_LV",
+    "C": "C3-17_Baseline_LL_LC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2560,
+      2559
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000018,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-18_Baseline_EE_NV",
+    "C": "C3-18_Baseline_EE_NC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2337,
+      2337
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000018,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-18_Baseline_EE_LV",
+    "C": "C3-18_Baseline_EE_LC",
+    "category": [
+      "TIMELY",
+      "NONE"
+    ],
+    "contact": [
+      2337,
+      null
+    ],
+    "delta": {
+      "Y": 1,
+      "Z": 1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000018,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-18_Baseline_LL_NV",
+    "C": "C3-18_Baseline_LL_NC",
+    "category": [
+      "NONE",
+      "LATE"
+    ],
+    "contact": [
+      null,
+      2795
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": -1,
+      "E": -1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000018,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-18_Baseline_LL_LV",
+    "C": "C3-18_Baseline_LL_LC",
+    "category": [
+      "NONE",
+      "LATE"
+    ],
+    "contact": [
+      null,
+      2794
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": -1,
+      "E": -1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000019,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-19_Baseline_EE_NV",
+    "C": "C3-19_Baseline_EE_NC",
+    "category": [
+      "LATE",
+      "LATE"
+    ],
+    "contact": [
+      2736,
+      2738
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000019,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-19_Baseline_EE_LV",
+    "C": "C3-19_Baseline_EE_LC",
+    "category": [
+      "LATE",
+      "NONE"
+    ],
+    "contact": [
+      2737,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 1,
+      "E": 1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000019,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-19_Baseline_LL_NV",
+    "C": "C3-19_Baseline_LL_NC",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000019,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-19_Baseline_LL_LV",
+    "C": "C3-19_Baseline_LL_LC",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000020,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-20_Baseline_EE_NV",
+    "C": "C3-20_Baseline_EE_NC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2254,
+      2253
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000020,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-20_Baseline_EE_LV",
+    "C": "C3-20_Baseline_EE_LC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2255,
+      2255
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000020,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-20_Baseline_LL_NV",
+    "C": "C3-20_Baseline_LL_NC",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000020,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-20_Baseline_LL_LV",
+    "C": "C3-20_Baseline_LL_LC",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000021,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-21_Baseline_EE_NV",
+    "C": "C3-21_Baseline_EE_NC",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2514
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000021,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-21_Baseline_EE_LV",
+    "C": "C3-21_Baseline_EE_LC",
+    "category": [
+      "TIMELY",
+      "LATE"
+    ],
+    "contact": [
+      2516,
+      2733
+    ],
+    "delta": {
+      "Y": 1,
+      "Z": 0,
+      "E": -1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000021,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-21_Baseline_LL_NV",
+    "C": "C3-21_Baseline_LL_NC",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2518
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000021,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-21_Baseline_LL_LV",
+    "C": "C3-21_Baseline_LL_LC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2519,
+      2518
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000022,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-22_Baseline_EE_NV",
+    "C": "C3-22_Baseline_EE_NC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2256,
+      2256
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000022,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-22_Baseline_EE_LV",
+    "C": "C3-22_Baseline_EE_LC",
+    "category": [
+      "TIMELY",
+      "NONE"
+    ],
+    "contact": [
+      2257,
+      null
+    ],
+    "delta": {
+      "Y": 1,
+      "Z": 1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000022,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-22_Baseline_LL_NV",
+    "C": "C3-22_Baseline_LL_NC",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2640
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000022,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-22_Baseline_LL_LV",
+    "C": "C3-22_Baseline_LL_LC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2640,
+      2639
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000023,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-23_Baseline_EE_NV",
+    "C": "C3-23_Baseline_EE_NC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2396,
+      2397
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000023,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-23_Baseline_EE_LV",
+    "C": "C3-23_Baseline_EE_LC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2396,
+      2397
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000023,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-23_Baseline_LL_NV",
+    "C": "C3-23_Baseline_LL_NC",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000023,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-23_Baseline_LL_LV",
+    "C": "C3-23_Baseline_LL_LC",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000024,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-24_Baseline_EE_NV",
+    "C": "C3-24_Baseline_EE_NC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2315,
+      2314
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000024,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-24_Baseline_EE_LV",
+    "C": "C3-24_Baseline_EE_LC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2314,
+      2313
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000024,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-24_Baseline_LL_NV",
+    "C": "C3-24_Baseline_LL_NC",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000024,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-24_Baseline_LL_LV",
+    "C": "C3-24_Baseline_LL_LC",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000025,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-25_Baseline_EE_NV",
+    "C": "C3-25_Baseline_EE_NC",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2497
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000025,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-25_Baseline_EE_LV",
+    "C": "C3-25_Baseline_EE_LC",
+    "category": [
+      "LATE",
+      "TIMELY"
+    ],
+    "contact": [
+      2817,
+      2496
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": 0,
+      "E": 1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000025,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-25_Baseline_LL_NV",
+    "C": "C3-25_Baseline_LL_NC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2519,
+      2518
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000025,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-25_Baseline_LL_LV",
+    "C": "C3-25_Baseline_LL_LC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2519,
+      2518
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000026,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-26_Baseline_EE_NV",
+    "C": "C3-26_Baseline_EE_NC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2295,
+      2295
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000026,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-26_Baseline_EE_LV",
+    "C": "C3-26_Baseline_EE_LC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2296,
+      2294
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000026,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-26_Baseline_LL_NV",
+    "C": "C3-26_Baseline_LL_NC",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000026,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-26_Baseline_LL_LV",
+    "C": "C3-26_Baseline_LL_LC",
+    "category": [
+      "LATE",
+      "NONE"
+    ],
+    "contact": [
+      2856,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 1,
+      "E": 1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000027,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-27_Baseline_EE_NV",
+    "C": "C3-27_Baseline_EE_NC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2715,
+      2715
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000027,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-27_Baseline_EE_LV",
+    "C": "C3-27_Baseline_EE_LC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2714,
+      2714
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000027,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-27_Baseline_LL_NV",
+    "C": "C3-27_Baseline_LL_NC",
+    "category": [
+      "LATE",
+      "LATE"
+    ],
+    "contact": [
+      2773,
+      2774
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000027,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-27_Baseline_LL_LV",
+    "C": "C3-27_Baseline_LL_LC",
+    "category": [
+      "LATE",
+      "LATE"
+    ],
+    "contact": [
+      2775,
+      2776
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000028,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-28_Baseline_EE_NV",
+    "C": "C3-28_Baseline_EE_NC",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2597
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000028,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-28_Baseline_EE_LV",
+    "C": "C3-28_Baseline_EE_LC",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000028,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-28_Baseline_LL_NV",
+    "C": "C3-28_Baseline_LL_NC",
+    "category": [
+      "NONE",
+      "LATE"
+    ],
+    "contact": [
+      null,
+      2757
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": -1,
+      "E": -1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000028,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-28_Baseline_LL_LV",
+    "C": "C3-28_Baseline_LL_LC",
+    "category": [
+      "NONE",
+      "LATE"
+    ],
+    "contact": [
+      null,
+      2756
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": -1,
+      "E": -1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000029,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-29_Baseline_EE_NV",
+    "C": "C3-29_Baseline_EE_NC",
+    "category": [
+      "LATE",
+      "TIMELY"
+    ],
+    "contact": [
+      2758,
+      2496
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": 0,
+      "E": 1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000029,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-29_Baseline_EE_LV",
+    "C": "C3-29_Baseline_EE_LC",
+    "category": [
+      "LATE",
+      "TIMELY"
+    ],
+    "contact": [
+      2757,
+      2496
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": 0,
+      "E": 1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000029,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-29_Baseline_LL_NV",
+    "C": "C3-29_Baseline_LL_NC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2674,
+      2676
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000029,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-29_Baseline_LL_LV",
+    "C": "C3-29_Baseline_LL_LC",
+    "category": [
+      "TIMELY",
+      "NONE"
+    ],
+    "contact": [
+      2673,
+      null
+    ],
+    "delta": {
+      "Y": 1,
+      "Z": 1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000030,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-30_Baseline_EE_NV",
+    "C": "C3-30_Baseline_EE_NC",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2554
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000030,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-30_Baseline_EE_LV",
+    "C": "C3-30_Baseline_EE_LC",
+    "category": [
+      "LATE",
+      "NONE"
+    ],
+    "contact": [
+      2818,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 1,
+      "E": 1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000030,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-30_Baseline_LL_NV",
+    "C": "C3-30_Baseline_LL_NC",
+    "category": [
+      "LATE",
+      "LATE"
+    ],
+    "contact": [
+      2858,
+      2856
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000030,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-30_Baseline_LL_LV",
+    "C": "C3-30_Baseline_LL_LC",
+    "category": [
+      "LATE",
+      "NONE"
+    ],
+    "contact": [
+      2857,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 1,
+      "E": 1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000031,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-31_Baseline_EE_NV",
+    "C": "C3-31_Baseline_EE_NC",
+    "category": [
+      "LATE",
+      "TIMELY"
+    ],
+    "contact": [
+      2757,
+      2515
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": 0,
+      "E": 1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000031,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-31_Baseline_EE_LV",
+    "C": "C3-31_Baseline_EE_LC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2515,
+      2515
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000031,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-31_Baseline_LL_NV",
+    "C": "C3-31_Baseline_LL_NC",
+    "category": [
+      "LATE",
+      "LATE"
+    ],
+    "contact": [
+      2797,
+      2797
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000031,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-31_Baseline_LL_LV",
+    "C": "C3-31_Baseline_LL_LC",
+    "category": [
+      "LATE",
+      "NONE"
+    ],
+    "contact": [
+      2796,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 1,
+      "E": 1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000032,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-32_Baseline_EE_NV",
+    "C": "C3-32_Baseline_EE_NC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2498,
+      2497
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000032,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-32_Baseline_EE_LV",
+    "C": "C3-32_Baseline_EE_LC",
+    "category": [
+      "TIMELY",
+      "NONE"
+    ],
+    "contact": [
+      2498,
+      null
+    ],
+    "delta": {
+      "Y": 1,
+      "Z": 1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000032,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-32_Baseline_LL_NV",
+    "C": "C3-32_Baseline_LL_NC",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000032,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-32_Baseline_LL_LV",
+    "C": "C3-32_Baseline_LL_LC",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000033,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-33_Baseline_EE_NV",
+    "C": "C3-33_Baseline_EE_NC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2535,
+      2535
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000033,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-33_Baseline_EE_LV",
+    "C": "C3-33_Baseline_EE_LC",
+    "category": [
+      "TIMELY",
+      "NONE"
+    ],
+    "contact": [
+      2537,
+      null
+    ],
+    "delta": {
+      "Y": 1,
+      "Z": 1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000033,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-33_Baseline_LL_NV",
+    "C": "C3-33_Baseline_LL_NC",
+    "category": [
+      "NONE",
+      "LATE"
+    ],
+    "contact": [
+      null,
+      2757
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": -1,
+      "E": -1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000033,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-33_Baseline_LL_LV",
+    "C": "C3-33_Baseline_LL_LC",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000034,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-34_Baseline_EE_NV",
+    "C": "C3-34_Baseline_EE_NC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2256,
+      2257
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000034,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-34_Baseline_EE_LV",
+    "C": "C3-34_Baseline_EE_LC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2257,
+      2257
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000034,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-34_Baseline_LL_NV",
+    "C": "C3-34_Baseline_LL_NC",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000034,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-34_Baseline_LL_LV",
+    "C": "C3-34_Baseline_LL_LC",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000035,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-35_Baseline_EE_NV",
+    "C": "C3-35_Baseline_EE_NC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2715,
+      2717
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000035,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-35_Baseline_EE_LV",
+    "C": "C3-35_Baseline_EE_LC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2718,
+      2717
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000035,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-35_Baseline_LL_NV",
+    "C": "C3-35_Baseline_LL_NC",
+    "category": [
+      "LATE",
+      "LATE"
+    ],
+    "contact": [
+      2736,
+      2738
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000035,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-35_Baseline_LL_LV",
+    "C": "C3-35_Baseline_LL_LC",
+    "category": [
+      "LATE",
+      "NONE"
+    ],
+    "contact": [
+      2735,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 1,
+      "E": 1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000036,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-36_Baseline_EE_NV",
+    "C": "C3-36_Baseline_EE_NC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2495,
+      2496
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000036,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-36_Baseline_EE_LV",
+    "C": "C3-36_Baseline_EE_LC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2496,
+      2495
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000036,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-36_Baseline_LL_NV",
+    "C": "C3-36_Baseline_LL_NC",
+    "category": [
+      "LATE",
+      "LATE"
+    ],
+    "contact": [
+      2777,
+      2776
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000036,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-36_Baseline_LL_LV",
+    "C": "C3-36_Baseline_LL_LC",
+    "category": [
+      "LATE",
+      "NONE"
+    ],
+    "contact": [
+      2776,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 1,
+      "E": 1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000037,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-37_Baseline_EE_NV",
+    "C": "C3-37_Baseline_EE_NC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2696,
+      2698
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000037,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-37_Baseline_EE_LV",
+    "C": "C3-37_Baseline_EE_LC",
+    "category": [
+      "TIMELY",
+      "NONE"
+    ],
+    "contact": [
+      2696,
+      null
+    ],
+    "delta": {
+      "Y": 1,
+      "Z": 1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000037,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-37_Baseline_LL_NV",
+    "C": "C3-37_Baseline_LL_NC",
+    "category": [
+      "LATE",
+      "LATE"
+    ],
+    "contact": [
+      2758,
+      2757
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000037,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-37_Baseline_LL_LV",
+    "C": "C3-37_Baseline_LL_LC",
+    "category": [
+      "LATE",
+      "NONE"
+    ],
+    "contact": [
+      2756,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 1,
+      "E": 1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000038,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-38_Baseline_EE_NV",
+    "C": "C3-38_Baseline_EE_NC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2516,
+      2435
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000038,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-38_Baseline_EE_LV",
+    "C": "C3-38_Baseline_EE_LC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2435,
+      2435
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000038,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-38_Baseline_LL_NV",
+    "C": "C3-38_Baseline_LL_NC",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000038,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-38_Baseline_LL_LV",
+    "C": "C3-38_Baseline_LL_LC",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000039,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-39_Baseline_EE_NV",
+    "C": "C3-39_Baseline_EE_NC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2376,
+      2378
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000039,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-39_Baseline_EE_LV",
+    "C": "C3-39_Baseline_EE_LC",
+    "category": [
+      "TIMELY",
+      "LATE"
+    ],
+    "contact": [
+      2377,
+      2777
+    ],
+    "delta": {
+      "Y": 1,
+      "Z": 0,
+      "E": -1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000039,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-39_Baseline_LL_NV",
+    "C": "C3-39_Baseline_LL_NC",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2656
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000039,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-39_Baseline_LL_LV",
+    "C": "C3-39_Baseline_LL_LC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2657,
+      2656
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000040,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "C3-40_Baseline_EE_NV",
+    "C": "C3-40_Baseline_EE_NC",
+    "category": [
+      "TIMELY",
+      "NONE"
+    ],
+    "contact": [
+      2495,
+      null
+    ],
+    "delta": {
+      "Y": 1,
+      "Z": 1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000040,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "C3-40_Baseline_EE_LV",
+    "C": "C3-40_Baseline_EE_LC",
+    "category": [
+      "TIMELY",
+      "LATE"
+    ],
+    "contact": [
+      2495,
+      2820
+    ],
+    "delta": {
+      "Y": 1,
+      "Z": 0,
+      "E": -1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000040,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "C3-40_Baseline_LL_NV",
+    "C": "C3-40_Baseline_LL_NC",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2716
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "C3",
+    "base": 730000040,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "C3-40_Baseline_LL_LV",
+    "C": "C3-40_Baseline_LL_LC",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2716,
+      2716
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 2004794975,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "LF02-02_EE_N00",
+    "C": "LF02-02_EE_N11",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2158,
+      2159
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 2004794975,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "LF02-02_EE_L00",
+    "C": "LF02-02_EE_L11",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2158,
+      2159
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 2004794975,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "LF02-02_LL_N00",
+    "C": "LF02-02_LL_N11",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 2004794975,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "LF02-02_LL_L00",
+    "C": "LF02-02_LL_L11",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1062834204,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "LF02-03_EE_N00",
+    "C": "LF02-03_EE_N11",
+    "category": [
+      "LATE",
+      "TIMELY"
+    ],
+    "contact": [
+      2840,
+      2535
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": 0,
+      "E": 1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1062834204,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "LF02-03_EE_L00",
+    "C": "LF02-03_EE_L11",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2535,
+      2537
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1062834204,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "LF02-03_LL_N00",
+    "C": "LF02-03_LL_N11",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2714,
+      2715
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1062834204,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "LF02-03_LL_L00",
+    "C": "LF02-03_LL_L11",
+    "category": [
+      "TIMELY",
+      "NONE"
+    ],
+    "contact": [
+      2716,
+      null
+    ],
+    "delta": {
+      "Y": 1,
+      "Z": 1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1016959444,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "LF02-04_EE_N00",
+    "C": "LF02-04_EE_N11",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2715,
+      2718
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1016959444,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "LF02-04_EE_L00",
+    "C": "LF02-04_EE_L11",
+    "category": [
+      "TIMELY",
+      "NONE"
+    ],
+    "contact": [
+      2718,
+      null
+    ],
+    "delta": {
+      "Y": 1,
+      "Z": 1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1016959444,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "LF02-04_LL_N00",
+    "C": "LF02-04_LL_N11",
+    "category": [
+      "LATE",
+      "LATE"
+    ],
+    "contact": [
+      2736,
+      2737
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1016959444,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "LF02-04_LL_L00",
+    "C": "LF02-04_LL_L11",
+    "category": [
+      "LATE",
+      "NONE"
+    ],
+    "contact": [
+      2737,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 1,
+      "E": 1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 813005285,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "LF02-05_EE_N00",
+    "C": "LF02-05_EE_N11",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2536
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 813005285,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "LF02-05_EE_L00",
+    "C": "LF02-05_EE_L11",
+    "category": [
+      "NONE",
+      "LATE"
+    ],
+    "contact": [
+      null,
+      2797
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": -1,
+      "E": -1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 813005285,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "LF02-05_LL_N00",
+    "C": "LF02-05_LL_N11",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 813005285,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "LF02-05_LL_L00",
+    "C": "LF02-05_LL_L11",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 804342426,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "LF02-06_EE_N00",
+    "C": "LF02-06_EE_N11",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2177,
+      2178
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 804342426,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "LF02-06_EE_L00",
+    "C": "LF02-06_EE_L11",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2179,
+      2179
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 804342426,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "LF02-06_LL_N00",
+    "C": "LF02-06_LL_N11",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2697
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 804342426,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "LF02-06_LL_L00",
+    "C": "LF02-06_LL_L11",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2698
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 32830877,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "LF02-07_EE_N00",
+    "C": "LF02-07_EE_N11",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2475
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 32830877,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "LF02-07_EE_L00",
+    "C": "LF02-07_EE_L11",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2716,
+      2477
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 32830877,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "LF02-07_LL_N00",
+    "C": "LF02-07_LL_N11",
+    "category": [
+      "LATE",
+      "LATE"
+    ],
+    "contact": [
+      2796,
+      2797
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 32830877,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "LF02-07_LL_L00",
+    "C": "LF02-07_LL_L11",
+    "category": [
+      "LATE",
+      "LATE"
+    ],
+    "contact": [
+      2794,
+      2797
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 632012903,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "LF02-08_EE_N00",
+    "C": "LF02-08_EE_N11",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2555,
+      2554
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 632012903,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "LF02-08_EE_L00",
+    "C": "LF02-08_EE_L11",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2556,
+      2556
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 632012903,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "LF02-08_LL_N00",
+    "C": "LF02-08_LL_N11",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2718
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 632012903,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "LF02-08_LL_L00",
+    "C": "LF02-08_LL_L11",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2717
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1203834624,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "LF02-09_EE_N00",
+    "C": "LF02-09_EE_N11",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2318,
+      2318
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1203834624,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "LF02-09_EE_L00",
+    "C": "LF02-09_EE_L11",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2318,
+      2317
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1203834624,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "LF02-09_LL_N00",
+    "C": "LF02-09_LL_N11",
+    "category": [
+      "LATE",
+      "NONE"
+    ],
+    "contact": [
+      2737,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 1,
+      "E": 1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1203834624,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "LF02-09_LL_L00",
+    "C": "LF02-09_LL_L11",
+    "category": [
+      "LATE",
+      "NONE"
+    ],
+    "contact": [
+      2736,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 1,
+      "E": 1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1277623875,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "LF02-10_EE_N00",
+    "C": "LF02-10_EE_N11",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2213,
+      2215
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1277623875,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "LF02-10_EE_L00",
+    "C": "LF02-10_EE_L11",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2213,
+      2217
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1277623875,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "LF02-10_LL_N00",
+    "C": "LF02-10_LL_N11",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1277623875,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "LF02-10_LL_L00",
+    "C": "LF02-10_LL_L11",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 871942879,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "LF02-11_EE_N00",
+    "C": "LF02-11_EE_N11",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2293,
+      2296
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 871942879,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "LF02-11_EE_L00",
+    "C": "LF02-11_EE_L11",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2294,
+      2295
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 871942879,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "LF02-11_LL_N00",
+    "C": "LF02-11_LL_N11",
+    "category": [
+      "NONE",
+      "LATE"
+    ],
+    "contact": [
+      null,
+      2795
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": -1,
+      "E": -1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 871942879,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "LF02-11_LL_L00",
+    "C": "LF02-11_LL_L11",
+    "category": [
+      "LATE",
+      "NONE"
+    ],
+    "contact": [
+      2796,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 1,
+      "E": 1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1021675128,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "LF02-12_EE_N00",
+    "C": "LF02-12_EE_N11",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2496
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1021675128,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "LF02-12_EE_L00",
+    "C": "LF02-12_EE_L11",
+    "category": [
+      "LATE",
+      "TIMELY"
+    ],
+    "contact": [
+      2777,
+      2498
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": 0,
+      "E": 1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1021675128,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "LF02-12_LL_N00",
+    "C": "LF02-12_LL_N11",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2518
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1021675128,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "LF02-12_LL_L00",
+    "C": "LF02-12_LL_L11",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2518,
+      2519
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1379055419,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "LF02-13_EE_N00",
+    "C": "LF02-13_EE_N11",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2635
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1379055419,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "LF02-13_EE_L00",
+    "C": "LF02-13_EE_L11",
+    "category": [
+      "LATE",
+      "TIMELY"
+    ],
+    "contact": [
+      2838,
+      2636
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": 0,
+      "E": 1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1379055419,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "LF02-13_LL_N00",
+    "C": "LF02-13_LL_N11",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2595
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1379055419,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "LF02-13_LL_L00",
+    "C": "LF02-13_LL_L11",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2597,
+      2595
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 350056947,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "LF02-14_EE_N00",
+    "C": "LF02-14_EE_N11",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2497
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 350056947,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "LF02-14_EE_L00",
+    "C": "LF02-14_EE_L11",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2497,
+      2697
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 350056947,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "LF02-14_LL_N00",
+    "C": "LF02-14_LL_N11",
+    "category": [
+      "NONE",
+      "LATE"
+    ],
+    "contact": [
+      null,
+      2795
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": -1,
+      "E": -1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 350056947,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "LF02-14_LL_L00",
+    "C": "LF02-14_LL_L11",
+    "category": [
+      "LATE",
+      "LATE"
+    ],
+    "contact": [
+      2794,
+      2795
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1982142474,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "LF02-15_EE_N00",
+    "C": "LF02-15_EE_N11",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2295,
+      2294
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1982142474,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "LF02-15_EE_L00",
+    "C": "LF02-15_EE_L11",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2295,
+      2295
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1982142474,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "LF02-15_LL_N00",
+    "C": "LF02-15_LL_N11",
+    "category": [
+      "LATE",
+      "LATE"
+    ],
+    "contact": [
+      2736,
+      2736
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1982142474,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "LF02-15_LL_L00",
+    "C": "LF02-15_LL_L11",
+    "category": [
+      "LATE",
+      "NONE"
+    ],
+    "contact": [
+      2735,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 1,
+      "E": 1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 406771006,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "LF02-16_EE_N00",
+    "C": "LF02-16_EE_N11",
+    "category": [
+      "LATE",
+      "TIMELY"
+    ],
+    "contact": [
+      2739,
+      2513
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": 0,
+      "E": 1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 406771006,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "LF02-16_EE_L00",
+    "C": "LF02-16_EE_L11",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2514,
+      2514
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 406771006,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "LF02-16_LL_N00",
+    "C": "LF02-16_LL_N11",
+    "category": [
+      "LATE",
+      "LATE"
+    ],
+    "contact": [
+      2776,
+      2777
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 406771006,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "LF02-16_LL_L00",
+    "C": "LF02-16_LL_L11",
+    "category": [
+      "LATE",
+      "NONE"
+    ],
+    "contact": [
+      2778,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 1,
+      "E": 1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1426812006,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "LF02-17_EE_N00",
+    "C": "LF02-17_EE_N11",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2354,
+      2355
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1426812006,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "LF02-17_EE_L00",
+    "C": "LF02-17_EE_L11",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2355,
+      2356
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1426812006,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "LF02-17_LL_N00",
+    "C": "LF02-17_LL_N11",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2715,
+      2716
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1426812006,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "LF02-17_LL_L00",
+    "C": "LF02-17_LL_L11",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1637435454,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "LF02-18_EE_N00",
+    "C": "LF02-18_EE_N11",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2234,
+      2234
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1637435454,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "LF02-18_EE_L00",
+    "C": "LF02-18_EE_L11",
+    "category": [
+      "TIMELY",
+      "TIMELY"
+    ],
+    "contact": [
+      2235,
+      2234
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1637435454,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "LF02-18_LL_N00",
+    "C": "LF02-18_LL_N11",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1637435454,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "LF02-18_LL_L00",
+    "C": "LF02-18_LL_L11",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 767532731,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "LF02-19_EE_N00",
+    "C": "LF02-19_EE_N11",
+    "category": [
+      "LATE",
+      "LATE"
+    ],
+    "contact": [
+      2736,
+      2738
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 767532731,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "LF02-19_EE_L00",
+    "C": "LF02-19_EE_L11",
+    "category": [
+      "LATE",
+      "NONE"
+    ],
+    "contact": [
+      2736,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 1,
+      "E": 1,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 767532731,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "LF02-19_LL_N00",
+    "C": "LF02-19_LL_N11",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 767532731,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "LF02-19_LL_L00",
+    "C": "LF02-19_LL_L11",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1713312093,
+    "schedule": "EE",
+    "motion": "N",
+    "V": "LF02-20_EE_N00",
+    "C": "LF02-20_EE_N11",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2476
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1713312093,
+    "schedule": "EE",
+    "motion": "L",
+    "V": "LF02-20_EE_L00",
+    "C": "LF02-20_EE_L11",
+    "category": [
+      "NONE",
+      "TIMELY"
+    ],
+    "contact": [
+      null,
+      2475
+    ],
+    "delta": {
+      "Y": -1,
+      "Z": -1,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1713312093,
+    "schedule": "LL",
+    "motion": "N",
+    "V": "LF02-20_LL_N00",
+    "C": "LF02-20_LL_N11",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  },
+  {
+    "cohort": "R02",
+    "base": 1713312093,
+    "schedule": "LL",
+    "motion": "L",
+    "V": "LF02-20_LL_L00",
+    "C": "LF02-20_LL_L11",
+    "category": [
+      "NONE",
+      "NONE"
+    ],
+    "contact": [
+      null,
+      null
+    ],
+    "delta": {
+      "Y": 0,
+      "Z": 0,
+      "E": 0,
+      "U": 0
+    }
+  }
+]

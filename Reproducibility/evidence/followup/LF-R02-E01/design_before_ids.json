@@ -1,0 +1,20 @@
+{
+  "utc": "2026-11-30T05:12:05.571681+00:00",
+  "sha256": {
+    "native_factor.py": "cff34d07ef82968302bc949026b576094edec18f0ff9e1268a9617ccddfc986e",
+    "factorial.py": "69aadd9ef9538a988e9aa3a8138e5fd9175b2cc9f28ea194973bc6d28b87ce45",
+    "diagnostics.py": "9a57b62c0c2bab01e59dbcacc0a5f15bafbd727571512d90b68476cff14e181b",
+    "channel_driver.py": "8398b7c65bdbadba0df1e667710a9aea04f3a554050a8b06cfc6cb6755fe58d5",
+    "protocol.json": "7f35b0c24112f8a0d0f046f17bdb66d09f59873cb1f01d49b1b10b0a5050aed8",
+    "admission.md": "d6f45b53d6f2f24a2f26ca2c31fe7ad469dbce2ef38e240208135612868c5bfb",
+    "..\\event_clock.py": "8d24b599d032f8eadc70a8cce1ed1f572ae67d6987dae096dc7993d207d93056",
+    "..\\prefix_comparison.py": "3cbab4ebc7c86d3c69d2d8a12caf3a9f4089bedb24f68237d743d1b055d65a68",
+    "..\\run_audit.py": "96ae81d6b365861a59d07539ea3cbdfc8e885466f87f930c7fce4167f8812070",
+    "..\\archive_inputs.py": "b03cb04f6cb455ddabe0e9a7d390271419ff026156498145369a4b52b21ccd05",
+    "..\\web\\LF_DECISION_002.txt": "84bdb99b737aae3f5365b5ca0d2a7204b61a8afe043bc00e16e41f63253de949"
+  },
+  "namespace": "LANDING_FOLLOWUP_20261130|R02|CHANNEL_FACTORIAL_V1",
+  "role": "mechanism_development",
+  "source_seal": "47d511e9629ceba15443c8629e7f3191521217a03bda206ebe87768cd10bf38f",
+  "seed_encoding": "decimal index without leading zero, UTF-8"
+}

@@ -1,0 +1,19 @@
+\begin{table}[!htbp]
+\caption{Allocation of simulated flights. Parentheses identify reused scenarios.\label{tab:design}}
+\begin{adjustwidth}{-\extralength}{0cm}
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrll@{}}
+\toprule
+Study & Scenarios & Flights & Branch & Intervention \\
+\midrule
+A1 / A2 & 18 / 40 & 144 / 480 & $t_R$ & Fit history / propagation \\
+B0 / B1 & 10 / 30 & 80 / 240 & $t_B$ & Approach and descent policies \\
+C1 / C2 & 10 / 10 & 80 / 80 & $t_B$ & Motion by preview \\
+D & (C2) & +40 & $t_B$ & Future drive command \\
+C3 & 40 & 320 & $t_B$ & Independent confirmation \\
+S1--S6 & (C3 subset) & +960 & $t_B$ & Supervisor sensitivity \\
+\bottomrule
+\end{tabular*}
+\end{adjustwidth}
+\end{table}

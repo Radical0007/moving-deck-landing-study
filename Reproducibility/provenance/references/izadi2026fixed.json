@@ -1,0 +1,73 @@
+{
+  "DOI": "10.21428/d82e957c.2b2a57b1",
+  "title": [
+    "Fixed-Time Dynamic Landing of Quadrotors using Adaptive Unscented Kalman Filtering and Nonlinear Model Predictive Control"
+  ],
+  "author": [
+    {
+      "given": "Mohammadreza",
+      "family": "Izadi",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Zeinab",
+      "family": "Shayan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Steven",
+      "family": "Waslander",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Reza",
+      "family": "Faieghi",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        null
+      ]
+    ]
+  },
+  "published": null,
+  "container-title": [
+    "Proceedings of the 23rd Conference on Robots and Vision"
+  ],
+  "volume": null,
+  "issue": null,
+  "page": null,
+  "article-number": null,
+  "publisher": "PubPub",
+  "URL": "https://doi.org/10.21428/d82e957c.2b2a57b1"
+}

@@ -1,0 +1,69 @@
+\clearpage\sect{S7. Mission cutoff and first contact}
+The 11, 12 and 13~s tasks used the first 20 C3 scenarios, both schedules and the same four arms. Each pair of cutoffs supplies 160 comparisons. The same scenarios recur throughout. The full endpoint was rescored from the states, contact geometry and applied rotor-speed commands, including every severe event through the selected cutoff. A later severe event could revoke a previous success.
+
+\sub{Paired outcomes}
+Entries $00,01,10,11$ count combinations of short- and long-horizon completion. The last two columns split the $01$ gains by first qualified contact at or before the short cutoff, and first qualified contact in the added interval. The boundary includes the post-step state exactly on the short cutoff.
+
+\input{tables/cutoffs.tex}
+
+NC/NV denote nominal motion with CA/CV and TC/TV denote the slowdown arms (LC/LV in the archive). The original completion totals were 24, 69 and 110. No completion was lost as the cutoff increased. For 12 to 13~s, 29 of the 41 gains had made qualified contact by 12~s. The paired data identify both flights, schedule, arm and first-contact tick for each comparison.
+
+The 480 common intervals matched exactly in saved precision, including the realized inputs and noise sequences. One check compared 18 time series and three event markers across 1,305,600 paired physics steps. Rescoring reproduced 480 native and 480 truncated endpoints. The 23-array comparison in S6 also agreed exactly after discarding host elapsed time. Evaluating the 160 longest flights at 481 integer cutoffs gave 76,960 endpoint indicators (Figure S3). The first-contact split measures the opportunity for post-contact completion. It cannot assign the elapsed ticks separately to command decay, intermittent support and counter resets.
+
+\clearpage\sect{S8. Confirmatory cohort and diagnostic channel contrasts}
+\sub{Precision of the 40-scenario C3 estimates}
+Each scenario contributes its mean over both schedules. The leave-one-out range spans all 40 scenario deletions.
+
+\input{tables/c3.tex}
+
+\sub{Reference construction in the subsequent 20 scenarios}
+The first switched MPC solve occurs at $k_B=k_D+20$. The fitted anchor $(\hat p,\hat v,\hat a)$ uses released observations on both horizontal axes. For each node $h=j/12$ seconds, the original code selects position and velocity rows from the two operators:
+\[
+p^*_{a_p,a_v}(h)=\hat p+h\hat v+\tfrac12 a_p h^2\hat a,\qquad
+v^*_{a_p,a_v}(h)=\hat v+a_v h\hat a.
+\]
+The switches act on both fitted horizontal components. The deck drive itself acts along $x$. The mixed settings can yield $d p^*/dh-v^*=(a_p-a_v)h\hat a$. They intervene on the two MPC references while retaining the constrained vehicle dynamics. A valid harmonic fit can be consumed before reacquisition. Between reacquisition and the branch, the admitted fit supplies CA. An unavailable fit uses the bank forecast. In all 40 eight-arm blocks, directly recorded branch histories agreed. For one arm per identical prefix we reconstructed component covariances, weights, PID integrals, shifted MPC warm start and previous action. Replayed diagnostics, solver outputs and RPMs agreed with the saved outputs at zero maximum observed difference. The native files retain sampled noise, rather than internal generator states or private optimizer workspaces. Relative observations and fits can diverge after the branch.
+
+\sub{Eight assigned arms}
+Each motion and reference setting has 40 flights (20 scenarios, EE and LL). Qualified refers to first physical contact. Late means later than tick 2724. The R02 archive's auxiliary variable named Q counts \emph{timely} qualified contact. In the manuscript and S9, $Q$ counts \emph{all} qualified first contacts by the deadline.
+
+\input{tables/eight_arms.tex}
+
+Entries give nominal / slowdown counts. The 320 flights comprised 162 completions, 94 flights with no contact and 64 late contacts. There were no unqualified first contacts or recorded severe events.
+
+\sub{Protocol timing}
+The C3 plan predates the first C3 flight (S2). On 30 November 2026 UTC the R01 read-only code was sealed at 04:51:51, the R02 acquisition and roster at 05:12:05, its corrected read-only audit at 05:30:38 and the R03 code at 05:46:37. These were within-project records. Only the original C3 interaction test was confirmatory.
+
+\clearpage\sect{S8 (continued). Channel estimands and decision rules}
+Let $y_{ab,r}$ denote completion for switches $(a_p,a_v)=(a,b)$ in motion regime $r\in\{N,T\}$ (averaged equally over EE and LL within each scenario, then over the 20 scenarios). Within each regime $r$, dropping acceleration from both targets gives $D_r=y_{00,r}-y_{11,r}$, and averaging removal of one channel over both backgrounds of the other gives
+\begin{align*}
+P_r &= \tfrac12[(y_{01,r}-y_{11,r})+(y_{00,r}-y_{10,r})], \qquad
+V_r = \tfrac12[(y_{10,r}-y_{11,r})+(y_{00,r}-y_{01,r})], \\
+J_r &= y_{11,r}-y_{10,r}-y_{01,r}+y_{00,r}.
+\end{align*}
+Thus $P_r+V_r=D_r$ identically by averaging the two removal orders, while $J_r$ measures non-additive within-regime coupling. Observed within-regime means are $P_N=-25.0$, $V_N=-7.5$, $J_N=-15.0$, $D_N=-32.5$~pp in nominal motion and $P_T=-5.0$, $V_T=-5.0$, $J_T=-15.0$, $D_T=-10.0$~pp in slowdown motion. Taking slowdown minus nominal defines the cross-regime changes $\Delta P=P_T-P_N$, $\Delta V=V_T-V_N$, $\Delta J=J_T-J_N$, $\Delta=D_T-D_N=\Delta P+\Delta V$, and the prespecified direct contrast $\Delta V-\Delta P$. All contrasts use the same scenario indices in each of 10,000 bootstrap samples (NumPy PCG64 seed 2026113002, linear 2.5th and 97.5th percentiles).
+
+\input{tables/channels.tex}
+
+\sub{Prespecified checks and observed outcomes}
+Reproducing the original pattern required $\Delta\ge20$~pp (22.5 observed), $\delta_N\le-10$~pp ($-32.5$), $\delta_T\ge0$ ($-10.0$) and at least ten positive scenario interactions (eight). The joint criterion failed. The positive velocity-term estimate had an interval spanning zero. The direct velocity-minus-position interval in the table preserves the paired terms on every draw. These estimates are specific to the two tracking references under this controller.
+
+Acquisition, scoring, exposure and the severe-event checks (G0--G3, G7) passed. All eight velocity-dominance conditions in G5 failed. They concerned magnitude, share of the full effect, difference from position, upper bound on the other term, consistency across the two backgrounds, positive scenarios and leave-one-out ordering. G6 also failed. The timely-contact velocity interaction was 2.5~pp against a 15~pp minimum. Five qualifying precontact witnesses occurred in four slowdown scenarios. None occurred in nominal motion, which required at least two scenarios. The frozen protocol and machine-readable results give all subconditions.
+
+\sub{Correction of the original diagnostic audit}
+All 320 physical flights had finished when the original audit stopped in its first block. At tick 1500 in its first nominal-CV flight, a valid harmonic forecast used 96 observations (rank four) although the applied-operator flag was zero. The audit treated that flag as a numerical fallback and asserted equality to the bank forecast. It completed zero blocks and produced no bootstrap batches. The correction used phase, fit admission and the consumed reference to classify all 42,336 solver updates. No updates remained unclassified. The corrected scoring agreed with all 320 native endpoints. The failure log, original assertion and correction accompany the source.
+
+\clearpage\sect{S9. First contact, late support and cross-cohort matching}
+R03 used the 320 C3 reference flights and the 160 full CV/CA assignments in R02. Write $Q=1$ if the first deck contact qualifies by $K_H$ and $L=1$ if it qualifies after $K_H-156$. A timely qualified contact followed by noncompletion gives $R_{\rm other}=1$. Insufficient continuous support or a severe event through $K_H$ can produce this residual. An unqualified first contact stays outside $Q$. Late qualified flights enter $L$ first. The exclusive identity $Y=Q-L-R_{\rm other}$ held for every record, and $R_{\rm other}=0$ for all 480 flights.
+
+\sub{Slowdown arm counts}
+\input{tables/contact.tex}
+
+Take CV minus CA within each cohort, then R02 minus C3. The slowdown completion gap is $-20.0$~pp. The qualified-contact gap is $-7.5$~pp. The late-contact contrast increases by $+12.5$~pp, subtracting 12.5 points from completion. These are components of the observed endpoint counts. The separate motion-by-preview interaction changes by $-12.5$~pp. Timing sufficiency required a late term of at least 15~pp, an absolute qualified-contact gap of at most 5~pp and an absolute residual gap of at most 5~pp. The first two conditions failed.
+
+\sub{Matching branch states}
+At $k_D$, take the post-update reference height $z$. Apply the recorded scalar update $z\gets\max(0.2625,z-0.25/12)$ until the floor is reached after $n$ updates. The margin is $M=2724-(k_D+20n)$ ticks. It refers to issuance of the floor command. The corresponding reference segment ends 20 ticks later.
+
+All 120 scenario--schedule margins were observed. Of 800 cross-cohort scenario pairs, 61 were within 60 ticks in \emph{both} EE and LL. For ascending R02 IDs, eligible C3 candidates were ordered by maximum difference, sum of the two differences and C3 ID. Deterministic augmenting paths gave 16 pairs without replacement (16/20 R02 and 16/40 C3, 32 schedule blocks per cohort). A 16-vertex cover certified maximum size. Of the 24 unmatched C3 scenarios, 12 had no edge and 12 had an eligible edge. The corresponding R02 counts were two and two. The largest matched difference was 60 ticks.
+
+Cohort totals were known. The matching hash was recorded at 05:46:38.550390 UTC before per-identity outcomes were read. The matched slowdown completion contrasts were $+5/32$ for C3 and $-3/32$ for R02. The descriptive R02-minus-C3 gap was $-25$~pp. The protocol specified no interval for this comparison. Selecting the subsets contributed $-0.625$ and $+5.625$~pp on the R02 and C3 sides, respectively. The observed gap persisted after matching on this reference margin. Its causal origin remains unresolved.

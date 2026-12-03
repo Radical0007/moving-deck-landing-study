@@ -1,0 +1,121 @@
+{
+  "DOI": "10.3390/drones2040034",
+  "title": [
+    "Autonomous Landing of a UAV on a Moving Platform Using Model Predictive Control"
+  ],
+  "author": [
+    {
+      "given": "Yi",
+      "family": "Feng",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Department of Electrical and Computer Engineering, University of Michigan-Dearborn, Dearborn, MI 48128, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Cong",
+      "family": "Zhang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Electrical and Computer Engineering, University of Michigan-Dearborn, Dearborn, MI 48128, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-3840-5700",
+      "authenticated-orcid": false,
+      "given": "Stanley",
+      "family": "Baek",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Electrical and Computer Engineering, University of Michigan-Dearborn, Dearborn, MI 48128, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-3473-6978",
+      "authenticated-orcid": false,
+      "given": "Samir",
+      "family": "Rawashdeh",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Electrical and Computer Engineering, University of Michigan-Dearborn, Dearborn, MI 48128, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-1089-3872",
+      "authenticated-orcid": false,
+      "given": "Alireza",
+      "family": "Mohammadi",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Electrical and Computer Engineering, University of Michigan-Dearborn, Dearborn, MI 48128, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2018,
+        10,
+        12
+      ]
+    ]
+  },
+  "published": {
+    "date-parts": [
+      [
+        2018,
+        10,
+        12
+      ]
+    ]
+  },
+  "container-title": [
+    "Drones"
+  ],
+  "volume": "2",
+  "issue": "4",
+  "page": "34",
+  "article-number": null,
+  "publisher": "MDPI AG",
+  "URL": "https://doi.org/10.3390/drones2040034"
+}

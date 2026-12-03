@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper when using this study's code or data."
+title: "Forecast Accuracy, Reference-Channel Sensitivity, and Endpoint Divergence in Moving-Deck Quadrotor Landing under Intermittent Observations"
+type: software
+abstract: "Code, tables and figures for 2,744 simulated flights across 178 independent moving-deck landing scenarios."
+authors:
+  - family-names: Jiang
+    given-names: Yi
+  - family-names: Wang
+    given-names: Boling
+  - family-names: Luo
+    given-names: Yanan
+contact:
+  - family-names: Wang
+    given-names: Boling
+    email: wbling@ncist.edu.cn
+repository-code: "https://github.com/Radical0007/moving-deck-landing-study"
+repository-artifact: "https://github.com/Radical0007/moving-deck-landing-study/releases/tag/data-v1"
+preferred-citation:
+  type: unpublished
+  year: 2026
+  title: "Forecast Accuracy, Reference-Channel Sensitivity, and Endpoint Divergence in Moving-Deck Quadrotor Landing under Intermittent Observations"
+  authors:
+    - family-names: Jiang
+      given-names: Yi
+    - family-names: Wang
+      given-names: Boling
+    - family-names: Luo
+      given-names: Yanan

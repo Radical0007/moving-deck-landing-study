@@ -1,0 +1,93 @@
+{
+  "DOI": "10.1109/ssrr.2017.8088164",
+  "title": [
+    "Vision-based autonomous quadrotor landing on a moving platform"
+  ],
+  "author": [
+    {
+      "given": "Davide",
+      "family": "Falanga",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Alessio",
+      "family": "Zanchettin",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Alessandro",
+      "family": "Simovic",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jeffrey",
+      "family": "Delmerico",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Davide",
+      "family": "Scaramuzza",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2017,
+        10
+      ]
+    ]
+  },
+  "published": {
+    "date-parts": [
+      [
+        2017,
+        10
+      ]
+    ]
+  },
+  "container-title": [
+    "2017 IEEE International Symposium on Safety, Security and Rescue Robotics (SSRR)"
+  ],
+  "volume": null,
+  "issue": null,
+  "page": "200-207",
+  "article-number": null,
+  "publisher": "IEEE",
+  "URL": "https://doi.org/10.1109/ssrr.2017.8088164"
+}

@@ -1,0 +1,17 @@
+{
+  "protocol_id": "M04-R92-R91-FINAL-READ-ONLY-NEGATIVE-EVIDENCE-AUDIT-v1",
+  "archived_execution_sha256": "c3d24c2333b5ac2f6207a89192eb47c227119828a1996e7dba2da2e886fd5a7a",
+  "failed_audit_receipt_sha256": "c8596c850b502b3111d52f8228127ad8fd843b870df9e4c917b15c511cf0f576",
+  "original_mechanism_sha256": "34d780376b452f22a8728603019de83f43b61681025e4a7a9a696c743a059d50",
+  "repaired_mechanism_sha256": "2d75f6da09c75203cee20253be41cfffa94680a7f660f6ef590f807b07ae6e0d",
+  "web_protocol_sha256": "529ac3628c30449a30d75dd5fc8f5e2d3fa10819566d0ebfb852f3be262bd077",
+  "spec_sha256": "d33f86ab8ad4938c4e41a7eec11f17148fb4c0e6bf34b811726f245bb36a91be",
+  "hard_utc": "2026-11-28T17:03:17.245000+00:00",
+  "local_code": {
+    "scripts/audit92.py": "d732cdfcb34f6ed9a4c0da3c3222738798ff41cd37a1e7b891383139b12ad49d",
+    "scripts/mechanism91.review.py": "2d75f6da09c75203cee20253be41cfffa94680a7f660f6ef590f807b07ae6e0d",
+    "scripts/prepare92.py": "2b2fbd24dfdde7c91c975f3f0f06261a7f404d6f53528d46700c275e21e476b8",
+    "scripts/registered_child.py": "600d9818f9c142e5285d02e98edd0eff114d3a8395bb826fa44c151e57abd244",
+    "scripts/registered_job.py": "dccca5dd873bc135ec287d038d27ca770c393470274f14c41d81907fed6913e4"
+  }
+}

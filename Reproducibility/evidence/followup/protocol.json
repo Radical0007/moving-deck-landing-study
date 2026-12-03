@@ -1,0 +1,743 @@
+{
+  "campaign": "LANDING_FOLLOWUP_20261130",
+  "decision_id": "LF_DECISION_001",
+  "in_reply_to_report_id": "LANDING_FOLLOWUP_20261130_START_001",
+  "previous_decision_id": "M04_DECISION_131",
+  "work_unit_id": "LF-R01-A01",
+  "action": "AUTHORIZE_DEADLINE_PREFIX_EQUIVALENCE_AND_COMPLETION_EVENT_DECOMPOSITION",
+  "campaign_status": "ACTIVE_INDEPENDENT_FOLLOWUP_RESEARCH",
+  "decision_status": "CONDITIONAL_AUTHORIZED_READ_ONLY",
+  "scientific_dispatch": "LF_R01_ONLY",
+  "scientific_priority_ruling": {
+    "decision": "批准所提议的只读诊断，但必须将跨时限闭环前缀等价性检验与完成事件时间分解设为两个独立科学问题。只重新计算11、12、13秒成功率及交互，不足以构成有信息价值的后续研究。",
+    "central_question": "任务时限缩短时，目标运动与预测算子的完整任务交互减弱，究竟源于固定实际轨迹的完成时钟截断，还是源于不同任务时限已经改变截止前的实际闭环演化？",
+    "why_selected": [
+      "新增C3在40个独立基础场景上获得35个百分点的运动与预测算子交互，为旧研究提供了进一步独立经验支持。",
+      "同一20场景的11、12、13秒敏感性实验中，交互分别为5、32.5和40个百分点，形成值得辨别的时限依赖现象。",
+      "目前仅有共同干预分叉前缀的证据，没有建立跨任务时限直至共同截止的完整闭环前缀等价性。",
+      "若跨时限实际轨迹完全相同，可以直接隔离评价时钟作用，避免把任务完成机会减少误写为控制器行为发生变化。",
+      "若跨时限轨迹不同，则现有敏感性表无法区分评价时钟与此前实际轨迹差异。",
+      "完成时间分解还能进一步定位交互变化究竟由CA任务新增完成、CV任务新增完成、原配对差异消失还是方向逆转产生。这些信息不是原敏感性成功率表直接提供的。"
+    ],
+    "important_boundary": "时限截断能够改变二元任务成功，是已知的评分构造事实。新的经验问题是：实际观测到的交互变化能否完全由该构造解释，以及哪些真实任务事件贡献了变化。",
+    "new_physics_authorized": false,
+    "new_training_authorized": false,
+    "new_algorithm_authorized": false,
+    "formal_manuscript_authorized": false
+  },
+  "historical_evidence_adjudication": {
+    "old_M04_status": "CLOSED_PRESERVED",
+    "reopen_W02": false,
+    "reopen_R112": false,
+    "reported_population_accounting": {
+      "historical_native_tasks": 1144,
+      "historical_base_scenarios": 118,
+      "additional_C3_tasks": 320,
+      "additional_sensitivity_tasks": 960,
+      "additional_unique_tasks": 1280,
+      "additional_base_scenarios": 40,
+      "combined_native_tasks": 2424,
+      "combined_base_scenarios": 158
+    },
+    "accounting_guard": "上述为本地主控报告的累计唯一物理任务数。共享160条参考任务只能计入一次。六项敏感性实验不能分别增加同一参考人口的独立场景数。本轮开始时应使用现有唯一任务索引验证，不读取旧封存测试内容。",
+    "C3_reported_evidence": {
+      "independent_base_scenarios": 40,
+      "contracts_per_scenario": 2,
+      "matched_quadruplets": 80,
+      "success_counts": {
+        "NC": "47/80",
+        "NV": "27/80",
+        "LC": "33/80",
+        "LV": "41/80"
+      },
+      "nominal_V_minus_C": -0.25,
+      "transition_V_minus_C": 0.1,
+      "motion_preview_interaction": 0.35,
+      "transition_descriptive_interval": [
+        0,
+        0.2
+      ],
+      "interaction_descriptive_interval": [
+        0.225,
+        0.475
+      ],
+      "nominal_gross_gain_loss": [
+        3,
+        23
+      ],
+      "transition_gross_gain_loss": [
+        13,
+        5
+      ],
+      "ruling": "接受报告级独立重复证据。指定运动干预下的预测算子任务交互再次得到支持，但L条件的单独正向效果仍有限。不得据此恢复旧M04已经失败的完整反号判定。"
+    },
+    "deadline_sensitivity_reported_evidence": {
+      "independent_base_scenarios": 20,
+      "contracts_per_scenario": 2,
+      "quadruplets_per_deadline": 40,
+      "interaction_by_deadline": {
+        "11_seconds": {
+          "effect": 0.05,
+          "descriptive_interval": [
+            0,
+            0.125
+          ]
+        },
+        "12_seconds": {
+          "effect": 0.325,
+          "descriptive_interval": [
+            0.15,
+            0.5
+          ]
+        },
+        "13_seconds": {
+          "effect": 0.4,
+          "descriptive_interval": [
+            0.225,
+            0.6
+          ]
+        }
+      },
+      "reported_11_second_zero_interaction_identities": 18,
+      "ruling": "接受真实已经执行的时限敏感性证据，但在跨时限前缀核验之前，不将上述结果解释为纯评分截断效应，也不解释为控制器主动适应任务时限。"
+    },
+    "preserved_negative_evidence": [
+      "R91/R92大幅预测损失改善未达到原完整任务增量门。",
+      "R109原F4/F5正式联合确认失败。",
+      "R110原G4/G5完整反号及重复监督机制门失败。",
+      "R111原修复G6和持续损失P门失败。",
+      "40个已有历史配对块不支持普遍过度修正解释。",
+      "378条F2记录中的809次退出属于重复事件，不是809个独立样本。"
+    ],
+    "new_originality_claim": "NOT_ESTABLISHED"
+  },
+  "LF_R01_protocol": {
+    "protocol_id": "LF-R01-CROSS-DEADLINE-PREFIX-EQUIVALENCE-AND-EVENT-ATTRIBUTION-v1",
+    "execution_type": "FROZEN_READ_ONLY_PAIRED_DIAGNOSTIC",
+    "execution_authority": "EXISTING_LOCAL_CODEX_ONLY",
+    "authorization_basis": "人类已明确授权隔离的独立后续研究，并指定原本地主控为唯一执行者。本次授权不重开旧M04，也不继承旧科学窗口资源。",
+    "freeze_before_archive_analysis": true,
+    "scientific_hypotheses": {
+      "H1_prefix_invariance": "在固定身份、观测时序及预测算子下，任务时限只改变运行终点和评分范围，不改变共同截止之前的实际闭环轨迹。",
+      "H2_clock_only_effect": "如果H1成立，则实际11、12、13秒交互变化能够由同一长轨迹上原完成判据的不同评价截止完整重现。",
+      "H3_empirical_timing_concentration": "如果H2成立，则交互增长应能定位到具体任务、独立基础场景和实际完成时间段，而不只是重新陈述成功率随时限变化。",
+      "competing_explanation": "改变时限可能影响控制逻辑、运动生成、随机数消费、观测可用性、估计更新、提前终止或其他执行条件，使长任务的截断评分不能代表实际短任务。"
+    }
+  },
+  "fixed_population": {
+    "source": "已经实际完成的S3、12秒参考和S4三组配对归档。实际实验身份及11/12/13秒映射必须由原冻结配置验证。",
+    "independent_base_scenarios": 20,
+    "fixed_observation_schedules": [
+      "EE",
+      "LL"
+    ],
+    "fixed_arms": [
+      "NC",
+      "NV",
+      "LC",
+      "LV"
+    ],
+    "fixed_deadlines_seconds": [
+      11,
+      12,
+      13
+    ],
+    "denominators": {
+      "scenario_schedule_arm_triplets": 160,
+      "native_tasks_per_deadline": 160,
+      "total_existing_native_tasks": 480,
+      "matched_quadruplets_per_deadline": 40,
+      "total_existing_quadruplets": 120,
+      "cross_deadline_native_pairs": 480
+    },
+    "population_guard": [
+      "全部480条原任务进入固定索引。",
+      "实际使用原参考人口，不从C3其他场景补足缺项。",
+      "无触发、无接触、迟接触、资格退出、严重事件和数值回退全部保留。",
+      "不得以任务成败或交互方向选择分析轨迹。",
+      "同一基础场景的两个观测合同属于相关重复条件。",
+      "三种任务时限的配对结果不构成三组独立场景。",
+      "不额外读取其他门宽或恢复高度敏感性人口。",
+      "不重新运行任何物理任务。"
+    ],
+    "old_sealed_assets": "PRESERVED_UNACCESSED"
+  },
+  "stage_0_source_and_endpoint_admission": {
+    "required_assets": [
+      "S3、12秒参考、S4真实冻结协议、任务名单及已有独立评分。",
+      "实际任务时限配置及其全部源码消费位置。",
+      "实际平台驱动、外生相位及随机流生成源码。",
+      "原观测潜势数组、释放与实际采用时钟。",
+      "原物理、估计、控制、监督及接触归档字段说明。",
+      "实际首次接触、停桨、稳定支撑和严重事件评分源码。"
+    ],
+    "mandatory_source_audit": [
+      "确定任务时限是否只用于循环结束与最终评分。",
+      "检查时限是否进入原MPC预测时域、目标、约束、求解回退或热启动。",
+      "检查时限是否进入观测释放、资格逻辑、下降参考、复升或平台运动函数。",
+      "检查不同长度随机数组是否仍产生相同潜势噪声前缀，以及随机流后续消费是否受数组长度影响。",
+      "核对实际外生身份、初相、初始物理状态和对应控制版本。",
+      "明确首次接触及完整任务结束后是否仍进行物理推进，以及提前终止的原语义。",
+      "明确严重事件是在首次完成之前、整个任务时限内还是其他原规定区间内影响最终成功。",
+      "核对原接触时钟的命令索引和步后状态索引。",
+      "核对原12秒参考是否确为报告中的共享160条记录，而非同名不同执行版本。"
+    ],
+    "source_construction_statuses": [
+      "DEADLINE_ONLY_USED_FOR_EXECUTION_AND_SCORING_BOUNDARY",
+      "DEADLINE_USED_BY_ONLINE_CONTROL_OR_REFERENCE",
+      "DEADLINE_DEPENDENT_EXOGENOUS_OR_RANDOM_STREAM",
+      "DEADLINE_DEPENDENT_TERMINATION_BEHAVIOR",
+      "MULTIPLE_DEADLINE_DEPENDENCIES",
+      "SOURCE_DEPENDENCE_NOT_IDENTIFIABLE"
+    ],
+    "important_boundary": "源码中没有显式时限依赖只能建立结构性证据，不能替代实际物理轨迹及观测前缀核验。反之，存在潜在源码依赖也不自动证明该依赖在所有原任务中实际生效。",
+    "failure_action": "若无法可靠恢复原评分语义或三组真实配对身份，停止科学比较，报告确切缺项。不得以通用评分规则替代实际历史评分。"
+  },
+  "stage_1_cross_deadline_prefix_equivalence": {
+    "purpose": "直接核验不同任务时限的真实闭环是否在共同可观察物理区间内一致。",
+    "fixed_pairings": [
+      {
+        "pair": "11_vs_12",
+        "common_deadline_tick": 2640
+      },
+      {
+        "pair": "11_vs_13",
+        "common_deadline_tick": 2640
+      },
+      {
+        "pair": "12_vs_13",
+        "common_deadline_tick": 2880
+      }
+    ],
+    "comparison_start_tick": 0,
+    "required_comparison_fields": {
+      "external_inputs": [
+        "初始平台及车辆物理状态。",
+        "平台驱动命令和真实运动。",
+        "潜势测量噪声及其索引。",
+        "观测机会、释放掩码及实际采用值。"
+      ],
+      "estimation_and_preview": [
+        "原估计均值、协方差及模式权重。",
+        "实际采用的合法拟合历史及预测算子。",
+        "原MPC实际消费目标。",
+        "数值回退状态。"
+      ],
+      "physical_and_control": [
+        "自机位置、速度、姿态及角速度。",
+        "原平台真实位置和速度。",
+        "实际MPC输出。",
+        "内环命令及应用转速。",
+        "原监督模式、资格分量及连续计时器。",
+        "实际参考高度。",
+        "实际tD、tB及运动过渡时钟。",
+        "实际碰撞、接触及严重事件。"
+      ]
+    },
+    "precision_policy": [
+      "对离散事件、布尔值、索引、状态机及整数时钟要求严格一致。",
+      "对数值数组优先使用原保存精度下的精确相等核验。",
+      "报告任何非零数值差及其首次发生时钟，不用默认allclose吞掉差异。",
+      "若归档经过有损压缩或精度转换，只能报告保存精度下的等价性。",
+      "不得把文件路径、运行耗时、任务时限标签或其他纯管理字段不同计为物理分叉。",
+      "未保存字段不能推定为相同。"
+    ],
+    "per_pair_outputs": [
+      "实际共同可观察区间。",
+      "各字段实际可核验覆盖率。",
+      "首次输入差异时钟。",
+      "首次估计或预测差异时钟。",
+      "首次应用命令差异时钟。",
+      "首次实际物理状态差异时钟。",
+      "首次监督或接触事件差异时钟。",
+      "每项数值差的最大绝对值。",
+      "原生任务终止原因及终止时钟。"
+    ],
+    "pair_classifications": [
+      "EXACT_RECORDED_PREFIX_MATCH",
+      "MATCH_WITH_SOURCE_PROVEN_ABSORBING_TERMINATION",
+      "RECORDED_NUMERICAL_PREFIX_DIFFERENCE",
+      "ACTUAL_INPUT_OR_CONTROL_DIVERGENCE",
+      "ACTUAL_PHYSICAL_OR_SUPERVISOR_DIVERGENCE",
+      "INSUFFICIENT_RECORDED_FIELDS",
+      "INCOMPATIBLE_TERMINATION_OR_CENSORING"
+    ],
+    "early_termination_policy": "若某条任务提前结束，只有原源码证明其已进入对于相应评价时限不可逆的终止状态，且两条记录的该终止事件一致，才允许进行相应终点比较。不得填补不存在的后续物理状态、估计或监督轨迹。",
+    "causal_boundary": "即使出现首次不同命令和随后的物理分叉，也只建立实际事件顺序。除非原源码直接证明相应依赖，不能自动把分叉归因于控制器主动适应任务时限。"
+  },
+  "stage_2_triangular_endpoint_reconstruction": {
+    "purpose": "在同一实际轨迹上，仅改变观察和评分截止，重构原完整任务终点。",
+    "definition": "Y_H(d)表示使用真实运行至H秒的原生轨迹，仅依据不晚于d秒的实际记录及原评分规则，得到的完整任务成功指示。",
+    "fixed_score_cells": [
+      {
+        "native_horizon_seconds": 11,
+        "evaluation_deadlines_seconds": [
+          11
+        ]
+      },
+      {
+        "native_horizon_seconds": 12,
+        "evaluation_deadlines_seconds": [
+          11,
+          12
+        ]
+      },
+      {
+        "native_horizon_seconds": 13,
+        "evaluation_deadlines_seconds": [
+          11,
+          12,
+          13
+        ]
+      }
+    ],
+    "maximum_endpoint_evaluations": 960,
+    "diagonal_verification": [
+      "Y_11(11)必须与实际11秒已有独立评分逐条一致。",
+      "Y_12(12)必须与实际12秒已有独立评分逐条一致。",
+      "Y_13(13)必须与实际13秒已有独立评分逐条一致。"
+    ],
+    "off_diagonal_verification": [
+      "比较Y_12(11)与真实Y_11(11)。",
+      "比较Y_13(11)与真实Y_11(11)。",
+      "比较Y_13(12)与真实Y_12(12)。",
+      "报告全部一致、正向不一致、反向不一致及不可评价记录。"
+    ],
+    "original_completion_clock": {
+      "physics_frequency_Hz": 240,
+      "deadline_ticks": {
+        "11_seconds": 2640,
+        "12_seconds": 2880,
+        "13_seconds": 3120
+      },
+      "motor_spin_down_ticks": 36,
+      "continuous_stable_support_ticks": 120,
+      "earliest_completion_after_first_contact_ticks": 156,
+      "derived_latest_possible_first_contact_ticks": {
+        "11_seconds": 2484,
+        "12_seconds": 2724,
+        "13_seconds": 2964
+      }
+    },
+    "mandatory_clock_guard": [
+      "上述最晚触地时钟建立在三组均保持原36步停桨及120步连续支撑规则的条件下，必须先由源码确认。",
+      "原始首次接触必须按真实步后状态编号。",
+      "首次零转速命令为c+36，对应首个可计入支撑的状态为c+37。",
+      "首次稳定支撑完成时钟必须从真实连续支撑序列获得。",
+      "及时合格接触只是必要条件，不能自动填成完整成功。",
+      "不能假定所有轨迹均在首次停桨后立即形成120步稳定支撑。",
+      "不能忽略实际发生的严重事件或其他独立失败条件。"
+    ],
+    "allowed_implementation": "允许在新目录使用既有经过验证的纯只读评分算术，或者独立实现源精确的端点布尔及连续区间账本。不允许启动World，不允许调用原控制器或物理推进，不覆盖历史原生评分。",
+    "important_boundary": "截断评分是固定已发生轨迹的评价反事实，不是把长任务轨迹重新执行成短任务。只有跨时限实际前缀核验成立时，才能将其视为实际短任务结果的可靠重构。"
+  },
+  "stage_3_exact_interaction_decomposition": {
+    "purpose": "将时限敏感性表中的交互变化分解为固定轨迹的评价时间贡献及实际跨时限轨迹差异贡献。",
+    "primary_reference_trajectory": "每个固定身份、合同及臂的真实13秒轨迹。",
+    "effect_definition": {
+      "delta_N": "Y_NV-Y_NC",
+      "delta_L": "Y_LV-Y_LC",
+      "Delta": "(Y_LV-Y_LC)-(Y_NV-Y_NC)"
+    },
+    "aggregation": "每个基础场景内先对EE和LL等权，再对20个基础场景等权。所有任务层交互使用原固定40个四元组分母。",
+    "fixed_quantities": {
+      "A(d)": "真实d秒任务的实际完整任务交互。",
+      "B(d)": "统一使用真实13秒轨迹，并在d秒处截断评分得到的交互。",
+      "R(d)": "A(d)-B(d)，即实际时限任务与统一长轨迹截断结果之间的交互残差。"
+    },
+    "exact_decomposition": "A(d2)-A(d1) = [B(d2)-B(d1)] + [R(d2)-R(d1)]。",
+    "mandatory_intervals": [
+      "11至12秒。",
+      "12至13秒。",
+      "11至13秒。"
+    ],
+    "reported_actual_difference_checks": {
+      "A_11": 0.05,
+      "A_12": 0.325,
+      "A_13": 0.4,
+      "A_12_minus_A_11": 0.275,
+      "A_13_minus_A_12": 0.075,
+      "A_13_minus_A_11": 0.35
+    },
+    "interpretation_guard": [
+      "如果R(d)=0，只说明对应交互汇总一致，不足以证明所有任务逐条一致。",
+      "如果任务结果出现相互抵消的不一致，即使交互残差为零，也必须报告。",
+      "R(d)不是自动识别的控制器独立因果效应。它可能包含输入、轨迹、终止或归档差异。",
+      "只有在实际跨时限前缀和全部原评分规则均得到充分核验后，才能建立纯评价时钟解释。"
+    ],
+    "mandatory_outputs": [
+      "三个时限实际A(d)及统一长轨迹B(d)。",
+      "三个R(d)及全部逐任务残差。",
+      "两段相邻时间增量及总时间增量的精确分解。",
+      "每个基础场景的实际交互、截断交互及残差。",
+      "N和L各自的配对毛增、毛失、同成及同败。",
+      "EE和LL分合同描述。",
+      "全部与原报告数值不一致的记录。"
+    ]
+  },
+  "stage_4_completion_event_attribution": {
+    "purpose": "提供超出原时限敏感性表的新经验解释。",
+    "fixed_13_second_population": "全部160条真实13秒任务，不因成功与否筛选。",
+    "required_event_clocks": [
+      "共同下降tD及干预tB。",
+      "首次原始平台接触。",
+      "首次接触资格。",
+      "实际首次零转速命令。",
+      "首次完整120步稳定支撑完成。",
+      "实际严重事件及其他独立硬失败。",
+      "原资格退出、复升及复降事件。"
+    ],
+    "cutoff_sweep": {
+      "condition": "仅当源码能够可靠导出逐时刻前缀评分时执行。",
+      "start_tick": 2640,
+      "end_tick": 3120,
+      "step_ticks": 1,
+      "maximum_task_cutoff_indicators": 76960,
+      "implementation": "对真实13秒记录一次性提取实际完成和其他必要条件的时钟，使用累计状态或事件更新形成逐tick端点账本。不得对每个时刻重复扫描完整物理轨迹。",
+      "required_output": "绘制或保存B_N(d)、B_L(d)和B(d)的实际事件阶梯曲线，列出所有交互发生变化的真实时钟。",
+      "monotonicity_guard": "只有原评分源码明确保证首次完成后的成功状态不会被后续事件撤销，才允许使用单调完成指示。如果后续严重事件可以改变最终成功，必须保留成功到失败的反向转移。"
+    },
+    "fixed_completion_time_bands": [
+      {
+        "band": "BY_11_SECONDS",
+        "ticks": "[0,2640]"
+      },
+      {
+        "band": "BETWEEN_11_AND_12_SECONDS",
+        "ticks": "(2640,2880]"
+      },
+      {
+        "band": "BETWEEN_12_AND_13_SECONDS",
+        "ticks": "(2880,3120]"
+      },
+      {
+        "band": "NO_COMPLETION_BY_13_SECONDS"
+      }
+    ],
+    "signed_arm_contributions": {
+      "LV": 1,
+      "LC": -1,
+      "NV": -1,
+      "NC": 1,
+      "definition": "每条任务在相邻截止之间的Y变化，乘以上述原交互系数，再按固定40个区块归一化。各臂贡献总和必须严格等于对应B增量。"
+    },
+    "pair_transition_classification": [
+      "ORIGINAL_TIE_BECOMES_V_ADVANTAGE",
+      "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+      "V_ADVANTAGE_DISAPPEARS",
+      "C_ADVANTAGE_DISAPPEARS",
+      "PAIR_EFFECT_REVERSES",
+      "PAIR_EFFECT_PERSISTS",
+      "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+      "OTHER_SCORE_TRANSITION_OR_UNIDENTIFIABLE"
+    ],
+    "mechanism_diagnostic": [
+      "区分新增时间内首次合格接触与此前已经合格接触但尚未完成停桨或支撑。",
+      "对贡献交互变化的全部任务报告实际参考高度及监督恢复事件。",
+      "核对已有的连续资格退出和复升是否发生于相应完成时间差之前。",
+      "同时保留没有额外退出、仍然晚触地或任务结果相同的反例。",
+      "不使用真实完成时钟为新的在线策略定义最优下降门。",
+      "不将完成时钟的观察性分解冒称独立自然中介效应。"
+    ],
+    "required_new_information": "必须明确给出原11至12秒增加的11个净交互计数单位以及12至13秒增加的3个净交互计数单位，在固定长轨迹解释成立时分别由哪些实际臂、合同、基础场景和完成时钟贡献。若无法完全由固定长轨迹解释，则报告实际可解释数量与残差。",
+    "important_boundary": "11秒的18/20身份交互为零，不代表这些身份的全部四臂任务失败，也不代表各预测算子产生相同控制行为。必须逐个区分同败、同成和对比相互抵消。"
+  },
+  "scientific_gates": {
+    "G0_SOURCE_AND_MATCHING": {
+      "conditions": [
+        "固定480条历史任务及跨时限配对身份可核验。",
+        "S3、参考及S4原唯一任务索引可追溯。",
+        "实际时限依赖源码及原评分语义明确。",
+        "全部截止及接触时钟数字夹具通过。"
+      ]
+    },
+    "G1_FULL_POPULATION_AND_DIAGONAL_SCORE_INTEGRITY": {
+      "conditions": [
+        "全部480条任务进入固定索引。",
+        "全部480个对角端点评价与原独立评分一致。",
+        "实际11、12、13秒交互分别复核为0.05、0.325及0.40。",
+        "所有缺项、不可评价及原失败保留。"
+      ]
+    },
+    "G2_PREFIX_EQUIVALENCE": {
+      "strict_pass_conditions": [
+        "全部480个跨时限配对均完成所需共同前缀核验。",
+        "可观察科学字段在保存精度下严格一致，或者满足源码证明的相同不可逆终止。",
+        "实际外生输入、观测、应用控制及物理状态无未解释的截止前分叉。",
+        "不存在足以破坏当前端点比较的缺失记录。"
+      ],
+      "failure_interpretation": "不通过即不得宣称完整轨迹前缀等价。若仅有记录不足，应标记不可辨识，不将其解释为已经发现真实闭环分叉。"
+    },
+    "G3_CLOCK_ONLY_RECONSTRUCTION": {
+      "conditions": [
+        "全部480个非对角截断端点得到可靠评价。",
+        "三种实际短任务与对应较长轨迹的截断评分逐条一致。",
+        "R(11)、R(12)、R(13)全部为零。",
+        "不存在依靠正负不一致相互抵消而形成的汇总假一致。"
+      ],
+      "strict_claim_requires": [
+        "G0",
+        "G1",
+        "G2",
+        "G3"
+      ]
+    },
+    "G4_NONTRIVIAL_EVENT_LOCALIZATION": {
+      "conditions": [
+        "完整报告两个相邻时间段的实际交互贡献。",
+        "所有交互变化可以追溯具体基础场景、合同、臂及真实事件时钟。",
+        "区分配对差异的形成、消失、逆转及抵消。",
+        "明确原11秒18个零交互身份中实际发生的任务结构。",
+        "交互时间分解不是只复制原三项汇总成功率。",
+        "全部贡献之和与固定评价交互严格一致。"
+      ],
+      "interpretation": "这是解释完整性门，而不是人为设定的统计显著性门。本轮的任务是精确定位，不需要为了获得更多正向见证而增加样本。"
+    },
+    "G5_EVIDENCE_AND_SCOPE": {
+      "conditions": [
+        "全部源身份、只读输入、原科学判定及新派生结果可追溯。",
+        "已保存科学记录相等与源码构造相等严格区分。",
+        "实际闭环差异与纯评价截止差异严格区分。",
+        "固定任务结果与事件机制分析未被冒称自然中介证明。",
+        "标准JSON实际写盘回读通过。",
+        "真实资源账完整。"
+      ]
+    }
+  },
+  "statistical_policy": {
+    "independent_unit": "基础场景。",
+    "independent_sample_size": 20,
+    "fixed_task_blocks_per_deadline": 40,
+    "primary_analysis": "精确配对账本与有限固定人口的事件时间分解。",
+    "required_identity_statistics": [
+      "每个场景内EE和LL的配对效果。",
+      "身份级实际交互与统一长轨迹交互。",
+      "两个相邻时限区间的身份级交互变化。",
+      "正向、负向及零变化场景数。",
+      "贡献最大的场景及其实际占比。",
+      "固定20次完整身份留一敏感性。"
+    ],
+    "new_bootstrap_replicates": 0,
+    "new_hypothesis_tests": 0,
+    "interval_policy": "原敏感性研究的既有描述区间继续引用。本轮新派生时间分解报告精确有限人口效果及身份级离散分布，不另行搜索显著性或最有利的时间窗。",
+    "no_population_pooling": [
+      "不将C3的40个身份与本轮20个身份直接合并推断。",
+      "不把共享参考任务重复计数。",
+      "不将三种时限视为独立样本。",
+      "不将逐物理步记录或重复资格退出视为独立样本。"
+    ]
+  },
+  "mandatory_fixtures": [
+    "相同轨迹在三个不同截止下的完整成功变化。",
+    "首次接触恰好位于D-156。",
+    "首次接触晚一tick位于D-155。",
+    "119与120个连续支持状态的区别。",
+    "合格接触后支撑中断并重新形成连续窗口。",
+    "首次非合格接触不能被后来接触替换。",
+    "严重事件对原最终成功的真实影响。",
+    "相同接触时钟但不同完整完成时钟。",
+    "正负任务变化相互抵消形成零交互。",
+    "实际截断结果一致但控制轨迹不同。",
+    "数值状态差异与纯耗时字段差异。",
+    "提前终止导致前缀不可评价。",
+    "三角端点评价索引。",
+    "逐臂贡献之和等于交互增量。",
+    "标准JSON实际写盘回读。"
+  ],
+  "execution_and_resource_limits": {
+    "new_window": "SINGLE_BOUNDED_DEADLINE_DIAGNOSTIC_WINDOW",
+    "clock_start": "本地主控首次完整读取LF_DECISION_001时记录真实UTC。",
+    "absolute_deadline": "首次完整读取UTC加3600秒，与人类明确规定的更早截止取较早值。",
+    "maximum_total_elapsed_seconds": 3600,
+    "maximum_preparation_seconds": 600,
+    "maximum_registered_execution_seconds": 1800,
+    "maximum_registered_jobs": 1,
+    "human_authorized_CPU_ceiling_core_seconds": 1200,
+    "actual_authorized_registered_CPU_core_seconds": 240,
+    "maximum_administrative_CPU_core_seconds": 15,
+    "maximum_process_RSS_bytes": 2147483648,
+    "maximum_new_retained_bytes": 500000000,
+    "maximum_new_peak_storage_bytes": 500000000,
+    "maximum_existing_native_records": 480,
+    "maximum_existing_base_scenarios": 20,
+    "maximum_existing_physics_step_records": 1382400,
+    "maximum_existing_initial_state_records": 480,
+    "maximum_existing_measurement_opportunities": 138240,
+    "maximum_existing_inner_control_slots": 276480,
+    "maximum_existing_outer_control_slots": 69120,
+    "maximum_cross_deadline_pairs": 480,
+    "maximum_cross_deadline_physics_step_comparisons": 1305600,
+    "maximum_triangular_endpoint_evaluations": 960,
+    "maximum_cutoff_sweep_task_indicators": 76960,
+    "maximum_fixed_arithmetic_fixture_cases": 32,
+    "maximum_leave_one_identity_checks": 20,
+    "maximum_new_world_initializations": 0,
+    "maximum_new_physics_steps": 0,
+    "maximum_historical_physics_reruns": 0,
+    "maximum_historical_controller_replays": 0,
+    "maximum_historical_estimator_replays": 0,
+    "maximum_new_SLSQP_calls": 0,
+    "maximum_new_optimizer_calls": 0,
+    "maximum_new_model_fits": 0,
+    "maximum_new_training_runs": 0,
+    "maximum_parameter_search_trials": 0,
+    "maximum_GPU_seconds": 0,
+    "maximum_new_dependency_packages": 0,
+    "maximum_old_sealed_asset_access": 0,
+    "execution_concurrency": 1,
+    "resource_rationale": "本轮只读取480条已有归档，进行线性时钟扫描和有限配对比较，没有必要直接消耗人类授权的1200核秒上限。因此冻结240计费核秒作为实际执行硬帽，保留足够独立审计空间，同时限制低价值的重复计算。",
+    "single_registered_job": {
+      "job_id": "LF-R01-A01-J0001",
+      "phase_A": "真实源、固定人口、时限依赖及无物理算术夹具准入。",
+      "phase_B": "按原冻结身份名册顺序逐场景完成前缀核验及三角端点评价。",
+      "phase_C": "固定13秒事实轨迹的完成事件时间分解、身份统计及最终证据导出。"
+    },
+    "first_integrated_cost_block": {
+      "definition": "原冻结名册的第一个完整基础场景。",
+      "existing_native_records": 24,
+      "cross_deadline_pairs": 24,
+      "triangular_endpoint_evaluations": 48,
+      "included_in_primary_denominator": true,
+      "extra_smoke_tasks": 0,
+      "continuation_policy": "只依据工程完整性、原评分一致性、可辨识性和实际资源决定是否继续。不得依据首场景的交互贡献方向选择后续场景。"
+    },
+    "audit_reserve": {
+      "CPU_core_seconds": 30,
+      "wall_seconds": 120
+    },
+    "remaining_resource_projection": {
+      "CPU_formula": "1.5*n*c_max+8+30",
+      "wall_formula": "1.5*n*w_max+120",
+      "definition": "n为尚未处理的固定基础场景数，c_max和w_max为本轮已经完成场景的实际最大CPU核秒及墙秒。",
+      "guard": "每完成一个场景重新核对。实际累计计费加剩余保守预算不得超过240核秒。"
+    },
+    "storage_policy": "直接逐场景读取现有归档，保留必要字段后释放。不得整体展开或复制大型压缩包。新输出主要为任务索引、首次差异、端点矩阵、逐事件贡献及证据哈希。",
+    "maximum_additional_technical_recovery_attempts": 0,
+    "old_unused_budget_transfer": 0
+  },
+  "stop_conditions": [
+    "原S3、参考、S4实际身份、配置或评分合同无法可靠对应。",
+    "原冻结任务索引或实际文件哈希出现冲突。",
+    "任何源精确端点对角核验存在无法解释的不一致。",
+    "原严重事件或终止语义无法支持截断评价。",
+    "归档缺失导致主要跨时限问题不可识别。",
+    "触发时间、计费CPU、RSS或存储硬帽。",
+    "完成全部固定人口及独立审计。"
+  ],
+  "outcome_policy": {
+    "strong_clock_only_explanation": {
+      "required_gates": [
+        "G0",
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "status": "PASS_DEADLINE_ONLY_EXPLANATION_WITH_EVENT_LOCALIZATION",
+      "allowed_claim": "在本次固定480条实际时限实验及可核验源码合同内，11、12、13秒的完整任务交互差异可以由同一闭环轨迹上的评价截止变化完整解释。真实完成事件时间分解进一步指出了这一现象由哪些任务和时间段产生。",
+      "prohibited_claim": "任务时限普遍不影响控制器行为，或所有移动平台着陆任务中的预测价值均由评分期限决定。",
+      "next_action": "返回网页判断这一有限时限机制是否能够形成新的、可干预的科学问题。不得仅凭本轮结果宣称新的控制算法或自动进入写作。"
+    },
+    "construction_only": {
+      "condition": "源码和轨迹证明时限仅控制评价结束，但新分析未提供超出既有汇总结果的有效事件定位。",
+      "status": "DEADLINE_SCORE_CONSTRUCTION_VERIFIED_WITHOUT_NEW_MECHANISM_INFORMATION",
+      "action": "保留完整构造性核验，关闭继续分析同一时限截断的路线。不通过追加更多时限或样本制造新贡献。"
+    },
+    "endpoint_agreement_without_prefix_equivalence": {
+      "condition": "截断端点与实际短任务一致，但跨时限完整前缀不等价或无法证实。",
+      "status": "ENDPOINT_RECONSTRUCTION_SUPPORTED_PREFIX_EQUIVALENCE_NOT_ESTABLISHED",
+      "allowed_claim": "同一长轨迹的截断评分能够重现当前实际短任务的终点结果。",
+      "prohibited_claim": "全部实际轨迹相同，或时限变化只产生评分效应。",
+      "action": "保留实际轨迹差异、字段缺项及全部相互抵消的结果。"
+    },
+    "actual_predeadline_divergence": {
+      "condition": "存在真实可核验的截止前输入、控制、物理或监督差异。",
+      "status": "CROSS_DEADLINE_CLOSED_LOOP_INVARIANCE_REFUTED",
+      "action": "依据原源码、实际首次差异时钟及任务结果残差，区分控制时限依赖、随机流或外生轨迹依赖、提前终止及其他执行因素。",
+      "important_boundary": "不能因为某个配对轨迹发生分叉，就断言全部交互差异均由分叉造成。仍须报告统一长轨迹评价贡献及真实任务残差。"
+    },
+    "source_or_data_blocked": {
+      "status": "BLOCKED_DEADLINE_MECHANISM_IDENTIFIABILITY",
+      "action": "报告无法取得的具体源码、字段、配对关系或终止语义，并说明缺项为何使目标解释不可识别。不重跑历史任务，不根据经验猜测补齐。"
+    },
+    "score_integrity_failure": {
+      "status": "FAIL_ORIGINAL_ENDPOINT_RECONSTRUCTION_INTEGRITY",
+      "action": "保留最小具体反例及原始评分，不修改历史结果，不继续计算基于错误端点的交互。"
+    },
+    "resource_stop": {
+      "status": "STOP_LF_R01_RESOURCE_OR_DEADLINE",
+      "action": "保存全部真实已完成及未完成分母，停止，不追加登记，不缩减固定研究人口。"
+    },
+    "automatic_followup_execution": false,
+    "LF_R02_authorization": "NOT_AUTHORIZED"
+  },
+  "artifact_requirements": {
+    "unique_next_report_id": "LANDING_FOLLOWUP_R01_A01_REPORT_001",
+    "required_deliverables": [
+      "LF_DECISION_001及实际执行冻结SHA256。",
+      "480条唯一原任务与三种时限的真实配对索引。",
+      "历史2424条任务的非重复计数核验摘要。",
+      "任务时限全部实际源码依赖及信息流说明。",
+      "全部480个跨时限配对的共同前缀核验表。",
+      "真实首次差异字段及对应物理时钟。",
+      "960项三角端点评价及原对角评分核验。",
+      "真实任务交互A、统一长轨迹交互B和残差R。",
+      "11至12秒、12至13秒的精确逐臂事件贡献。",
+      "20个基础场景的固定身份级结果。",
+      "配对毛增、毛失、同成、同败及差异逆转。",
+      "实际完成、接触、停桨、支撑及严重事件时钟。",
+      "若源码准入成立，逐tick的完成交互阶梯数据。",
+      "G0至G5实际机器判定。",
+      "原始记录未修改及零新增物理执行证明。",
+      "真实资源回执及唯一下一科学建议。"
+    ]
+  },
+  "novelty_and_publication_boundary": {
+    "new_literature_verification_performed": false,
+    "current_ruling": "本次仅裁决具体科学辨别实验，没有提出新的理论原创性判断。",
+    "not_novel_by_itself": [
+      "改变评价截止会改变二元成功。",
+      "对固定轨迹执行时间截断。",
+      "配对差中之差。",
+      "首次完成事件的累计时间分析。"
+    ],
+    "potential_scientific_value": "只有当本轮明确分离此前闭环轨迹变化与评价截止作用，并定位真实预测算子任务交互如何在不同完成时间带形成时，才获得超出原敏感性汇总表的机制信息。",
+    "publication_status": "NOT_READY_NEW_INDEPENDENT_RESEARCH"
+  },
+  "verification_and_disclosure": {
+    "limitations": [
+      "本次裁决依据人类新授权及本地主控提供的完整启动报告，没有直接访问新增1280条实际轨迹、C3机器结果或S3/S4原始归档。",
+      "目前接受C3和三种时限的数值为报告级证据，尚未在本轮正式只读分析中独立核验。",
+      "三种时限是否采用完全相同的在线控制和随机流仍未确认，这正是本轮核心问题。",
+      "任务最晚触地时钟按旧36步停桨及120步连续支撑合同推导，仍须核对新研究实际源码是否保持该合同。",
+      "本次固定三角评分矩阵、交互残差分解、事件分类及240核秒实际执行预算属于新裁决设计。",
+      "本轮没有新增文献搜索，因此不宣称已经完成新课题原创性审查。",
+      "截断评分及实际时间事件链不能独立识别资格退出、复升等自然因果中介。",
+      "纯仿真固定任务结果仍不构成硬件、部署或跨平台证据。"
+    ]
+  },
+  "final_state": {
+    "M04": "CLOSED_UNCHANGED",
+    "LANDING_FOLLOWUP_20261130": "ACTIVE",
+    "LF-R01-A01": "CONDITIONAL_AUTHORIZED_READ_ONLY",
+    "LF-R02": "NOT_AUTHORIZED",
+    "scientific_dispatch": "LF_R01_ONLY",
+    "fixed_existing_native_tasks": 480,
+    "independent_base_scenarios": 20,
+    "maximum_registered_jobs": 1,
+    "maximum_registered_CPU_core_seconds": 240,
+    "maximum_total_elapsed_seconds": 3600,
+    "new_physics_authorized": 0,
+    "new_training_authorized": 0,
+    "cross_deadline_prefix_equivalence": "PENDING",
+    "clock_only_interaction_explanation": "PENDING",
+    "completion_event_time_attribution": "PENDING",
+    "new_algorithm": "NOT_ESTABLISHED",
+    "new_publication_contribution": "NOT_ESTABLISHED",
+    "execution_authority": "EXISTING_LOCAL_CODEX_ONLY",
+    "second_executor_authorized": false,
+    "automatic_followup_execution": false,
+    "scientific_judgment": "批准本轮只读诊断，且认为它具有超出原敏感性表的潜在解释价值。最重要的问题不是11秒交互为什么数值较小，而是这个变化究竟发生在实际闭环过程中，还是仅发生在完整任务的评价终点。先核对原代码对时限的真实依赖，再对全部480条原任务进行跨时限共同前缀和三角截断评分核验。如果实际前缀完全一致，便可以将评价时钟作用从此前控制历史中分离，并进一步解释哪些真实完成事件创造了11至12秒的27.5个百分点交互增长，以及12至13秒的7.5个百分点增长。如果前缀不一致，就必须定位首次实际分叉及其来源，并保留纯评价贡献与跨时限残差。两种结果都具有明确辨别价值，但均不能直接作为新的算法创新。此次不需要再飞任何任务，也不需要训练新模型。完成这一项之后，依据真实结果决定是否存在值得干预的新科学机制。"
+  }
+}

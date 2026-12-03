@@ -1,0 +1,396 @@
+{
+  "status": "PARTIAL_MOTION_EFFECT_MODIFICATION_WITHOUT_CONFIRMED_DIRECTION_REVERSAL",
+  "gates": {
+    "G0": true,
+    "G1": true,
+    "G2": true,
+    "G3": true,
+    "G4": false,
+    "G5": false,
+    "G6": true,
+    "G7": true
+  },
+  "fixed": 80,
+  "actual": 80,
+  "four_arm_complete": 20,
+  "methods": {
+    "NC": {
+      "n": 20,
+      "success": 16,
+      "timely": 16,
+      "no_contact": 2,
+      "late_qualified": 2
+    },
+    "NV": {
+      "n": 20,
+      "success": 9,
+      "timely": 9,
+      "no_contact": 9,
+      "late_qualified": 2
+    },
+    "LC": {
+      "n": 20,
+      "success": 13,
+      "timely": 13,
+      "no_contact": 4,
+      "late_qualified": 3
+    },
+    "LV": {
+      "n": 20,
+      "success": 15,
+      "timely": 15,
+      "no_contact": 3,
+      "late_qualified": 2
+    }
+  },
+  "contrasts": {
+    "N": {
+      "net": -7,
+      "gross_gain": 0,
+      "gross_loss": 7,
+      "gain_ids": [],
+      "loss_ids": [
+        110202,
+        110203,
+        110205,
+        110207,
+        110208,
+        110209,
+        110210
+      ],
+      "fewer_exits": 0,
+      "more_exits": 8,
+      "fewer_exit_ids": [],
+      "more_exit_ids": [
+        110201,
+        110202,
+        110203,
+        110205,
+        110207,
+        110208,
+        110209,
+        110210
+      ],
+      "exits_reduction": -9,
+      "n": 20
+    },
+    "L": {
+      "net": 2,
+      "gross_gain": 3,
+      "gross_loss": 1,
+      "gain_ids": [
+        110201,
+        110203,
+        110207
+      ],
+      "loss_ids": [
+        110208
+      ],
+      "fewer_exits": 3,
+      "more_exits": 2,
+      "fewer_exit_ids": [
+        110201,
+        110203,
+        110207
+      ],
+      "more_exit_ids": [
+        110205,
+        110208
+      ],
+      "exits_reduction": 1,
+      "n": 20
+    }
+  },
+  "contracts": {
+    "EE": {
+      "n": 10,
+      "success": {
+        "NC": 9,
+        "NV": 4,
+        "LC": 6,
+        "LV": 8
+      }
+    },
+    "LL": {
+      "n": 10,
+      "success": {
+        "NC": 7,
+        "NV": 5,
+        "LC": 7,
+        "LV": 7
+      }
+    }
+  },
+  "statistics": {
+    "identities": [
+      {
+        "base": 110201,
+        "delta_N": 0.0,
+        "delta_L": 0.5,
+        "Delta": 0.5,
+        "four_arm_exit_interaction": 1.0
+      },
+      {
+        "base": 110202,
+        "delta_N": -0.5,
+        "delta_L": 0.0,
+        "Delta": 0.5,
+        "four_arm_exit_interaction": 0.5
+      },
+      {
+        "base": 110203,
+        "delta_N": -0.5,
+        "delta_L": 0.5,
+        "Delta": 1.0,
+        "four_arm_exit_interaction": 1.0
+      },
+      {
+        "base": 110204,
+        "delta_N": 0.0,
+        "delta_L": 0.0,
+        "Delta": 0.0,
+        "four_arm_exit_interaction": 0.0
+      },
+      {
+        "base": 110205,
+        "delta_N": -0.5,
+        "delta_L": 0.0,
+        "Delta": 0.5,
+        "four_arm_exit_interaction": 0.5
+      },
+      {
+        "base": 110206,
+        "delta_N": 0.0,
+        "delta_L": 0.0,
+        "Delta": 0.0,
+        "four_arm_exit_interaction": 0.0
+      },
+      {
+        "base": 110207,
+        "delta_N": -0.5,
+        "delta_L": 0.5,
+        "Delta": 1.0,
+        "four_arm_exit_interaction": 1.0
+      },
+      {
+        "base": 110208,
+        "delta_N": -0.5,
+        "delta_L": -0.5,
+        "Delta": 0.0,
+        "four_arm_exit_interaction": 0.0
+      },
+      {
+        "base": 110209,
+        "delta_N": -0.5,
+        "delta_L": 0.0,
+        "Delta": 0.5,
+        "four_arm_exit_interaction": 0.5
+      },
+      {
+        "base": 110210,
+        "delta_N": -0.5,
+        "delta_L": 0.0,
+        "Delta": 0.5,
+        "four_arm_exit_interaction": 0.5
+      }
+    ],
+    "mean": {
+      "delta_N": -0.35,
+      "delta_L": 0.1,
+      "Delta": 0.45,
+      "four_arm_exit_interaction": 0.5
+    },
+    "descriptive_intervals_95": {
+      "delta_N": [
+        -0.5,
+        -0.2
+      ],
+      "delta_L": [
+        -0.1,
+        0.3
+      ],
+      "Delta": [
+        0.25,
+        0.65
+      ],
+      "four_arm_exit_interaction": [
+        0.25,
+        0.75
+      ]
+    },
+    "leave": [
+      {
+        "omitted": 110201,
+        "delta_N": -0.3888888888888889,
+        "delta_L": 0.05555555555555555,
+        "Delta": 0.4444444444444444,
+        "four_arm_exit_interaction": 0.4444444444444444
+      },
+      {
+        "omitted": 110202,
+        "delta_N": -0.3333333333333333,
+        "delta_L": 0.1111111111111111,
+        "Delta": 0.4444444444444444,
+        "four_arm_exit_interaction": 0.5
+      },
+      {
+        "omitted": 110203,
+        "delta_N": -0.3333333333333333,
+        "delta_L": 0.05555555555555555,
+        "Delta": 0.3888888888888889,
+        "four_arm_exit_interaction": 0.4444444444444444
+      },
+      {
+        "omitted": 110204,
+        "delta_N": -0.3888888888888889,
+        "delta_L": 0.1111111111111111,
+        "Delta": 0.5,
+        "four_arm_exit_interaction": 0.5555555555555556
+      },
+      {
+        "omitted": 110205,
+        "delta_N": -0.3333333333333333,
+        "delta_L": 0.1111111111111111,
+        "Delta": 0.4444444444444444,
+        "four_arm_exit_interaction": 0.5
+      },
+      {
+        "omitted": 110206,
+        "delta_N": -0.3888888888888889,
+        "delta_L": 0.1111111111111111,
+        "Delta": 0.5,
+        "four_arm_exit_interaction": 0.5555555555555556
+      },
+      {
+        "omitted": 110207,
+        "delta_N": -0.3333333333333333,
+        "delta_L": 0.05555555555555555,
+        "Delta": 0.3888888888888889,
+        "four_arm_exit_interaction": 0.4444444444444444
+      },
+      {
+        "omitted": 110208,
+        "delta_N": -0.3333333333333333,
+        "delta_L": 0.16666666666666666,
+        "Delta": 0.5,
+        "four_arm_exit_interaction": 0.5555555555555556
+      },
+      {
+        "omitted": 110209,
+        "delta_N": -0.3333333333333333,
+        "delta_L": 0.1111111111111111,
+        "Delta": 0.4444444444444444,
+        "four_arm_exit_interaction": 0.5
+      },
+      {
+        "omitted": 110210,
+        "delta_N": -0.3333333333333333,
+        "delta_L": 0.1111111111111111,
+        "Delta": 0.4444444444444444,
+        "four_arm_exit_interaction": 0.5
+      }
+    ],
+    "positive": 7,
+    "negative": 0,
+    "ties": 3,
+    "bootstrap_replicates": 10000,
+    "seed": 110126
+  },
+  "motion_support": {
+    "triggered": 20,
+    "triggered_ids": [
+      110201,
+      110202,
+      110203,
+      110204,
+      110205,
+      110206,
+      110207,
+      110208,
+      110209,
+      110210
+    ],
+    "complete_transition": 20,
+    "complete_transition_ids": [
+      110201,
+      110202,
+      110203,
+      110204,
+      110205,
+      110206,
+      110207,
+      110208,
+      110209,
+      110210
+    ],
+    "real_motion_material": 20,
+    "real_motion_ids": [
+      110201,
+      110202,
+      110203,
+      110204,
+      110205,
+      110206,
+      110207,
+      110208,
+      110209,
+      110210
+    ],
+    "both_command_ids": [
+      110201,
+      110202,
+      110203,
+      110204,
+      110205,
+      110206,
+      110207,
+      110208,
+      110209,
+      110210
+    ]
+  },
+  "strict_L_ids": [
+    110201,
+    110203,
+    110207
+  ],
+  "strict_N_reverse_ids": [
+    110202,
+    110203,
+    110205,
+    110207,
+    110208,
+    110209,
+    110210
+  ],
+  "opposed_supervision_ids": [
+    110201,
+    110203,
+    110207
+  ],
+  "severe": [],
+  "errors": [],
+  "operations": {
+    "episodes": 80,
+    "mpc_episodes": 80,
+    "world": 80,
+    "measurement": 23040,
+    "outer": 10556,
+    "solves": 10556,
+    "bottom_start": 10556,
+    "bottom_iter": 78768,
+    "bottom_returns": 10556,
+    "inner": 42201,
+    "platform_drive": 230400,
+    "phys": 230400,
+    "fits": 3836
+  },
+  "independent_QR": 3836,
+  "first_four_independent_QR": 204,
+  "new_records_independent_QR": 3632,
+  "inherited_first_four": 4,
+  "new_native_records": 76,
+  "audit_CPU_s": 0.78125,
+  "audit_wall_s": 0.8095969999849331,
+  "training": 0
+}

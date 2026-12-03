@@ -1,0 +1,34 @@
+{
+  "rates_Hz": {
+    "physics": 240,
+    "measurement": 24,
+    "inner": 48,
+    "outer": 12
+  },
+  "MPC_nodes": 12,
+  "eligibility": {
+    "position_plus_two_sigma_m": 0.18,
+    "speed_m_s": 0.3,
+    "age_s": 0.75,
+    "dwell_ticks": 60
+  },
+  "reference": {
+    "recover_m": 0.7,
+    "slope_m_s": 0.25
+  },
+  "task": {
+    "final_tick": 2880,
+    "spin_down_ticks": 36,
+    "stable_zero_support_ticks": 120,
+    "latest_tick": 2724
+  },
+  "motion": {
+    "rail_axis": [
+      1,
+      0,
+      0
+    ],
+    "motor_force_N": 50
+  },
+  "noise_per_coordinate_m": 0.015
+}

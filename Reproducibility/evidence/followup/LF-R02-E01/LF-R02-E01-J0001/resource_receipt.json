@@ -1,0 +1,31 @@
+{
+  "job": "LF-R02-E01-J0001",
+  "pid": 62972,
+  "registered_utc": "2026-11-30T05:12:16.724810+00:00",
+  "seal": "781d6b75851b80645cb925bdf994753c98a7d9279db08d1eecbb843d4faec697",
+  "finished_utc": "2026-11-30T05:14:56.237262+00:00",
+  "status": "INCONCLUSIVE_CHANNEL_FACTORIAL_EXECUTION_OR_INTEGRITY",
+  "g0": true,
+  "physical_task_starts": 320,
+  "completed": 320,
+  "audited": 0,
+  "maximum_tasks": 320,
+  "operations": {
+    "episodes": 320,
+    "mpc_episodes": 320,
+    "outer": 42336,
+    "solves": 42336,
+    "inner": 169262,
+    "phys": 921600,
+    "fits": 15456
+  },
+  "training": 0,
+  "GPU": 0,
+  "additional_retries": 0,
+  "scientific_process_cpu_seconds": 155.078125,
+  "wall_seconds": 159.51600000000326,
+  "process_peak_rss_bytes": 126144512,
+  "retained_before_receipt_bytes": 246847056,
+  "administrative_cpu_total_measured": null,
+  "administrative_ceiling_reserved": 15
+}

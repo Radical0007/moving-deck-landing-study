@@ -1,0 +1,975 @@
+{
+  "campaign": "LANDING_FOLLOWUP_20261130",
+  "decision_id": "LF_DECISION_002",
+  "in_reply_to_report_id": "LANDING_FOLLOWUP_R01_A01_REPORT_001",
+  "previous_decision_id": "LF_DECISION_001",
+  "experiment_id": "LF-R02-E01",
+  "action": "CLOSE_DEADLINE_ATTRIBUTION_AND_AUTHORIZE_POSITION_VELOCITY_PREVIEW_CHANNEL_FACTORIZATION",
+  "campaign_status": "ACTIVE_BOUNDED_PRECONTACT_CONTROL_MECHANISM_DISCOVERY",
+  "decision_status": "CONDITIONAL_AUTHORIZED_NATIVE_EXPERIMENT",
+  "scientific_dispatch": "LF_R02_ONLY",
+  "R01_adjudication": {
+    "accepted": true,
+    "execution_status": "COMPLETE",
+    "binding_execution_SHA256": "e3cd79f774536dc4fb2b6f2740c9ed93dad592cc28387f94ce84d5edcb83ada2",
+    "gates": {
+      "G0": "PASS",
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "PASS",
+      "G5": "PASS"
+    },
+    "accepted_evidence": {
+      "archived_native_tasks": 480,
+      "independent_base_scenarios": 20,
+      "cross_deadline_prefix_matches": "480/480",
+      "physical_step_comparisons": 1305600,
+      "diagonal_endpoint_agreement": "480/480",
+      "off_diagonal_endpoint_agreement": "480/480",
+      "total_endpoint_evaluations": 960,
+      "cutoff_indicators": 76960,
+      "actual_interactions": {
+        "11_seconds": 0.05,
+        "12_seconds": 0.325,
+        "13_seconds": 0.4
+      },
+      "long_trajectory_truncated_interactions": {
+        "11_seconds": 0.05,
+        "12_seconds": 0.325,
+        "13_seconds": 0.4
+      },
+      "task_level_reconstruction_residuals": 0,
+      "interaction_residuals": [
+        0,
+        0,
+        0
+      ]
+    },
+    "independent_web_adjudicator_arithmetic_check": {
+      "performed": true,
+      "source": "本报告内联的全部86个新增完成事件。",
+      "method": "独立解析场景、合同、任务臂及实际完成tick，重新计算逐臂计数、带符号贡献、场景方向、留一范围和阶梯变化时刻。",
+      "11_to_12_seconds": {
+        "new_completions": 45,
+        "NC_NV_LC_LV": [
+          16,
+          4,
+          13,
+          12
+        ],
+        "signed_interaction_count": 11,
+        "interaction_increment": 0.275,
+        "EE_signed_count": 6,
+        "LL_signed_count": 5,
+        "qualified_contact_before_or_at_11_seconds": 35,
+        "qualified_contact_after_11_seconds": 10,
+        "positive_negative_zero_scenarios": [
+          9,
+          1,
+          10
+        ],
+        "leave_one_scenario_range": [
+          0.2368421053,
+          0.3157894737
+        ],
+        "nonzero_interaction_change_ticks": 25
+      },
+      "12_to_13_seconds": {
+        "new_completions": 41,
+        "NC_NV_LC_LV": [
+          12,
+          9,
+          10,
+          10
+        ],
+        "signed_interaction_count": 3,
+        "interaction_increment": 0.075,
+        "EE_signed_count": 0,
+        "LL_signed_count": 3,
+        "qualified_contact_before_or_at_12_seconds": 29,
+        "qualified_contact_after_12_seconds": 12,
+        "positive_negative_zero_scenarios": [
+          6,
+          4,
+          10
+        ],
+        "leave_one_scenario_range": [
+          0,
+          0.1315789474
+        ],
+        "nonzero_interaction_change_ticks": 30
+      },
+      "total_nonzero_interaction_change_ticks": 55,
+      "duplicate_events_within_each_band": 0,
+      "arithmetic_conflicts": 0,
+      "boundary": "此次独立复算验证的是内联事件表及其派生统计，不等于独立读取或重新核验本地480条原生轨迹。"
+    },
+    "scientific_ruling": [
+      "接受原三种时限下评价截止作用的完整解释，但限定在已测试源码、人口及实际保存字段内。",
+      "原控制器没有剩余任务时长输入，三种实际任务的已记录闭环前缀严格一致。",
+      "全部逐任务截断终点一致，排除了由正负不一致抵消而形成的汇总假一致。",
+      "11至12秒是主要交互形成区间，贡献27.5个百分点。",
+      "12至13秒仅增加7.5个百分点，且删除场景730000019后该增量为零，不能宣称后段增长具有同样稳健性。",
+      "所有110个成功任务均在首次合格接触后156tick完成，支持本固定人口中的终端时钟结构。",
+      "新增时间内的86次完成中，64次已经在此前任务截止前发生合格接触。这说明固定停桨和稳定支撑窗口具有明确的评价时钟作用。",
+      "上述结果解释了交互为何随任务评价时限变化，但没有解释不同预测算子为何产生不同的实际触地时刻。"
+    ],
+    "important_negative_boundaries": [
+      "11秒的18个零交互身份不能全部解释为四臂控制一致；其中13个八任务全败，另外5个已有成功。",
+      "新增完成任务中存在此前没有退出下降的病例，不能把复升当作唯一解释。",
+      "保存精度下的前缀一致不等于已经验证求解器全部私有工作区或未序列化滤波内部状态。",
+      "不推广至11至13秒之外的时限、其他控制器或真实硬件。"
+    ],
+    "final_R01_status": "CLOSED_PASS_DEADLINE_ONLY_EXPLANATION_WITH_EVENT_LOCALIZATION",
+    "further_deadline_sweep_authorized": false
+  },
+  "scientific_priority_ruling": {
+    "decision": "批准位置前视与速度前视的双因素真实闭环干预。不同于继续读取历史时限结果，本实验直接改变触地前的水平控制输入生成机制。",
+    "selected_action": "ONE_MOTION_BY_POSITION_PREVIEW_BY_VELOCITY_PREVIEW_FACTORIAL_EXPERIMENT",
+    "why_selected": [
+      "C3已经在40个新独立基础场景中重复观察到35个百分点的运动与预测算子交互。",
+      "R01已排除当前时限差异来自可观察截止前轨迹变化的解释。",
+      "R111曾证明大幅改善预测损失可以对应不同实际任务结果，但未能区分位置传播与速度传播的作用。",
+      "原C与V同时改变未来位置和未来速度，现有对照无法判断哪个预测通道承担主要任务作用。",
+      "原水平MPC本身具有两个独立的跟踪残差项，因此可以在不修改原权重、约束、估计器和监督器的条件下实施严格通道干预。",
+      "保留两个完整原预测算子，并补齐两个混合传播组合，可以同时反证单通道充分性、通道共同作用及通道间相互作用。",
+      "这是具有新实际干预信息的机制实验，不是继续调整预测准确度、频率或完成截止。"
+    ],
+    "strongest_new_question": "原加速度前视对完整任务的运动条件依赖，是否主要通过MPC速度目标中的加速度传播项产生，而不是通过预测位置项或两个通道不可分离的共同作用产生？",
+    "scientific_status": "SUPPORTED_FOR_TARGETED_CAUSAL_FALSIFICATION_NOT_ESTABLISHED",
+    "rejected_actions": [
+      "不追加10秒、14秒或其他任务时限。",
+      "不重新运行已完成的六项敏感性实验。",
+      "不寻找新的预测误差代理。",
+      "不重开普遍过度修正解释。",
+      "不改变MPC位置或速度权重寻找阳性。",
+      "不训练预测器或模型切换器。",
+      "不将混合预测通道直接包装成可部署算法。"
+    ]
+  },
+  "nearest_neighbor_review": {
+    "new_public_search_performed": true,
+    "sources": [
+      {
+        "title": "Autonomous Landing of a Quadrotor on a Moving Platform via Model Predictive Control",
+        "url": "https://www.mdpi.com/2226-4310/9/1/34",
+        "review_scope": "本次实际取得出版商相关正文，包括Section 4.3、MPC设计及实际位置速度协调说明。",
+        "finding": "已有联合位置速度终端要求、阶段化预测规划及滚动控制。",
+        "excluded_novelty": "联合优化位置与速度、使用速度前视或改变目标状态要求本身。"
+      },
+      {
+        "title": "Feedforward Model Predictive Control",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1367578811000368",
+        "review_scope": "本次取得公开正文中关于preview、feedback及feedforward的定义与研究背景。",
+        "finding": "参考前视和前馈作用已经具有成熟MPC理论背景。",
+        "excluded_novelty": "使用未来参考信息以及分析其对控制作用的贡献。"
+      },
+      {
+        "title": "Preview and Feedforward in Model Predictive Control: Conceptual and Design Issues",
+        "doi": "10.3182/20110828-6-IT-1002.02298",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S1474667016444915",
+        "review_scope": "出版商摘要及文献元数据。",
+        "finding": "已有针对非恒定参考的预测与前馈联合设计研究。"
+      },
+      {
+        "title": "Signal Previewing",
+        "url": "https://www.mathworks.com/help/mpc/ug/signal-previewing.html",
+        "review_scope": "官方MPC技术文档。",
+        "finding": "在预测时域提供未来参考信号属于标准MPC能力。"
+      }
+    ],
+    "preserved_prior_art": [
+      "NN09多谐波目标运动前视及降落实验。",
+      "HEA-Planner二阶会合预测与末段视觉伺服。",
+      "Izadi规定触地时刻的p/v/a匹配。",
+      "Doodeman鲁棒可变时域MPC。",
+      "Piga等面向控制性能的模型学习。",
+      "原M04已有位置速度联合目标及R90预测传播梯度分析。"
+    ],
+    "possible_specific_distinction": "在共同真实下降快照上，使用原固定控制器及完整着陆评分，分别干预未来位置参考和速度参考中的同一加速度项，以实际闭环结果辨别运动条件依赖来自哪个控制输入通道。",
+    "originality_status": "SPECIFIC_EMPIRICAL_MECHANISM_NOT_YET_ESTABLISHED",
+    "review_limitation": "本次检索不是系统性排重，也未直接读取原R90实际执行源码。G0必须进一步核对历史是否已真实执行完全相同的双通道四组合闭环。如果已经执行，则不重复本实验。"
+  },
+  "LF_R02_protocol": {
+    "protocol_id": "LF-R02-COMMON-DESCENT-POSITION-VELOCITY-PREVIEW-FACTORIAL-v1",
+    "execution_type": "PROSPECTIVE_NATIVE_CAUSAL_MECHANISM_DEVELOPMENT",
+    "binding_decisions": [
+      "M04_DECISION_131",
+      "LF_DECISION_001",
+      "LF_DECISION_002"
+    ],
+    "binding_R01_SHA256": "e3cd79f774536dc4fb2b6f2740c9ed93dad592cc28387f94ce84d5edcb83ada2",
+    "execution_authority": "EXISTING_LOCAL_CODEX_ONLY",
+    "freeze_before_identity_generation": true,
+    "freeze_before_first_world": true,
+    "old_M04_reopened": false,
+    "authorization_basis": "继承人类对隔离后续研究及唯一主控的直接授权。为本实验建立单独有限资源窗口，不结转LF-R01或旧M04资源。"
+  },
+  "mechanistic_prior_and_falsifiable_hypothesis": {
+    "prior_basis": "根据W02已披露的原12节点水平MPC，位置误差权重为4、速度误差权重为2，终端同时乘2，时间步为1/12秒。",
+    "source_verification_required": true,
+    "algebraic_preflight": {
+      "purpose": "在真实原目标函数中确认两个传播通道确实能够被独立操作，并建立一个明确的事前候选方向。",
+      "stacked_prediction": [
+        "P=P_free+B_p U",
+        "V=V_free+B_v U"
+      ],
+      "target_reference_changes": [
+        "Delta P_j=0.5*h_j^2*a_hat",
+        "Delta V_j=h_j*a_hat"
+      ],
+      "gradient_changes": [
+        "g_p=-2*B_p^T*Q_p*Delta P",
+        "g_v=-2*B_v^T*Q_v*Delta V"
+      ],
+      "expected_structure": "若原实际预测矩阵及权重与W02完全一致，则在同一合法加速度估计下，两个梯度贡献在单轴各控制变量上具有相同方向，而不是天然相互抵消。",
+      "nodewise_magnitude_ratio": "对于节点j和其前面的控制变量i，非零加速度时位置项与速度项的单节点梯度贡献幅值比为(j-i-0.5)*d*h_j，其中d=1/12，h_j=j*d，i从0开始。",
+      "expected_bound": "原1秒预测时域中，上述比值最大为23/24，小于1。因此在这一固定目标及同一当前状态下，速度传播项具有较强的直接梯度作用。",
+      "critical_boundary": [
+        "该幅值关系依赖原单位、权重、节点和实际预测矩阵。",
+        "它不证明速度传播一定主导最优第一控制命令。",
+        "约束、热启动、求解回退及后续反馈可能改变真实作用。",
+        "更不证明速度传播一定主导资格退出、接触或完整任务。",
+        "若原源码与上述假设不同，停止本次预定方向性实验准入，不现场更换主要假设。"
+      ]
+    },
+    "primary_hypothesis": "在原运动N/L的共同下降状态干预中，移除速度参考中的加速度传播项，是形成运动与预测算子任务交互的主要可操纵通道。",
+    "competing_hypotheses": [
+      "未来位置传播才是主要作用通道。",
+      "两个通道均具有材料性作用。",
+      "只有联合保留或移除两个通道才能产生任务效应。",
+      "同状态梯度贡献具有明确区别，但实际受约束控制命令没有形成相应区别。",
+      "真实控制命令发生区别，但未产生材料性及时合格接触或完整任务差。",
+      "新的固定人口没有复现足够的原C/V任务交互，因此通道作用缺少诊断分母。"
+    ],
+    "important_boundary": "数学梯度分解仅作为干预依据及事前方向选择。它不是本轮原创性成果，也不是新增控制算法。"
+  },
+  "fixed_population": {
+    "new_independent_base_scenarios": 20,
+    "fixed_seed_rule": {
+      "seed_input_format": "LANDING_FOLLOWUP_20261130|R02|CHANNEL_FACTORIAL_V1|INDEX",
+      "index_range": [
+        1,
+        20
+      ],
+      "conversion": "取SHA256前4字节按大端解释，再与0x7fffffff按位与。"
+    },
+    "identity_admission": [
+      "核对生成器实际支持上述种子范围。",
+      "使用现有全部158个基础场景及其他已有身份索引查重。",
+      "旧封存数据只能通过允许的身份索引核对，不读取样本内容。",
+      "冻结全部20个新基础场景及实际随机流标识。",
+      "任何零种子、冲突或生成器不兼容均停止准入，不重新抽取。",
+      "不依据旧任务赢家、平台相位、预计触地时间或候选优势筛选身份。"
+    ],
+    "fixed_observation_schedules": {
+      "EE": {
+        "first_gap_seconds": [
+          1.5,
+          3
+        ],
+        "second_gap_seconds": [
+          5.5,
+          7
+        ]
+      },
+      "LL": {
+        "first_gap_seconds": [
+          3.5,
+          5
+        ],
+        "second_gap_seconds": [
+          7,
+          8.5
+        ]
+      }
+    },
+    "fixed_motion_conditions": [
+      "N",
+      "L"
+    ],
+    "fixed_preview_conditions": [
+      "00",
+      "10",
+      "01",
+      "11"
+    ],
+    "fixed_arms": [
+      "N00",
+      "N10",
+      "N01",
+      "N11",
+      "L00",
+      "L10",
+      "L01",
+      "L11"
+    ],
+    "denominators": {
+      "independent_base_scenarios": 20,
+      "schedules_per_scenario": 2,
+      "matched_eight_arm_blocks": 40,
+      "native_runs_per_arm": 40,
+      "total_native_runs": 320
+    },
+    "statistical_unit": "基础场景。两个观测合同是相关重复条件，不构成40个独立场景。",
+    "important_scope": "20个新身份用于单轮有界机制开发反证，未经可靠先验功效计算。不得将本次设计称为已具有充分统计功效的正式确认。",
+    "old_sealed_assets": "PRESERVED_UNACCESSED"
+  },
+  "fixed_native_contract": {
+    "implementation_base": "优先直接复用新增C3及其12秒共享参考的真实成功原生执行入口。必须证明其与当前科学合同、R110及原固定控制器之间的实际源码关系。",
+    "task_duration_seconds": 12,
+    "physics_frequency_Hz": 240,
+    "measurement_opportunities_Hz": 24,
+    "inner_control_frequency_Hz": 48,
+    "outer_control_frequency_Hz": 12,
+    "task_endpoint_tick": 2880,
+    "derived_latest_eligible_contact_tick": 2724,
+    "preserved_components": [
+      "原CF2X、单轴平台、滑轨速度电机及真实物理。",
+      "原名义运动和0.5秒平滑减速运动。",
+      "原外生位移幅值、漂移、相位及电机力限制。",
+      "原观测机会、释放掩码、实际采用和噪声。",
+      "原六成员MMAE、即时状态、协方差及合法谐波拟合。",
+      "原公开0.25Hz先验、历史排除及共同数值回退。",
+      "原水平MPC预测矩阵、位置速度目标权重、约束及热启动。",
+      "原实际内环、执行器及应用命令。",
+      "原下降资格、连续计时、复升及复降参考。",
+      "原首次接触资格、36步减桨及连续120步稳定支撑。",
+      "原严重事件及完整任务评分。"
+    ],
+    "new_direct_intervention_count": 2,
+    "direct_intervention_definition": "两个二元变量仅决定是否将同一合法当前加速度估计传播到未来位置参考及未来速度参考。两种外生运动条件完全继承既有N/L设计。",
+    "no_new_privileged_information": true,
+    "no_new_estimator": true,
+    "no_new_optimizer": true
+  },
+  "common_descent_intervention": {
+    "tD": "第二次实际恢复观测已被采用后，原监督器首次从非下降状态实际转入下降的外环。",
+    "tB": "严格晚于tD的下一实际外环。",
+    "pre_stage": "全部八臂共享原名义运动和原完整CA前视。",
+    "mandatory_timing": [
+      "tD当次计算和实际应用命令仍使用共同原CA前段。",
+      "第一次实际物理应用之后按原成功实现登记锁存。",
+      "只有tB及之后允许N/L外生运动和两个预测通道分叉。",
+      "不得重算tD的优化或控制。",
+      "后段配置一次锁存，保持至任务结束，包括后续复升和复降。"
+    ],
+    "common_prefix_requirement": "每个八臂区块在tB之前的全部可核验物理、观测、估计、拟合、已接受计划、控制、监督及参考状态必须严格一致。",
+    "no_trigger_policy": "没有真实tD、提前接触或原竞争终止的任务保持共同前段。所有此类任务均留在固定意向干预分母。",
+    "motion_N": "完整保持原0.25Hz名义运动。",
+    "motion_L": "完整保持C3/R110的固定五次平滑相位减速，自tB开始120tick内将原周期相位速度降低至0.9倍。不得改变原漂移、周期位移幅值或平台物理。",
+    "information_boundary": "真实N/L标签只属于外生场景生成器和离线统计。所有在线预测继续使用原合法估计信息，不读取真实运动标签或未来驱动。"
+  },
+  "preview_channel_factorization": {
+    "shared_current_state": "每个实际外环使用该臂原合法拟合产生的p_hat、v_hat、a_hat及原即时监督输入。",
+    "formula": {
+      "position_reference": "p_star(h)=p_hat+h*v_hat+b_p*0.5*h^2*a_hat",
+      "velocity_reference": "v_star(h)=v_hat+b_v*h*a_hat",
+      "factor_values": [
+        0,
+        1
+      ]
+    },
+    "operators": {
+      "10": {
+        "b_p": 1,
+        "b_v": 0,
+        "name": "Position-acceleration-only preview",
+        "role": "保留位置加速度传播，移除速度加速度传播。"
+      },
+      "11": {
+        "b_p": 1,
+        "b_v": 1,
+        "name": "Original C",
+        "role": "原完整CA前视强参照。"
+      },
+      "00": {
+        "b_p": 0,
+        "b_v": 0,
+        "name": "Original V",
+        "role": "原完整CV前视强参照。"
+      },
+      "01": {
+        "b_p": 0,
+        "b_v": 1,
+        "name": "Velocity-acceleration-only preview",
+        "role": "移除位置加速度传播，保留速度加速度传播。"
+      }
+    },
+    "mandatory_preservation": [
+      "两个原位置速度目标项始终存在。",
+      "原目标权重、终端权重、输入代价及变化率代价保持。",
+      "不把b_p或b_v应用于监督器当前估计。",
+      "不改变原合法拟合的p/v/a数值。",
+      "不修改原水平约束或垂向参考。",
+      "原拟合失效或其他共同回退条件成立时，四个组合执行同一原回退。",
+      "分叉后各臂产生的后续合法反馈、估计、拟合和控制状态允许自然变化。"
+    ],
+    "critical_interpretation": "10与01是用于因果辨别的目标通道干预。其未来位置与速度参考不一定满足同一连续目标轨迹的微分一致性，因此不能称为两个新的自洽运动预测模型。",
+    "strong_comparator_ruling": "原C和V完整保留；两个混合通道同时存在，避免通过只选择一个容易击败的混合模型获得表面阳性。当前问题不主张新方法超过鲁棒MPC，因此不新增无关控制器作为第五种预测组合。",
+    "future_algorithm_boundary": "若将来形成真正控制方法，必须另外证明运动一致性、合法在线决策及与成熟鲁棒控制的公平竞争。本轮没有此项授权。"
+  },
+  "primary_estimands": {
+    "primary_outcome": "Y=原12秒完整任务成功指示，成功为1，否则为0。",
+    "secondary_actual_endpoint": "Q=首次原生平台接触满足全部原合格条件且接触时钟不晚于2724的指示。",
+    "notation": "Y_m,pv为运动条件m及位置速度二元传播配置pv的真实完整任务结果。以下公式对每个固定场景合同区块先计算，再按基础场景等权汇总。",
+    "original_CV_effect": {
+      "D_N": "Y_N,00-Y_N,11",
+      "D_L": "Y_L,00-Y_L,11",
+      "I_full": "D_L-D_N"
+    },
+    "velocity_channel_effects": {
+      "remove_velocity_given_position_present": "V_m_1=Y_m,10-Y_m,11",
+      "remove_velocity_given_position_absent": "V_m_0=Y_m,00-Y_m,01",
+      "average_velocity_removal_effect": "V_m=(V_m_1+V_m_0)/2",
+      "motion_interaction": "I_v=V_L-V_N"
+    },
+    "position_channel_effects": {
+      "remove_position_given_velocity_present": "P_m_1=Y_m,01-Y_m,11",
+      "remove_position_given_velocity_absent": "P_m_0=Y_m,00-Y_m,10",
+      "average_position_removal_effect": "P_m=(P_m_1+P_m_0)/2",
+      "motion_interaction": "I_p=P_L-P_N"
+    },
+    "joint_channel_interaction": {
+      "within_motion": "J_m=Y_m,11-Y_m,10-Y_m,01+Y_m,00",
+      "motion_modification": "I_joint=J_L-J_N"
+    },
+    "exact_decomposition": "I_full=I_v+I_p。",
+    "interpretation_of_decomposition": "这是完整二元因子设计中对两种加入顺序平均后的代数分解，不是对自然因果中介贡献的识别。I_joint另外反映通道作用是否依赖另一通道的配置。",
+    "primary_directional_hypothesis": "I_v为正，具有材料性，且相较I_p占据主要作用。",
+    "no_posthoc_hypothesis_switch": "如果位置通道而非速度通道具有主要作用，必须报告该反证结果，不将其事后改称原主要假设通过。"
+  },
+  "precontact_mechanism_measurement": {
+    "purpose": "证明通道干预是否在评价截止之前已经改变真实控制和首次合格接触，而不只是改变完整任务计数。",
+    "fixed_common_input_check": {
+      "landmark": "每个实际触发区块的共同tB状态。",
+      "required_records": [
+        "共同合法p_hat、v_hat、a_hat及当前协方差。",
+        "四个实际传播组合的全部12节点位置与速度目标。",
+        "原QP预测矩阵、位置速度梯度贡献及共同控制约束。",
+        "实际求解是否通过或使用原回退。",
+        "首次真实消费不同目标的时钟。",
+        "首次真实应用不同水平命令的时钟。"
+      ],
+      "extra_optimizer_calls": 0,
+      "important_boundary": "允许同状态纯算术生成四组目标和梯度，用于验证干预。不得为了计算影子控制再额外调用四次优化器。实际不同控制命令由各自真实闭环提供。"
+    },
+    "fixed_contact_and_recovery_diagnostics": [
+      "实际首次原始平台接触时钟及资格。",
+      "实际首次接触的步前相对水平和垂直速度。",
+      "实际步后水平距离、姿态及顶面几何。",
+      "及时合格接触指示。",
+      "实际首次零转速命令及真实稳定支撑完成时钟。",
+      "完整任务成功。",
+      "原位置联合资格负荷、估计速度及观测年龄。",
+      "全部实际资格退出、复升及重新下降。",
+      "原参考高度与真实垂向状态。",
+      "实际水平命令及真实相对位置速度。",
+      "原严重事件及不合格接触。"
+    ],
+    "restricted_contact_time": {
+      "definition": "若首次合格接触在2724tick及以前发生，记录该真实时钟；否则限制时间取2724。",
+      "boundary": "限制时间不是虚构的实际接触时钟。必须同时报告无接触、迟接触及非合格首次接触类别。"
+    },
+    "common_observation_window": {
+      "within_motion_four_operator_window": "从共同tB至对应四个传播组合中最早的首次真实平台接触、竞争终止或2724tick。",
+      "isolated_channel_pair_window": "从共同tB至相应单通道配对的较早首次真实平台接触、竞争终止或2724tick。",
+      "required_measures": [
+        "实际共同窗口长度。",
+        "各臂完整退出次数与共同窗口退出次数。",
+        "首次资格或监督分叉时钟。",
+        "实际参考进度差。",
+        "实际水平状态差异及其先后顺序。"
+      ],
+      "boundary": "窗口结束受真实干预后的接触时钟影响，因此这些统计是事件链诊断，不是独立自然中介效应。"
+    },
+    "strict_velocity_channel_witness": {
+      "primary_pair": "10与11，保持位置加速度传播不变，仅移除速度加速度传播。",
+      "requirements": [
+        "实际共同下降前缀及唯一通道差异得到核验。",
+        "原合法预测实际被消费，而非共同数值回退。",
+        "两臂实际应用水平命令产生差异。",
+        "控制差异发生在后续相关监督或接触差异之前。",
+        "一个分支取得及时合格接触及完整成功，另一个分支未取得。",
+        "双方未接触的共同窗口内具有可核验的实际水平状态差异。",
+        "如主张复升事件链，必须另有相应真实资格退出及至少60tick非下降差，或0.0625米参考进度差。",
+        "若没有材料性复升差，仍保留该实际接触见证，但不得归因为复升机制。"
+      ]
+    },
+    "required_counterexamples": [
+      "速度通道直接梯度较大，实际命令却没有材料性差异。",
+      "位置通道具有更大的实际任务作用。",
+      "只有两个通道联合变化时才出现完整任务差。",
+      "同一单通道在不同另一通道配置下产生反向结果。",
+      "两个通道造成实际不同控制，却获得相同接触和完整任务。",
+      "及时合格接触相同，但接触后支撑结果不同。",
+      "减少复升仍然没有及时接触。",
+      "原完整CV或CA优于两个混合通道。",
+      "无触发、零加速度、数值回退及全部严重事件。"
+    ]
+  },
+  "scientific_gates": {
+    "G0_SOURCE_NOVELTY_AND_SINGLE_INTERVENTION_ADMISSION": {
+      "conditions": [
+        "真实C3及12秒参考源码、物理及评分合同能够核验。",
+        "核对R90、R75及全部现有敏感性实验，未发现已经真实执行完全相同的八臂科学设计。",
+        "原预测矩阵、目标函数及梯度分解与预定数学条件一致。",
+        "00严格复现原V，11严格复现原C。",
+        "10及01只改变指定未来参考通道。",
+        "实际监督输入、原回退和全部原控制权重保持。",
+        "新20个身份、320条路线及资源准入通过。",
+        "真实正式运行入口的完整无World检查通过。"
+      ],
+      "failure_action": "不初始化World，保存实际重复性、源码或接口阻塞。不临时改成另一种权重消融。"
+    },
+    "G1_COMPLETE_POPULATION": {
+      "condition": "320/320原生任务、40/40完整八臂区块、20个新基础场景全部实际执行并获得独立评分。"
+    },
+    "G2_CAUSAL_AND_INFORMATION_INTEGRITY": {
+      "conditions": [
+        "全部八臂真实共同前缀通过。",
+        "干预严格从共同tB开始。",
+        "同运动条件的四个预测组合共享冻结外生驱动及潜势噪声。",
+        "原安全资格、估计器、控制约束和任务评分保持。",
+        "实际原C/V端点实现完整。",
+        "无真实未来状态、真实运动标签或其他实验臂结果进入在线控制。"
+      ]
+    },
+    "G3_ACTUAL_CHANNEL_EXPOSURE": {
+      "conditions": [
+        "至少32/40个区块实际触发后段干预，覆盖至少16个独立基础场景。",
+        "至少24个区块在八臂共同观察窗内完成原120tick运动过渡。",
+        "至少15个独立基础场景具有原材料性真实N/L运动差异。",
+        "至少15个独立基础场景在两种运动条件下具有可核验的非零位置及速度传播差。",
+        "至少12个独立基础场景在隔离速度通道及隔离位置通道的比较中分别出现不同的实际应用命令。",
+        "全部无触发、零加速度及共同回退任务仍进入原分母。"
+      ]
+    },
+    "G4_ORIGINAL_EFFECT_REPRODUCTION_SUPPORT": {
+      "conditions": [
+        "原完整C/V对比I_full至少为0.20。",
+        "原名义D_N不大于负0.10。",
+        "原过渡D_L不小于零。",
+        "至少10个不同基础场景的I_full为正。",
+        "全部原C/V配对毛增、毛失及反向结果完整报告。"
+      ],
+      "failure_status": "INSUFFICIENT_REPRODUCTION_OF_ORIGINAL_MOTION_PREVIEW_EFFECT",
+      "boundary": "该门只确保新实验具有足够通道诊断空间，不重新确认或修订旧R109、R110失败门。"
+    },
+    "G5_PRIMARY_VELOCITY_CHANNEL_DOMINANCE": {
+      "conditions": [
+        "I_v至少为0.15。",
+        "I_v至少占正向I_full的75%。",
+        "I_v-I_p至少为0.10。",
+        "I_p的绝对值不超过0.10。",
+        "在位置传播保留时，V_L_1-V_N_1至少为0.15。",
+        "在位置传播移除时，V_L_0-V_N_0至少为0.10。",
+        "至少8个不同独立基础场景具有正向速度通道运动交互。",
+        "逐次删除任一个完整基础场景后，I_v仍为正且大于I_p。"
+      ],
+      "important_boundary": "本门要求速度通道不仅能够在某个有利背景下产生效果，而且在另一位置传播配置下也具有相同方向的新增信息。避免把依赖特定混合组合的偶然效果称为主要通道。",
+      "failure_status": "VELOCITY_CHANNEL_DOMINANCE_NOT_ESTABLISHED"
+    },
+    "G6_ACTUAL_PRECONTACT_TASK_MECHANISM": {
+      "conditions": [
+        "以及时合格接触Q代替完整任务Y计算的速度通道运动交互至少为0.15，且方向与I_v一致。",
+        "10与11的隔离速度通道比较至少出现4个不同基础场景的严格实际接触及任务见证。",
+        "其中名义运动至少2个身份，过渡运动至少2个身份。",
+        "每个严格见证均具有真实命令差异先于相关接触或监督差异。",
+        "同一比较中的限制接触时间、首次接触资格及真实水平状态全部报告。",
+        "如任务结果变化主要发生于接触后而非及时合格接触，必须判定当前触地前机制未建立。"
+      ],
+      "failure_status": "CHANNEL_TASK_EFFECT_WITHOUT_REPLICATED_PRECONTACT_MECHANISM",
+      "boundary": "G6通过支持通道干预对实际触地前任务结果的作用，不等于已经将后续资格退出及复升识别为唯一中介。"
+    },
+    "G7_NATIVE_SAFETY_AND_EVIDENCE": {
+      "conditions": [
+        "全部320条任务保持原物理、合法信息和安全监督合同。",
+        "无新增严重安全事件。",
+        "全部独立评分、共同前缀、实际目标、实际命令及科学门可追溯。",
+        "所有反向任务及混合通道不一致性完整保留。",
+        "真实资源账完整。",
+        "标准JSON实际写盘回读通过。"
+      ]
+    },
+    "threshold_disclosure": "20个基础场景、20个百分点原交互支持、15个百分点速度通道交互、75%分解占比及跨身份见证门均为本次事前冻结的开发淘汰标准。它们不是旧科学门的修订，不是正式统计功效设计，也不证明通道具有普适主导作用。"
+  },
+  "secondary_fixed_interpretation": {
+    "position_dominance": {
+      "definition": "按照G5的完全对称条件交换位置和速度，检查是否出现位置通道主要作用。",
+      "status_if_observed": "PRIMARY_VELOCITY_HYPOTHESIS_REFUTED_POSITION_DOMINANCE_DEVELOPMENT_EVIDENCE",
+      "boundary": "这是预定竞争解释，不作为原主要假设通过。"
+    },
+    "both_channels_material": {
+      "condition": "I_p和I_v均不小于0.10，但没有满足任一预定单通道主导门。",
+      "interpretation": "两个参考通道均可能贡献实际任务交互，不支持单通道充分解释。"
+    },
+    "strong_background_dependence": {
+      "condition": "同一通道在另一通道保留或移除时的运动交互方向相反，且两者绝对值均不小于0.10。",
+      "interpretation": "优先保留通道配置依赖及联合因子作用，不用平均贡献掩盖真实反向。"
+    },
+    "cancellation": {
+      "condition": "I_p与I_v方向相反，且两者绝对值均不小于0.10。",
+      "interpretation": "存在实际任务效果抵消。该现象不能由单一目标梯度的同向性质预先排除。"
+    },
+    "classification_policy": "完整报告所有满足的竞争解释标签及原始数值，不根据论文叙事选择一个最有利的解释。不自动授权下一候选。"
+  },
+  "statistical_policy": {
+    "independent_unit": "基础场景，n=20。",
+    "aggregation": "先对每个基础场景的EE和LL等权，再对全部20个场景等权。所有未实际触发的任务保留固定意向干预分母。",
+    "required_reporting": [
+      "40个完整八臂区块及所有原任务结果。",
+      "八臂完整成功、及时合格接触、迟接触、无接触及其他失败。",
+      "全部原C/V对比和固定单通道配对的毛增、毛失、同成及同败。",
+      "D_N、D_L、I_full。",
+      "I_v、I_p及两种背景下的单通道作用。",
+      "J_N、J_L及I_joint。",
+      "同样指标在及时合格接触Q上的结果。",
+      "全部身份级作用、正负零方向及真实反例。",
+      "EE与LL分合同描述。",
+      "固定20次留一基础场景敏感性。"
+    ],
+    "bootstrap_replicates": 10000,
+    "analysis_seed": 2026113002,
+    "bootstrap_policy": "完整基础场景有放回重采样，保留其两个合同及全部八臂。所有指标使用同一批重采样索引，不分别挑选有利重采样结果。",
+    "required_descriptive_intervals": [
+      "I_full",
+      "I_p",
+      "I_v",
+      "I_v-I_p",
+      "I_joint",
+      "及时合格接触的I_p和I_v"
+    ],
+    "interval_method": "原始百分位2.5%和97.5%。",
+    "new_hypothesis_tests": 0,
+    "no_posthoc_significance_search": true,
+    "important_boundary": "本轮为机制开发及直接反证，不将描述区间解释为正式总体非劣效或主导效应确认。不得与R108至R111或C3人口合并追求显著性。"
+  },
+  "execution_plan": {
+    "executor": "原唯一本地主控Codex。",
+    "mandatory_preparation": [
+      "核查实际成功C3及12秒参考执行入口。",
+      "检查实际源码身份和完整SHA256。",
+      "核对原R90梯度分析是否已包含同一真实闭环干预。",
+      "冻结唯一两个通道开关及最小源码差异。",
+      "验证两个开关不进入估计器、监督器、平台生成器或评分。",
+      "冻结20个新基础场景、320条名单、全部科学门及统计程序。",
+      "检查实际审计器完整导入及原归档字段读取。",
+      "核对实际资源和无压缩存储保守上界。"
+    ],
+    "fixed_execution_order": "按确定性生成身份的INDEX从1至20执行；每身份EE后LL；八臂顺序按全局区块零起始序号模8轮转[N00,N10,N01,N11,L00,L10,L01,L11]。",
+    "single_registered_job": {
+      "job_id": "LF-R02-E01-J0001",
+      "phase_A": {
+        "action": "真实正式入口、历史排重、源码身份、数学分解及通道干预数字夹具。",
+        "maximum_registered_CPU_core_seconds": 12,
+        "maximum_wall_seconds": 90,
+        "maximum_world_initializations": 0
+      },
+      "phase_B": {
+        "action": "按照固定顺序完成全部320条真实物理任务。",
+        "first_integrated_cost_and_integrity_block": {
+          "identity": "INDEX_1",
+          "contracts": [
+            "EE",
+            "LL"
+          ],
+          "native_runs": 16,
+          "matched_eight_arm_blocks": 2,
+          "included_in_primary_denominator": true,
+          "extra_smoke_runs": 0
+        },
+        "continuation_policy": "首个完整场景及后续完整场景只依据真实工程、共同前缀、干预隔离、安全和资源继续。不得依据预测误差、通道效应方向、任务成功或科学门接近程度选择后续名单。"
+      },
+      "phase_C": {
+        "action": "独立评分、同状态目标核验、真实控制和接触事件、因子分解、固定统计及最终导出。",
+        "reserved_CPU_core_seconds": 50,
+        "reserved_wall_seconds": 240,
+        "new_world_initializations": 0,
+        "new_physics_steps": 0,
+        "new_online_optimization_calls": 0
+      }
+    },
+    "mandatory_fixtures": [
+      "00与实际原V位置速度数组逐项一致。",
+      "11与实际原C位置速度数组逐项一致。",
+      "10只产生位置加速度传播。",
+      "01只产生速度加速度传播。",
+      "零加速度时四个组合退化一致。",
+      "同一合法当前状态的四组合均保持零时距p/v锚点。",
+      "原回退与四组合无关。",
+      "目标权重、预测矩阵及约束完全不变。",
+      "位置和速度目标梯度独立算术核验。",
+      "单节点梯度比值与23/24上界。",
+      "tD当次保持原前段，tB才施加干预。",
+      "后续复升不触发再次切换。",
+      "原N/L驱动和0.5秒过渡保持。",
+      "差中差、两个通道分解及联合因子交互的固定正负零夹具。",
+      "I_full等于I_p与I_v之和。",
+      "原2724接触、2760零转速及2880完整任务时钟。",
+      "科学字段与求解墙钟分离。",
+      "标准JSON实际写盘回读。"
+    ],
+    "physical_retries": 0,
+    "additional_technical_recoveries": 0
+  },
+  "execution_and_resource_limits": {
+    "new_window": "SINGLE_BOUNDED_CHANNEL_FACTORIZATION_WINDOW",
+    "clock_start": "原本地主控首次完整读取LF_DECISION_002时记录真实UTC。",
+    "absolute_deadline": "首次完整读取UTC加3600秒，与人类任何更早明确截止取较早值。",
+    "maximum_total_elapsed_seconds": 3600,
+    "maximum_preparation_seconds": 600,
+    "maximum_registered_execution_seconds": 1800,
+    "maximum_registered_jobs": 1,
+    "maximum_registered_CPU_core_seconds": 600,
+    "maximum_administrative_CPU_core_seconds": 15,
+    "maximum_process_RSS_bytes": 2147483648,
+    "maximum_new_retained_bytes": 1800000000,
+    "maximum_new_peak_storage_bytes": 1800000000,
+    "maximum_new_world_initializations": 320,
+    "maximum_new_native_records": 320,
+    "maximum_new_physical_starts": 320,
+    "maximum_new_physics_steps": 921600,
+    "maximum_new_platform_drive_updates": 921600,
+    "maximum_new_measurement_slots": 92160,
+    "maximum_new_inner_control_slots": 184320,
+    "maximum_new_outer_MPC_slots": 46080,
+    "maximum_new_SLSQP_calls": 46080,
+    "maximum_iterations_per_SLSQP_call": 60,
+    "maximum_total_SLSQP_iterations": 2764800,
+    "maximum_online_original_vector_SVD_fits": 46080,
+    "maximum_independent_original_vector_QR_fits": 46080,
+    "maximum_fixed_common_state_diagnostic_blocks": 40,
+    "maximum_shadow_reference_node_evaluations": 1920,
+    "shadow_accounting": "40个区块乘4个预测组合乘12个节点。仅共同tB的原目标和梯度核验，不新增优化求解。",
+    "maximum_fixed_source_identity_fixture_cases": 32,
+    "maximum_fixed_intervention_fixture_cases": 96,
+    "maximum_bootstrap_replicates": 10000,
+    "maximum_leave_one_scenario_checks": 20,
+    "maximum_extra_online_optimization_calls": 0,
+    "maximum_extra_SLSQP_calls": 0,
+    "maximum_new_predictor_training_runs": 0,
+    "maximum_new_model_fits_except_original_online_fits": 0,
+    "maximum_parameter_search_trials": 0,
+    "maximum_historical_physics_reruns": 0,
+    "maximum_historical_controller_replays": 0,
+    "maximum_historical_estimator_replays": 0,
+    "maximum_historical_native_rescoring": 0,
+    "maximum_new_GPU_seconds": 0,
+    "maximum_new_dependency_packages": 0,
+    "maximum_old_sealed_asset_access": 0,
+    "execution_concurrency": 1,
+    "cost_planning": {
+      "historical_reference": "R109完成240条真实任务的计费CPU为124.90625核秒，R111完成120条六臂任务为64.140625核秒。新C3实际逐任务开销必须由本地主控读取真实回执核对。",
+      "initial_CPU_reference_per_task": 1,
+      "initial_wall_reference_per_task_seconds": 1.6753,
+      "remaining_CPU_formula": "F(n,c)=n*(1.35*c+0.16)+8",
+      "remaining_wall_formula": "W(n,w)=n*(1.35*w+0.20)",
+      "planned_native_CPU_core_seconds": 491.2,
+      "preflight_CPU_cap_core_seconds": 12,
+      "final_audit_CPU_reserve_core_seconds": 50,
+      "combined_CPU_planning_core_seconds": 553.2,
+      "initial_CPU_margin_core_seconds": 46.8,
+      "planned_native_wall_seconds": 787.7296,
+      "preflight_wall_cap_seconds": 90,
+      "audit_wall_reserve_seconds": 240,
+      "combined_registered_wall_planning_seconds": 1117.7296,
+      "boundary": "600核秒只用于预定320条任务及必要核验。不能因为实际运行较快而追加实验。"
+    },
+    "storage_rationale": "真实八臂新实验需要保留320条原生归档及独立证据，因此为本次新物理实验单独冻结1.8GB上限。正式登记前必须核实实际无压缩或其他可靠保守存储上界；若不满足，不缩减原始科学字段换取准入。",
+    "resource_checkpoints": [
+      "正式登记前核对320路线及完整存储预算。",
+      "无World预检结束后核对全部剩余任务和50核秒最终审计预留。",
+      "首个完整场景完成后使用本轮真实最慢单任务成本更新计划。",
+      "之后每个完整场景结束重新核算。",
+      "CPU参考取max(1.0,实际最慢完整任务CPU)。",
+      "墙钟参考取max(1.6753,实际最慢完整任务墙钟)。",
+      "实际累计计费加保守剩余预算及审计预留不得超过600核秒。",
+      "剩余正式登记墙钟须覆盖全部剩余任务和240秒最终审计。"
+    ],
+    "failure_policy": "达到任一真实时间、CPU、存储、RSS、因果完整性或安全硬帽时停止。保留真实完成和未完成分母，不追加登记、不缩减人口、不重新选择科学门。",
+    "old_unused_budget_transfer": 0
+  },
+  "outcome_policy": {
+    "G0_fail": {
+      "status": "BLOCKED_OR_DUPLICATE_PREVIEW_CHANNEL_MECHANISM",
+      "action": "保留实际历史重合、数学合同或执行接口阻塞。不开启物理，不临时改成另一个问题。"
+    },
+    "G1_G2_or_G7_integrity_fail": {
+      "status": "INCONCLUSIVE_CHANNEL_FACTORIAL_EXECUTION_OR_INTEGRITY",
+      "action": "保存真实分母和具体冲突，不自动追加技术登记。"
+    },
+    "G3_fail": {
+      "status": "INSUFFICIENT_ACTUAL_CHANNEL_INTERVENTION_EXPOSURE",
+      "action": "接受固定干预没有形成充分真实控制作用，不调整原触发时钟、加速度尺度或样本。"
+    },
+    "G4_fail": {
+      "status": "ORIGINAL_MOTION_PREVIEW_EFFECT_INSUFFICIENT_FOR_CHANNEL_ATTRIBUTION",
+      "action": "保留新实验全部实际结果，不在原效果缺乏重复支持时强行解释其通道来源。"
+    },
+    "G5_fail": {
+      "status": "PRIMARY_VELOCITY_CHANNEL_DOMINANCE_NOT_SUPPORTED",
+      "action": "完整报告位置通道、速度通道、联合效应、背景依赖及抵消证据。关闭预定速度通道主导假设，不事后修改主要门。"
+    },
+    "G5_pass_G6_fail": {
+      "status": "CHANNEL_DOMINANCE_WITHOUT_IDENTIFIED_PRECONTACT_TASK_MECHANISM",
+      "action": "接受限定通道任务效应，但不宣称已经建立其通过首次合格接触产生完整任务差异的机制。"
+    },
+    "all_gates_pass": {
+      "status": "PASS_VELOCITY_PREVIEW_CHANNEL_CAUSAL_MECHANISM_DEVELOPMENT",
+      "allowed_claims": [
+        "在指定原控制目标、运动干预和共同下降前态下，速度参考中的加速度传播是观察到的预测算子任务交互的主要可操纵通道。",
+        "仅改变该通道能够产生实际应用命令及及时合格接触差异。",
+        "完整位置速度预测误差不能单独代表两个参考通道的实际任务作用。",
+        "固定评价时钟与触地前实际控制通道作用可以在本实验体系中分别检验。"
+      ],
+      "prohibited_claims": [
+        "速度前视在所有MPC及移动平台降落任务中普遍更重要。",
+        "混合参考组合已经构成新自洽运动模型。",
+        "已有一个优于成熟鲁棒控制的可部署算法。",
+        "速度梯度较大在数学上保证完整任务效果较大。",
+        "已经独立识别资格退出及复升的自然中介效应。",
+        "旧M04正式确认失败已经被推翻。"
+      ],
+      "next_action": "返回网页判断是否存在值得独立验证的真实通道机制，或是否已具有足够的有限经验研究价值。不得自动训练模型或调整控制器。"
+    },
+    "safety_failure": {
+      "status": "FAIL_NATIVE_SAFETY_OR_INTERVENTION_CONTRACT",
+      "action": "立即停止新增物理，保留严重事件、真实分母及全部反例。"
+    },
+    "resource_stop": {
+      "status": "STOP_LF_R02_RESOURCE_OR_DEADLINE",
+      "action": "保存实际已完成与未完成任务，不追加登记。"
+    },
+    "automatic_followup_execution": false,
+    "LF_R03_authorization": "NOT_AUTHORIZED"
+  },
+  "publication_judgment": {
+    "R01_independent_contribution": "VALID_LIMITED_MECHANISM_EVIDENCE_NOT_STANDALONE_METHOD_NOVELTY",
+    "R01_value": "通过480个真实跨时限配对与逐任务截断重构，证明原敏感性效应变化可由实际完成事件的评价时钟解释。该结果具有实质核验及机制排除价值，但单独不足以建立一篇新的控制算法论文。",
+    "new_research_potential": "如果LF-R02能够进一步区分实际位置与速度前视通道的任务作用，就能够从原研究的预测精度与任务效用现象推进到更具体的控制机制解释。",
+    "potential_future_center": "间歇观测移动平台降落中，预测参考通道的闭环任务作用及其评价时钟依赖。",
+    "not_counted_as_originality": [
+      "任务成功率随截止变化。",
+      "累计完成时间分析。",
+      "位置速度联合MPC。",
+      "参考轨迹前视。",
+      "目标函数梯度的线性分解。",
+      "普通三因素实验设计。"
+    ],
+    "required_before_new_manuscript_admission": [
+      "存在实际重复的通道级任务作用。",
+      "具有共同前态和唯一直接干预证明。",
+      "能够定位真实命令与及时合格接触的事件链。",
+      "充分保留通道依赖、联合效应及原负向证据。",
+      "与直接相关的参考前视、跟踪控制及移动平台降落研究建立实质区别。"
+    ],
+    "formal_new_manuscript_authorized": false,
+    "algorithmic_novelty": "NOT_ESTABLISHED",
+    "old_M04_W02": "UNCHANGED_CLOSED"
+  },
+  "historical_ledger_and_R01_resources": {
+    "verified_reported_unique_native_tasks": 2424,
+    "verified_reported_base_scenarios": 158,
+    "LF_R01": {
+      "registered_jobs": 1,
+      "exit_code": 0,
+      "measured_process_CPU_core_seconds": 4.671875,
+      "registered_wall_seconds": 4.656,
+      "OS_peak_working_set_bytes": 55668736,
+      "retained_bytes_at_final_sampling": 4264200,
+      "first_scenario_CPU_core_seconds": 0.234375,
+      "administrative_CPU_core_seconds": null,
+      "administrative_CPU_reserved_core_seconds": 15,
+      "original_registered_CPU_cap_core_seconds": 240,
+      "new_physics_steps": 0,
+      "new_training_runs": 0,
+      "GPU_seconds": 0
+    },
+    "accounting_boundary": "R01报告给出了实际进程CPU，但未给出独立的实际登记计费CPU总数。因此不擅自将4.671875写成计费核秒，也不将15核秒行政预留写成实际消耗。",
+    "running_scientific_jobs": 0,
+    "historical_negative_evidence": "PRESERVED",
+    "old_sealed_assets": "PRESERVED_UNACCESSED",
+    "old_unused_budget_transfer": 0
+  },
+  "artifact_requirements": {
+    "unique_next_report_id": "LANDING_FOLLOWUP_R02_E01_REPORT_001",
+    "required_deliverables": [
+      "LF_DECISION_002及实际冻结执行SHA256。",
+      "原C3和12秒参考真实源码绑定。",
+      "历史R90、R75及敏感性实验排重结论。",
+      "原位置速度目标函数及实际梯度分解。",
+      "20个新基础场景及320条固定任务名单。",
+      "真实正式入口及完整无World准入证书。",
+      "全部40个八臂共同下降前缀。",
+      "四种预测组合的实际消费目标及真实应用命令。",
+      "全部原生任务与独立评分。",
+      "原完整C/V效应及位置速度通道的精确因子分解。",
+      "及时合格接触、完整任务及原恢复事件链。",
+      "全部严格见证、竞争解释和反向结果。",
+      "固定身份统计、描述区间及留一结果。",
+      "G0至G7实际机器结果。",
+      "真实资源回执及唯一下一科学建议。"
+    ]
+  },
+  "verification_and_disclosure": {
+    "limitations": [
+      "本次实际独立复算了用户内联的86条新增完成事件，全部主要时间分解数值与报告一致。",
+      "本次没有直接读取480条本地原生轨迹、实际C3执行源码或R01机器文件，因此前缀一致及独立评分结果仍依据本地主控报告采纳。",
+      "本次公开检索核对了移动平台MPC及经典参考前视研究的相关正文、摘要或技术文档，未完成穷尽性最近邻排重。",
+      "速度通道梯度依据已披露的原MPC公式推导，实际执行矩阵必须由G0验证。该推导不是闭环主导性的数学证明。",
+      "尚未直接核对R90是否执行过完全相同的闭环通道干预，因此明确设置了历史重复准入阻塞。",
+      "20个新身份、320条八臂任务、速度主导假设、各材料性门及600核秒预算属于本次裁决作出的新研究设计。",
+      "混合位置速度参考可能不对应自洽运动轨迹，因此本实验只能作为因果机制诊断。",
+      "尚未执行任何新物理实验，也没有预先认定速度通道比位置通道更重要。",
+      "本次研究不能提供新控制算法优越性、跨平台泛化或真实硬件安全保证。"
+    ]
+  },
+  "research_governance": {
+    "execution_authority": "EXISTING_LOCAL_CODEX_ONLY",
+    "authorized_new_scientific_experiments": 1,
+    "authorized_parallel_candidates": 0,
+    "authorized_new_training_runs": 0,
+    "second_executor_authorized": false,
+    "automatic_followup_execution": false,
+    "restrictions": [
+      "不重开旧M04、W02或R112。",
+      "不重新扫描任务时限。",
+      "不重跑C3或已完成的六项敏感性实验。",
+      "不修改原MPC位置速度权重。",
+      "不改变原安全资格及完整任务定义。",
+      "不搜索位置或速度通道的连续缩放系数。",
+      "不增加特权驱动预测。",
+      "不向控制器提供真实运动标签或未来状态。",
+      "不删除无触发、共同回退及失败任务。",
+      "不根据实际结果改立主要假设。",
+      "不打开旧封存资产。",
+      "不自动启动LF-R03。"
+    ]
+  },
+  "final_state": {
+    "M04": "CLOSED_UNCHANGED",
+    "LANDING_FOLLOWUP_20261130": "ACTIVE_BOUNDED_PRECONTACT_CONTROL_MECHANISM_DISCOVERY",
+    "LF-R01-A01": "CLOSED_PASS_DEADLINE_ONLY_EXPLANATION_WITH_EVENT_LOCALIZATION",
+    "LF-R02-E01": "CONDITIONAL_AUTHORIZED_NATIVE_CHANNEL_FACTORIZATION",
+    "LF-R03": "NOT_AUTHORIZED",
+    "scientific_dispatch": "LF_R02_ONLY",
+    "planned_new_independent_base_scenarios": 20,
+    "planned_matched_eight_arm_blocks": 40,
+    "planned_native_runs": 320,
+    "maximum_registered_jobs": 1,
+    "maximum_registered_CPU_core_seconds": 600,
+    "maximum_total_elapsed_seconds": 3600,
+    "deadline_prefix_equivalence": "SUPPORTED_AT_RECORDED_PRECISION",
+    "deadline_only_explanation_within_tested_population": "PASS",
+    "completion_event_attribution": "PASS",
+    "velocity_preview_channel_dominance": "PENDING_LF_R02",
+    "position_preview_channel_dominance": "NOT_ESTABLISHED",
+    "joint_channel_dependency": "NOT_ESTABLISHED",
+    "actual_precontact_channel_mechanism": "NOT_ESTABLISHED",
+    "new_algorithmic_novelty": "NOT_ESTABLISHED",
+    "new_manuscript_authorized": false,
+    "scientific_judgment": "R01已经取得明确的科学辨别结果，应正式关闭时限截断路线。实际11、12、13秒任务在已保存闭环字段上完全一致，全部短任务端点均可由长任务轨迹截断逐条重现。进一步独立复算86个新增完成事件，也确认交互增长主要集中在11至12秒之间，而12至13秒增量的场景稳健性较弱。这个发现有价值，但它解释的是任务评价时钟，不是预测传播为何改变真实触地过程。下一步应直接进入触地前控制通道。批准20个新场景、320条真实任务的八臂因子实验，在两个原运动条件下完整保留CA和CV，再分别移除位置参考及速度参考中的加速度传播项。依据原MPC目标的梯度结构，事前优先反证速度通道主导假设，但必须完整保留位置通道主导、联合依赖、抵消及无作用等竞争结果。只有实际控制差异、及时合格接触及完整任务形成相称的跨场景证据，才认可新的通道机制。代数分解本身不算成果，混合参考也不自动成为新算法。此次是独立后续研究中真正具有新增干预信息的实验，不是旧论文补实验，更不是继续调整时限寻找阳性。"
+  }
+}

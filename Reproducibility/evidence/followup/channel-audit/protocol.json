@@ -1,0 +1,735 @@
+{
+  "campaign": "LANDING_FOLLOWUP_20261130",
+  "decision_id": "LF_DECISION_003",
+  "in_reply_to_report_id": "LANDING_FOLLOWUP_R02_E01_REPORT_001",
+  "previous_decision_id": "LF_DECISION_002",
+  "experiment_id": "LF-R02-E01",
+  "new_work_unit_id": "LF-R02-A01",
+  "action": "AUTHORIZE_SINGLE_READ_ONLY_AUDIT_RECOVERY_OF_COMPLETED_CHANNEL_FACTORIAL_EXPERIMENT",
+  "campaign_status": "ACTIVE_PENDING_INDEPENDENT_CHANNEL_MECHANISM_ADJUDICATION",
+  "decision_status": "CONDITIONAL_AUTHORIZED_SINGLE_TECHNICAL_AUDIT_RECOVERY",
+  "scientific_dispatch": "LF_R02_READ_ONLY_AUDIT_ONLY",
+  "scientific_priority_ruling": {
+    "decision": "批准一次独立只读审计接续，完成已经真实执行的320条八臂实验。当前不批准任何新增物理实验，不更换科学问题。",
+    "why_selected": [
+      "本轮已经实际完成全部320条原生任务，拥有20个新独立基础场景及40个完整八臂区块。",
+      "本次失败发生在独立审计阶段，具体涉及恢复前合法谐波前视与原基线回退的状态分类。",
+      "原审计将applied等于0错误地解释为实际消费目标必然等于原基线目标，这一前提与报告中的实际源码分支不相容。",
+      "已有具体原生记录支持该问题能够通过修正审计谓词处理，而不需要修改科学控制实现。",
+      "目前没有经过独立核验的通道效应结果，因此不能将本次技术失败解释为速度通道主导假设的科学阴性。",
+      "完整保留并核验已经付出物理成本的320条任务，比重新飞行、重新选择身份或开展其他机制实验具有更高的信息价值。"
+    ],
+    "important_boundary": "批准的是既有科学实验的独立证据恢复，不是对原科学门的放宽。已观察到一个审计谓词错误，不意味着其余319条记录必然正确。修复后的审计仍可能发现真正的科学合同冲突。",
+    "new_physics_authorized": false,
+    "new_scientific_hypotheses_authorized": false,
+    "new_parameter_search_authorized": false,
+    "new_training_authorized": false,
+    "formal_manuscript_authorized": false
+  },
+  "R02_original_execution_adjudication": {
+    "accepted": true,
+    "binding_protocol": "LF-R02-COMMON-DESCENT-POSITION-VELOCITY-PREVIEW-FACTORIAL-v1",
+    "binding_execution_SHA256": "781d6b75851b80645cb925bdf994753c98a7d9279db08d1eecbb843d4faec697",
+    "original_job_id": "LF-R02-E01-J0001",
+    "original_job_exit_code": 1,
+    "original_machine_status": "INCONCLUSIVE_CHANNEL_FACTORIAL_EXECUTION_OR_INTEGRITY",
+    "actual_population": {
+      "planned_native_tasks": 320,
+      "physically_completed_native_tasks": 320,
+      "independent_base_scenarios": 20,
+      "physically_completed_eight_arm_blocks": 40,
+      "collection_time_prefix_checks_passed": "40/40",
+      "collection_time_channel_and_clock_checks_passed": "320/320",
+      "completed_independent_eight_arm_audits": 0,
+      "committed_independent_task_scores": 0,
+      "reported_native_severe_events": 0
+    },
+    "original_gate_disposition": {
+      "G0": "PASS",
+      "G1": "NOT_SATISFIED_INDEPENDENT_SCORING_INCOMPLETE",
+      "G2": "INDEPENDENT_VERIFICATION_INCOMPLETE",
+      "G3": "NOT_RUN",
+      "G4": "NOT_RUN",
+      "G5": "NOT_RUN",
+      "G6": "NOT_RUN",
+      "G7": "NOT_SATISFIED_AUDIT_EXPORT_INCOMPLETE"
+    },
+    "gate_record_guard": "以上为本次裁决对原报告执行状态的解释性摘要。原冻结机器文件中的实际门值必须原样保存，不以本摘要覆盖原机器记录。",
+    "unresolved_scientific_quantities": {
+      "Y": null,
+      "Q": null,
+      "I_full": null,
+      "I_v": null,
+      "I_p": null,
+      "I_joint": null,
+      "velocity_channel_dominance": null,
+      "position_channel_dominance": null,
+      "precontact_mechanism": null
+    },
+    "preservation_policy": [
+      "原320条物理任务永久计入真实科研资源和物理执行账本。",
+      "原退出1、失败位置、标准错误、原机器判定及冻结源码全部保留。",
+      "原阶段C独立审计完成0/40、独立评分提交0/320的记录不得追溯修改。",
+      "采集时通过的检查与后续独立审计必须分别记录。",
+      "不得根据原生任务成功情况推测尚未获得的独立通道效应。"
+    ]
+  },
+  "technical_failure_adjudication": {
+    "failure_type": "AUDIT_PREDICATE_CONFLATES_PRE_RECOVERY_HARMONIC_PREVIEW_WITH_BASELINE_FALLBACK",
+    "reported_failing_record": {
+      "task_id": "LF02-01_EE_N00",
+      "archive_SHA256": "c517939c33c7d568072f757a092a3ed73d1284e86f494461e7df4fd98e6ad78d",
+      "tick": 1500,
+      "operator_row": [
+        1500,
+        0,
+        0,
+        -1,
+        -1
+      ],
+      "channel_use_row": [
+        1500,
+        0,
+        -1,
+        -1
+      ],
+      "regression_state": 1,
+      "used_measurements": 96,
+      "fit_rank": 4,
+      "condition_number": 4.39061,
+      "raw_first_node_position": [
+        3.79841085,
+        0.12560432
+      ],
+      "consumed_first_node_position": [
+        3.61645838,
+        -0.00239682
+      ],
+      "reported_maximum_node_difference": 0.29970309,
+      "similar_rows_in_reported_record": 9
+    },
+    "reported_failure_expression": "冻结审计器第88行将所有applied==0的记录要求为used与raw相等。",
+    "scientific_correction": "applied==0只能说明相应的指定传播覆盖尚未应用，不能单独证明实际消费目标为原基线MMAE预见。在原回归已经激活、合法拟合成功且恢复尚未登记的阶段，实际合法目标可以是H谐波预见。",
+    "logical_counterexample": [
+      "原回归已激活。",
+      "合法拟合通过原准入。",
+      "第二次观测恢复尚未实际登记。",
+      "指定C/V或通道覆盖尚未应用。",
+      "实际消费原合法H目标。",
+      "因此applied等于0且used不等于raw可以同时成立。"
+    ],
+    "accepted_scope": "接受上述报告级证据作为启动最小审计修正的充分依据。实际失败记录、源码及所有其他分支仍须由本轮正式登记重新核验。",
+    "not_established": [
+      "全部320条任务符合原科学合同。",
+      "全部恢复前合法H目标均计算正确。",
+      "全部恢复后通道干预均与原预定公式一致。",
+      "速度通道或位置通道已经具有真实任务主导作用。"
+    ]
+  },
+  "explicit_technical_amendment": {
+    "amendment_id": "LF-R02-AMENDMENT-001",
+    "binding_scientific_decision": "LF_DECISION_002",
+    "previous_execution_contract": "LF_DECISION_002不允许额外技术恢复。",
+    "amended_execution_contract": "针对已经具体定位的审计谓词错误，明确授予一次独立只读审计恢复例外。",
+    "new_registration_id": "LF-R02-A01-J0001",
+    "new_registered_jobs": 1,
+    "maximum_combined_R02_registrations": 2,
+    "further_technical_recovery_slots": 0,
+    "scientific_contract_changes": 0,
+    "allowed_new_physical_tasks": 0,
+    "allowed_new_identities": 0,
+    "authorization_basis": "继承人类对隔离后续研究、明确有限裁决及原本地主控唯一执行权的授权。",
+    "directory_policy": "在新的只读审计工作目录中保存修订审计器、实际冻结、独立结果和资源回执。原科学运行目录及全部原始归档保持不可变。",
+    "important_boundary": "这是同一冻结实验的审计补完，不是第二次独立科学实验，也不是追加320条样本。"
+  },
+  "minimal_audit_repair_contract": {
+    "allowed_changes": [
+      "修正实际消费预测算子的状态分类谓词。",
+      "根据真实源增加恢复前H、真实回退及恢复后传播的分支核验。",
+      "补充该谓词的正反算术夹具。",
+      "增加状态分类、差异来源及未识别记录的审计输出。",
+      "建立新独立审计登记身份及结果目录。"
+    ],
+    "forbidden_changes": [
+      "不修改实际物理运行源码。",
+      "不修改原MPC、目标权重、约束及回退。",
+      "不修改原估计器或监督器。",
+      "不修改原H、C、V及00、10、01、11传播公式。",
+      "不重新生成或修改任何原生归档。",
+      "不修改实际科学干预时钟。",
+      "不降低已有数值一致性容差。",
+      "不改变独立评分定义。",
+      "不修改原科学门或统计程序的实际意义。",
+      "不删除原独立审计中其他与本次谓词无关的核验。"
+    ],
+    "diff_requirement": "保存原审计器、新审计器、完整最小diff和各自SHA256。正式分析前独立核对修改范围。若需要修复本次谓词以外的实质科学实现问题，停止并报告，不在同一窗口内继续修改。"
+  },
+  "LF_R02_A01_protocol": {
+    "protocol_id": "LF-R02-A01-SOURCE-EXACT-PREVIEW-STATE-AUDIT-RECOVERY-v1",
+    "execution_type": "READ_ONLY_COMPLETION_OF_ORIGINAL_FROZEN_INDEPENDENT_AUDIT",
+    "execution_authority": "EXISTING_LOCAL_CODEX_ONLY",
+    "freeze_before_corrected_archive_audit": true,
+    "fixed_population": {
+      "existing_native_tasks": 320,
+      "existing_base_scenarios": 20,
+      "existing_eight_arm_blocks": 40,
+      "schedules": [
+        "EE",
+        "LL"
+      ],
+      "arms": [
+        "N00",
+        "N10",
+        "N01",
+        "N11",
+        "L00",
+        "L10",
+        "L01",
+        "L11"
+      ],
+      "task_duration_seconds": 12,
+      "physics_frequency_Hz": 240,
+      "task_deadline_tick": 2880,
+      "derived_latest_eligible_contact_tick": 2724,
+      "population_policy": [
+        "直接使用原冻结名单及原实际生成身份。",
+        "不重新抽取身份。",
+        "不重新生成噪声或平台运动。",
+        "不读取其他历史任务补足缺项。",
+        "无触发、回退、晚接触、失败及全部反例保留。",
+        "原采集顺序作为固定审计顺序。",
+        "旧封存资产保持未访问。"
+      ]
+    }
+  },
+  "stage_0_source_and_archive_admission": {
+    "required_work": [
+      "核对原LF_DECISION_002、原冻结执行SHA256、320条名单及全部实际任务回执。",
+      "核对原正式科学执行器及其真实成功的C3底座绑定。",
+      "核对原审计器第88行以及实际operator和channel_use记录的写入语义。",
+      "确定regression状态、拟合准入、实际恢复登记及传播覆盖标志的原精确定义。",
+      "核对这些字段的记录时钟与实际消费目标之间的对应关系。",
+      "核对实际存储的H拟合系数、时间基准、预测节点和原消费目标数组。",
+      "核对原独立评分和统计代码的完整性。",
+      "确认原阶段C未完成任何已提交的独立评分及正式统计结果。",
+      "确认320条原生任务已物理完成，且新的只读入口不包含任何World初始化路线。"
+    ],
+    "source_authority": "实际冻结执行源码及原档记录定义优先于本裁决对状态名称的概括。不得根据字段名称或单个整数值猜测其真实语义。",
+    "failure_action": "若实际源码不能支持报告中的状态区分，或必要的合法H系数、消费目标及恢复时钟无法核验，则停止审计，保留确切不可辨识原因。"
+  },
+  "stage_1_source_exact_preview_state_partition": {
+    "purpose": "将原applied标志所混合的实际预测状态按真实源执行路径分开核验。",
+    "required_classification": [
+      {
+        "id": "BASELINE_INACTIVE",
+        "definition": "原回归尚未激活，实际走原基线预见路径。",
+        "expected_consumed_preview": "原真实保存的raw基线目标。",
+        "validation": "核对真实激活状态、原分支及全部实际消费节点。"
+      },
+      {
+        "id": "BASELINE_FIT_REJECTED",
+        "definition": "原回归已经激活，但该外环的拟合未通过原实际准入，或原源码规定的其他共同回退条件成立。",
+        "expected_consumed_preview": "原真实保存的raw基线目标。",
+        "validation": "核对实际回退原因、记录的拟合状态及消费目标。不得把仅有applied等于0当作回退依据。"
+      },
+      {
+        "id": "VALID_H_BEFORE_RECOVERY",
+        "definition": "原回归已激活，拟合合法，但原实际恢复尚未登记，原共同H预见被消费。",
+        "expected_consumed_preview": "由该外环已有合法拟合系数生成的原H谐波位置和速度目标。",
+        "validation": "依据原真实时间基准、基函数和解析导数，独立计算原12节点H目标，并与实际used数组核对。"
+      },
+      {
+        "id": "VALID_C_AFTER_RECOVERY_BEFORE_CHANNEL_SWITCH",
+        "definition": "恢复已经真实登记，原拟合合法，但尚未到达实际后段通道消费时钟。",
+        "expected_consumed_preview": "原冻结共同C前段。",
+        "validation": "核对实际恢复时钟、原C传播以及共同下降和切换状态。tD当次仍应使用共同前段。"
+      },
+      {
+        "id": "VALID_ASSIGNED_CHANNEL_AFTER_SWITCH",
+        "definition": "已经到达实际tB或其后，原拟合合法，实际消费冻结指定的00、10、01或11传播。",
+        "expected_consumed_preview": "由原合法当前p/v/a和指定二元通道配置生成的原12节点目标。",
+        "validation": "核对实际指定通道、真实消费时钟、位置速度数组及原共同当前锚点。"
+      },
+      {
+        "id": "OTHER_OR_UNIDENTIFIABLE",
+        "definition": "实际记录不满足任何由真实源码证明的合法分支，存在不明确的字段或原时钟冲突。",
+        "validation": "保留原记录及首次冲突，不通过默认值将其归入某个合法类别。"
+      }
+    ],
+    "branch_priority_rule": [
+      "先按实际源码判断回归是否激活。",
+      "再核对该次拟合及真实回退。",
+      "对于合法拟合，按实际恢复登记及消费顺序确定原共同H或C。",
+      "只有在真实后段消费已经允许时，才验证指定二元通道。",
+      "恢复登记与外环消费发生于相同时钟时，使用原调用顺序决定实际分支，而不是只比较整数时间大小。",
+      "后段原回退仍执行共同基线，不将已经锁存误写为该外环必然使用混合前视。"
+    ],
+    "required_checks": [
+      "全部42,336个原外环记录进入状态索引。",
+      "对每个记录验证实际标志、合法分支和真实消费目标的相容性。",
+      "分别统计每种状态、方法、运动条件、观测合同及基础场景的记录数量。",
+      "全部无法分类或实际目标不一致的记录必须保留。",
+      "不得因为首个已知故障能够修复，就跳过其他状态及其他任务。"
+    ]
+  },
+  "stored_H_coefficient_verification_contract": {
+    "allowed": [
+      "直接读取实际已保存的合法回归系数。",
+      "依据原时间单位和基函数计算未来节点。",
+      "对已有谐波曲线求解析导数。",
+      "以固定当前系数提取或核对原拟合p/v/a。",
+      "核对已有样本数、秩、条件数、准入状态及真实系数记录。",
+      "执行有限的浮点差异、单位和时钟一致性检查。"
+    ],
+    "not_allowed": [
+      "从原历史观测重新求解最小二乘系数。",
+      "重新运行SVD、QR或其他拟合方法以生成替代系数。",
+      "重新构造未保存的滤波状态。",
+      "重新执行任何原估计器或控制器。",
+      "根据实际used数组反推一组能够通过审计的谐波系数。",
+      "用后验获得的新系数替换原运行时系数。"
+    ],
+    "formula_guidance": {
+      "condition": "仅在实际源确认采用原共享基函数及当前时刻作为时间原点时适用。",
+      "position": "p_H(h)=b0+b1*h/4+b2*sin(omega*h)+b3*cos(omega*h)",
+      "velocity": "v_H(h)=b1/4+omega*b2*cos(omega*h)-omega*b3*sin(omega*h)",
+      "current_state": [
+        "p_hat=b0+b3",
+        "v_hat=b1/4+omega*b2",
+        "a_hat=-omega^2*b3"
+      ],
+      "omega": "原公开0.25Hz先验对应的角频率。",
+      "source_guard": "若实际保存系数使用另一时间原点、系数顺序或单位，必须按原真实源计算，不直接套用上述示意公式。"
+    },
+    "precision_policy": [
+      "离散分支、时钟和配置标志严格一致。",
+      "数值目标核验沿用原冻结审计的实际精度和容差。",
+      "报告非零误差及其最大值。",
+      "不通过放宽容差消除真实公式冲突。",
+      "若原独立审计存在不可删除且必须重新拟合的校验要求，应报告该要求与本次零重拟合授权的冲突，不自行取消原检查或执行额外拟合。"
+    ],
+    "accounting": {
+      "new_model_fits": 0,
+      "new_SVD_fits": 0,
+      "new_QR_fits": 0,
+      "interpretation": "使用已保存系数评价函数及其导数属于代数核验，不计作重新拟合。"
+    }
+  },
+  "mandatory_audit_fixtures": [
+    "回归未激活且used等于raw的原基线情况。",
+    "回归激活但实际拟合失败的回退情况。",
+    "合法恢复前H且applied等于0、used不等于raw的正确接受情况。",
+    "合法恢复前H目标真实错误的拒绝情况。",
+    "恢复登记与实际目标消费时钟相同的原调用顺序。",
+    "恢复后尚未下降时的共同C前段。",
+    "tD当次仍消费共同前段。",
+    "tB才允许指定后段通道。",
+    "00、10、01、11四种原目标公式。",
+    "后段原拟合失败仍使用共同回退。",
+    "没有真实下降启动时不擅自施加通道干预。",
+    "零加速度时的四组合退化。",
+    "原记录标志与实际目标不一致的拒绝情况。",
+    "必要系数缺失时标记不可辨识。",
+    "原冻结容差外的预测差异仍被拒绝。",
+    "标准JSON实际写盘回读。"
+  ],
+  "stage_2_full_independent_native_audit": {
+    "fixed_tasks": 320,
+    "mandatory_operations": [
+      "逐个核对原NPZ、元数据、任务身份和原SHA256。",
+      "确认原始文件没有被本次审计改写。",
+      "完成全部原真实应用目标、干预时钟及通道标志核验。",
+      "重新独立核对全部40个八臂共同下降前缀。",
+      "核对同运动各臂外生驱动和时钟索引潜势噪声。",
+      "核对实际通道差异、共同回退及合法信息隔离。",
+      "按原几何和步前步后时钟完成320条首次独立评分。",
+      "逐条比较首次独立评分与原已有原生评分。",
+      "核对实际首次接触、真实停桨、连续支撑及原严重事件。",
+      "保留所有实际评分或科学合同冲突。"
+    ],
+    "independent_scoring_exception": "本次允许对已经物理完成但尚未提交独立评分的320条本轮记录进行首次独立评分。这不属于重新运行原原生评分器，也不允许改写历史原生评分。",
+    "physical_replay": false,
+    "controller_replay": false,
+    "estimator_replay": false,
+    "new_optimization": false,
+    "important_boundary": "如果独立核验发现真实冲突，必须将其与原审计谓词误判区分。不能通过进一步修改状态分类、原评分或容差使原任务通过。"
+  },
+  "stage_3_original_scientific_analysis_completion": {
+    "precondition": "只有完整320条任务独立评分及因果完整性核验成立，才进入原科学分析。",
+    "binding": "完整继承LF_DECISION_002原科学判据、主要假设、统计方法和竞争解释。",
+    "primary_outcome": "Y，原12秒完整任务成功。",
+    "secondary_outcome": "Q，原2724tick及以前的首次合格接触。",
+    "required_estimands": {
+      "D_N": "Y_N00-Y_N11",
+      "D_L": "Y_L00-Y_L11",
+      "I_full": "D_L-D_N",
+      "V_m_1": "Y_m10-Y_m11",
+      "V_m_0": "Y_m00-Y_m01",
+      "V_m": "(V_m_1+V_m_0)/2",
+      "I_v": "V_L-V_N",
+      "P_m_1": "Y_m01-Y_m11",
+      "P_m_0": "Y_m00-Y_m10",
+      "P_m": "(P_m_1+P_m_0)/2",
+      "I_p": "P_L-P_N",
+      "J_m": "Y_m11-Y_m10-Y_m01+Y_m00",
+      "I_joint": "J_L-J_N"
+    },
+    "exact_check": "对每个区块、每个基础场景及总体核对I_full=I_v+I_p。",
+    "statistical_contract": {
+      "independent_unit": "基础场景。",
+      "independent_sample_size": 20,
+      "fixed_schedules_per_scenario": 2,
+      "fixed_eight_arm_blocks": 40,
+      "aggregation": "先在场景内对EE及LL等权，再对20个基础场景等权。",
+      "bootstrap_replicates": 10000,
+      "analysis_seed": 2026113002,
+      "bootstrap_policy": "使用原固定随机种子及同一批基础场景重采样索引，同时保留各场景两个合同和全部八臂。",
+      "descriptive_interval": "原百分位2.5%及97.5%。",
+      "leave_one_scenario_checks": 20,
+      "maximum_actual_bootstrap_execution_batches": 1,
+      "maximum_actual_leave_one_execution_batches": 1,
+      "new_hypothesis_tests": 0,
+      "guard": "先核对原失败登记没有完成相应统计计算，再执行原尚未完成的一次冻结分析。不因结果不利重复抽样，不使用其他种子，不修改区间算法。"
+    },
+    "required_competing_explanations": [
+      "速度通道主导。",
+      "位置通道主导。",
+      "两个通道均具有材料性作用。",
+      "依赖另一通道配置的作用方向变化。",
+      "两个通道实际任务贡献相互抵消。",
+      "原完整C/V效应没有获得足够重复支持。",
+      "实际命令存在差异但未形成及时合格接触或完整任务差异。",
+      "缺少足够实际通道干预暴露。"
+    ],
+    "important_boundary": "不因获得某个有趣的竞争解释而将原速度通道主导假设改写为通过。因子贡献的精确代数分解也不能解释为已经识别自然因果中介。"
+  },
+  "original_scientific_gates_preserved": {
+    "binding": "以下摘要用于明确执行继承关系；LF_DECISION_002全部原始条件仍具有约束力。",
+    "G0": "原源准入、历史排重、实际控制矩阵及单通道干预合同保持，并补充本次真实审计修正完整性证据。",
+    "G1": "320/320独立评分、40/40完整八臂区块、20个原冻结基础场景。",
+    "G2": "全部真实共同前缀、作用时钟、目标传播、合法信息及原安全和评分合同通过。",
+    "G3": {
+      "minimum_triggered_blocks": 32,
+      "minimum_triggered_identities": 16,
+      "minimum_completed_transition_blocks": 24,
+      "minimum_material_motion_difference_identities": 15,
+      "minimum_nonzero_both_channel_exposure_identities": 15,
+      "minimum_actual_isolated_command_difference_identities": 12
+    },
+    "G4": {
+      "minimum_I_full": 0.2,
+      "maximum_D_N": -0.1,
+      "minimum_D_L": 0,
+      "minimum_positive_full_interaction_identities": 10
+    },
+    "G5": {
+      "minimum_I_v": 0.15,
+      "minimum_velocity_share_of_positive_I_full": 0.75,
+      "minimum_I_v_minus_I_p": 0.1,
+      "maximum_absolute_I_p": 0.1,
+      "minimum_velocity_interaction_position_present": 0.15,
+      "minimum_velocity_interaction_position_absent": 0.1,
+      "minimum_positive_velocity_interaction_identities": 8,
+      "all_leave_one_velocity_effects_positive_and_above_position_effects": true
+    },
+    "G6": {
+      "minimum_timely_qualified_contact_velocity_interaction": 0.15,
+      "minimum_strict_contact_and_task_witness_identities": 4,
+      "minimum_nominal_witness_identities": 2,
+      "minimum_transition_witness_identities": 2,
+      "mandatory_boundary": "实际不同应用命令必须早于相关资格、监督或接触差异。只有真实材料性复升证据成立时才允许作相应恢复机制解释。"
+    },
+    "G7": "全部真实安全、物理、信息、独立证据、统计及标准JSON导出保持完整。",
+    "changed_scientific_thresholds": 0,
+    "original_machine_result_preserved": true,
+    "new_logical_experiment_result": "PENDING_INDEPENDENT_AUDIT"
+  },
+  "execution_plan": {
+    "execution_authority": "EXISTING_LOCAL_CODEX_ONLY",
+    "preparation": {
+      "maximum_elapsed_seconds": 300,
+      "required_work": [
+        "建立独立只读审计目录。",
+        "核对原冻结科学资产和原失败。",
+        "完成审计谓词的唯一最小diff。",
+        "核对全部原审计入口、数据读取及实际调用依赖。",
+        "冻结本次执行源码、科学门绑定和文件索引。",
+        "确认所有原生任务均只读，禁止任何物理执行入口。"
+      ],
+      "boundary": "未登记准备阶段只允许静态源码、文件身份及行政核对。正式算术夹具、原生记录内容审计、评分及统计必须纳入唯一登记。"
+    },
+    "single_registered_job": {
+      "job_id": "LF-R02-A01-J0001",
+      "phase_A": {
+        "action": "正式源准入、文件身份、修正diff及固定状态分类夹具。",
+        "maximum_CPU_core_seconds": 8,
+        "maximum_wall_seconds": 60,
+        "maximum_new_world_initializations": 0
+      },
+      "phase_B": {
+        "action": "按原名册顺序逐场景独立审计全部320条既有记录。",
+        "first_integrated_cost_and_integrity_block": {
+          "population": "原第一个完整基础场景LF02-01。",
+          "existing_records": 16,
+          "eight_arm_blocks": 2,
+          "included_in_original_denominator": true,
+          "extra_records": 0,
+          "required_checks": [
+            "首先核验报告中tick1500的具体失败见证。",
+            "核对该任务其余所有同类记录。",
+            "验证修订谓词既能接受真实合法H，也能拒绝错误H和真实回退冲突。",
+            "完成该场景两个合同的全部独立评分和共同前缀检查。",
+            "核对真实资源，并确认余19个场景可在硬帽内完成。"
+          ]
+        },
+        "continuation_policy": "只依据实际源、审计完整性、安全和资源继续。不得根据首场景任务成败、速度通道效应或位置通道效应决定是否处理剩余场景。"
+      },
+      "phase_C": {
+        "action": "执行原冻结因子分析、及时合格接触机制判定、身份统计及最终独立导出。",
+        "reserved_CPU_core_seconds": 10,
+        "reserved_wall_seconds": 90,
+        "new_physics": 0,
+        "new_model_fitting": 0
+      }
+    },
+    "additional_technical_recoveries": 0
+  },
+  "resource_limits": {
+    "new_window": "SINGLE_BOUNDED_R02_READ_ONLY_AUDIT_RECOVERY_WINDOW",
+    "clock_start": "原本地主控首次完整读取LF_DECISION_003时记录真实UTC。",
+    "absolute_deadline": "首次完整读取UTC加1800秒，与人类任何更早明确截止取较早值。",
+    "maximum_total_elapsed_seconds": 1800,
+    "maximum_preparation_seconds": 300,
+    "maximum_registered_execution_seconds": 600,
+    "maximum_new_registered_jobs": 1,
+    "maximum_registered_CPU_core_seconds": 60,
+    "maximum_administrative_CPU_core_seconds": 5,
+    "maximum_process_RSS_bytes": 1073741824,
+    "maximum_new_retained_bytes": 50000000,
+    "maximum_new_peak_storage_bytes": 50000000,
+    "maximum_existing_native_records": 320,
+    "maximum_existing_base_scenarios": 20,
+    "maximum_existing_eight_arm_blocks": 40,
+    "maximum_existing_physics_step_records": 921600,
+    "maximum_existing_initial_state_records": 320,
+    "maximum_existing_measurement_opportunities": 92160,
+    "maximum_existing_inner_control_records": 169262,
+    "maximum_existing_outer_control_records": 42336,
+    "maximum_existing_online_fit_records": 15456,
+    "maximum_preview_state_rows": 42336,
+    "maximum_consumed_preview_node_checks": 508032,
+    "maximum_fixed_common_state_diagnostic_blocks": 40,
+    "maximum_shadow_reference_node_evaluations": 1920,
+    "maximum_first_independent_task_scores": 320,
+    "maximum_fixed_audit_fixture_cases": 32,
+    "maximum_bootstrap_replicates": 10000,
+    "maximum_leave_one_scenario_checks": 20,
+    "maximum_new_world_initializations": 0,
+    "maximum_new_physical_starts": 0,
+    "maximum_new_physics_steps": 0,
+    "maximum_new_platform_drive_updates": 0,
+    "maximum_historical_physics_reruns": 0,
+    "maximum_historical_controller_replays": 0,
+    "maximum_historical_estimator_replays": 0,
+    "maximum_historical_native_rescoring": 0,
+    "maximum_new_SLSQP_calls": 0,
+    "maximum_new_optimizer_calls": 0,
+    "maximum_new_model_fits": 0,
+    "maximum_new_SVD_fits": 0,
+    "maximum_new_QR_fits": 0,
+    "maximum_new_training_runs": 0,
+    "maximum_parameter_search_trials": 0,
+    "maximum_new_hypothesis_tests": 0,
+    "maximum_GPU_seconds": 0,
+    "maximum_new_dependency_packages": 0,
+    "maximum_new_download_bytes": 0,
+    "maximum_old_sealed_asset_access": 0,
+    "execution_concurrency": 1,
+    "resource_projection": {
+      "remaining_CPU_formula": "F(n,c_max)=1.5*n*c_max+4+10",
+      "remaining_wall_formula": "W(n,w_max)=1.5*n*w_max+90",
+      "definition": "n为尚未完成独立审计的基础场景数量；c_max及w_max取本次已完整处理场景的最大实测成本。",
+      "guard": "每完成一个基础场景重新计算。实际累计计费加剩余保守预算不得超过60核秒，剩余正式墙钟必须能够覆盖全部固定场景和最终审计。",
+      "important_boundary": "实际进程CPU与登记计费CPU分别记录。若计费系统存在额外开销，必须纳入硬帽保护，不将进程CPU直接冒充计费CPU。"
+    },
+    "storage_policy": "逐场景直接读取原压缩归档，完成核验后释放原始数组。只保留新的独立评分、状态分类、差异见证、身份统计和证据索引，不复制原320条完整轨迹。",
+    "resource_rationale": "接受用户提出的60核秒、30分钟和50MB新增存储预算。当前只需审计及原统计补完，不需要再次承担真实物理成本。实际可行性仍须由首完整场景测量验证。",
+    "old_unused_budget_transfer": 0,
+    "maximum_additional_technical_recoveries": 0
+  },
+  "stop_conditions": [
+    "修订审计谓词无法由实际原科学源码证明。",
+    "原320条名单、身份或文件SHA256出现冲突。",
+    "实际原始归档发生未经授权的修改。",
+    "必要的恢复状态、合法系数、实际消费目标或原评分字段无法辨识。",
+    "发现真正的预测传播、共同前缀、信息权限或科学干预合同冲突。",
+    "发现原生评分与独立评分存在无法解释的不一致。",
+    "发现存在必须重新拟合、重放控制器或重新飞行才能解决的缺项。",
+    "发现严重安全事件或其他原安全合同冲突。",
+    "触发CPU、时间、RSS或存储硬帽。",
+    "完成全部320条独立审计和原冻结统计。"
+  ],
+  "outcome_policy": {
+    "corrected_predicate_admission_failure": {
+      "status": "BLOCKED_LF_R02_AUDIT_STATE_CLASSIFICATION",
+      "action": "保留原失败及本轮真实源码或状态缺项。停止，不追加另一审计修补登记。"
+    },
+    "actual_scientific_integrity_failure": {
+      "status": "FAIL_LF_R02_INDEPENDENT_CAUSAL_OR_SCORING_INTEGRITY",
+      "action": "保留最小实际反例及全部已处理分母。不得将真正的数据冲突解释为新的普通审计误判，不修改原科学门。"
+    },
+    "complete_audit": {
+      "status": "COMPLETE_ORIGINAL_CHANNEL_FACTORIAL_INDEPENDENT_ANALYSIS",
+      "action": "根据LF_DECISION_002原全部G0至G7和竞争解释作实际机器判定。",
+      "important_boundary": "审计技术恢复成功不等于速度通道主导假设通过。必须分别报告技术完整性与科学结果。"
+    },
+    "scientific_result_interpretation": {
+      "G4_fail": "原运动与预测算子效应缺少充分新人口重复支持，不强行建立通道来源解释。",
+      "G5_fail": "原速度通道主导假设不获支持，完整保留位置、速度、联合依赖、抵消及其他竞争解释。",
+      "G5_pass_G6_fail": "接受限定任务通道效应，但不宣称已经建立实际触地前机制。",
+      "all_original_gates_pass": "接受指定原生仿真合同下的速度预测通道因果开发机制证据，仍不自动认定普适主导作用或新算法。"
+    },
+    "resource_stop": {
+      "status": "STOP_LF_R02_AUDIT_RECOVERY_RESOURCE_OR_DEADLINE",
+      "action": "保留真实独立完成和未完成分母，不以已审计子集重新定义原主要结果，不追加登记。"
+    },
+    "automatic_followup_execution": false,
+    "LF_R03_authorization": "NOT_AUTHORIZED"
+  },
+  "publication_judgment": {
+    "R01_contribution": "PRESERVED_LIMITED_DEADLINE_MECHANISM_EVIDENCE",
+    "R02_scientific_effect": "NOT_YET_ADJUDICATED",
+    "R02_current_originality": "NOT_ESTABLISHED",
+    "ruling": "当前没有理由否定原八臂设计的研究价值，也没有理由提前认定该设计已经形成新的论文贡献。是否能够将时限评价机制进一步推进至位置速度控制通道机制，完全取决于原320条记录的实际独立因子分析。",
+    "possible_contribution_if_supported": "在固定民用移动平台着陆控制器中，借助共同下降前态上的位置速度预测通道独立干预，区分真实触地前控制作用与评价时钟的完整任务放大。",
+    "not_counted_as_originality": [
+      "修复审计器。",
+      "增加一个状态分类标签。",
+      "既有谐波函数的解析计算。",
+      "位置速度目标的代数分解。",
+      "尚未独立核验的任务成功结果。"
+    ],
+    "new_literature_verification_performed": false,
+    "literature_ruling": "本次只裁决技术审计接续，不重新开展最近邻检索。LF_DECISION_002的已有文献和原创性边界保持。",
+    "formal_manuscript_authorized": false
+  },
+  "historical_ledger": {
+    "previous_unique_native_tasks": 2424,
+    "R02_new_physically_completed_tasks": 320,
+    "reported_cumulative_unique_native_tasks": 2744,
+    "previous_base_scenarios": 158,
+    "R02_new_base_scenarios": 20,
+    "reported_cumulative_base_scenarios": 178,
+    "population_accounting_boundary": "上述累计数依据本地报告及新身份准入结果推导。本轮仍需通过已有唯一任务索引确认320条与原2424条不存在重复，不需要重新读取全部历史轨迹。",
+    "R02_E01_original_execution": {
+      "registered_jobs": 1,
+      "exit_code": 1,
+      "physically_completed_tasks": 320,
+      "physics_steps": 921600,
+      "native_MPC_solves": 42336,
+      "actual_inner_control_calls": 169262,
+      "online_original_fits": 15456,
+      "measured_registered_process_CPU_seconds": 155.078125,
+      "registered_charged_CPU_seconds": null,
+      "registered_wall_seconds": 159.516,
+      "peak_memory_bytes": 126144512,
+      "retained_bytes_at_sampling": 246847056,
+      "independently_scored_tasks_committed": 0,
+      "independently_audited_eight_arm_blocks_committed": 0,
+      "GPU_seconds": 0,
+      "training_runs": 0
+    },
+    "new_audit_accounting_policy": [
+      "原320条物理成本完整保留。",
+      "新审计的实际CPU、登记计费、墙钟、内存及新增文件量独立追加。",
+      "新审计不会增加唯一物理任务数或独立基础场景数。",
+      "报告中没有提供的原登记计费CPU不能擅自填成155.078125。",
+      "未知行政消耗不得记为零。",
+      "原技术失败不会因新审计成功而被删除。"
+    ],
+    "running_scientific_jobs": 0,
+    "old_M04_status": "CLOSED_UNCHANGED",
+    "old_sealed_assets": "PRESERVED_UNACCESSED"
+  },
+  "artifact_requirements": {
+    "unique_next_report_id": "LANDING_FOLLOWUP_R02_A01_REPORT_001",
+    "required_deliverables": [
+      "LF_DECISION_003及实际新审计冻结SHA256。",
+      "原R02执行失败、原科学冻结及完整原始名单。",
+      "原审计器与修订审计器的最小diff及真实哈希。",
+      "实际applied、channel_use、回归及恢复状态语义说明。",
+      "tick1500原失败见证的源精确修正核验。",
+      "320份原归档及元数据SHA256核验表。",
+      "全部42,336个原外环的预测状态分类。",
+      "真实H、原基线、共同C前段及指定后段目标核验结果。",
+      "全部真实共同前缀和实际通道干预证据。",
+      "320条首次独立任务评分及原评分一致性。",
+      "完整Y与Q的八臂结果、毛增毛失及身份级分母。",
+      "I_full、I_v、I_p、I_joint及原精确分解核验。",
+      "固定10000次身份重采样和20次留一结果。",
+      "全部严格机制见证、联合依赖及反向案例。",
+      "原G0至G7实际最终机器判定。",
+      "原物理登记与新只读登记的独立资源账。",
+      "零新增物理、估计器重放、重新拟合及优化证明。",
+      "唯一下一科学建议。"
+    ]
+  },
+  "verification_and_disclosure": {
+    "limitations": [
+      "本次裁决依据用户提供的完整执行报告、具体失败记录及源码分支说明，没有直接访问本地审计器或320份原生NPZ。",
+      "tick1500见证足以支持有条件的最小修复授权，但尚不足以独立证明全部实际运行记录正确。",
+      "本次将applied等于0拆分为不同真实消费状态，属于审计语义修正；最终分类必须以原真实源码为准。",
+      "本次明确修订了LF_DECISION_002原禁止额外技术恢复的执行条款，但没有修改原科学判据。",
+      "本次不允许重新拟合；若现有独立核验确有无法利用已保存信息完成的必要检查，必须明确报告阻塞。",
+      "60核秒预算为新裁决冻结的审计上限，不保证实际所有记录能够在该预算内处理。",
+      "目前原速度通道主导、位置通道主导及触地前机制均没有独立科学结果。",
+      "本次没有重新核查文献或增加新原创性证据。",
+      "原M04论文、原正式失败判定、C3及既有敏感性实验保持不变。"
+    ]
+  },
+  "research_governance": {
+    "execution_authority": "EXISTING_LOCAL_CODEX_ONLY",
+    "authorized_read_only_audit_recoveries": 1,
+    "authorized_new_scientific_experiments": 0,
+    "authorized_new_native_tasks": 0,
+    "authorized_new_training_runs": 0,
+    "second_executor_authorized": false,
+    "automatic_followup_execution": false,
+    "further_technical_recovery_authorized": false,
+    "restrictions": [
+      "不重飞原320条任务。",
+      "不重开旧M04、W02或R112。",
+      "不重跑C3及原敏感性实验。",
+      "不改变原科学干预、名单及主要假设。",
+      "不放宽原科学门或原数值校验精度。",
+      "不将恢复前合法H当作原基线回退。",
+      "不重新拟合原H系数。",
+      "不重新执行原控制器、估计器或物理世界。",
+      "不依据未核验结果决定审计范围。",
+      "不删除原失败及其资源费用。",
+      "不自动启动LF-R03。"
+    ]
+  },
+  "final_state": {
+    "M04": "CLOSED_UNCHANGED",
+    "LANDING_FOLLOWUP_20261130": "ACTIVE_PENDING_R02_INDEPENDENT_AUDIT",
+    "LF-R01-A01": "CLOSED_PASS_DEADLINE_ONLY_EXPLANATION_WITH_EVENT_LOCALIZATION",
+    "LF-R02-E01": "PHYSICAL_EXECUTION_COMPLETE_ORIGINAL_INDEPENDENT_AUDIT_FAILED_PRESERVED",
+    "LF-R02-A01": "CONDITIONAL_AUTHORIZED_SINGLE_READ_ONLY_AUDIT_RECOVERY",
+    "LF-R03": "NOT_AUTHORIZED",
+    "scientific_dispatch": "LF_R02_READ_ONLY_AUDIT_ONLY",
+    "existing_native_tasks_to_audit": 320,
+    "existing_eight_arm_blocks_to_audit": 40,
+    "maximum_new_registered_jobs": 1,
+    "maximum_registered_CPU_core_seconds": 60,
+    "maximum_total_elapsed_seconds": 1800,
+    "new_physics_authorized": 0,
+    "new_fitting_authorized": 0,
+    "velocity_preview_channel_dominance": "NOT_YET_ADJUDICATED",
+    "position_preview_channel_dominance": "NOT_YET_ADJUDICATED",
+    "actual_precontact_channel_mechanism": "NOT_YET_ADJUDICATED",
+    "new_algorithmic_novelty": "NOT_ESTABLISHED",
+    "formal_manuscript_authorized": false,
+    "scientific_judgment": "批准一次只读审计接续。这一轮与此前没有实际启动物理的工程失败不同：320条原生任务已经全部完成，真实计算成本已经发生，科学结果却因独立审计错误而尚未取得。当前最高信息价值的动作显然是完成这批记录的独立核验。核心修正是承认applied等于0并不是唯一的预测来源编码，必须依据真实激活、拟合、恢复和消费时钟区分原基线、合法H、共同C前段和指定后段通道。只允许利用已保存系数进行代数验证，不允许重新拟合或补飞。完整审计之后，仍严格使用LF_DECISION_002的原科学判据。如果速度主导成立，就接受限定机制证据；如果位置主导、双通道依赖、抵消或无材料性作用出现，就如实接受竞争结果或反证。技术恢复不能成为改变科学标准的理由。此次唯一授权为LF-R02-A01，完成后返回网页进行真实科研裁决。"
+  }
+}

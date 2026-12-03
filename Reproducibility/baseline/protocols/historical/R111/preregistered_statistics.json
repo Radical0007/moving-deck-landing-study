@@ -1,0 +1,238 @@
+{
+  "gates": {
+    "G0_SOURCE_AND_PRIVILEGE_ISOLATION": {
+      "conditions": [
+        "真实R110运动及控制实现保持。",
+        "K解析位移原函数、速度导数及各预测时钟可由真实源核验。",
+        "K只替换未来传播余项。",
+        "C/V没有获得新增特权信息。",
+        "原回退、估计、监督及完整任务评分保持。",
+        "全部120条固定路线及资源准入通过。",
+        "实际正式入口和全部固定数字夹具通过。"
+      ]
+    },
+    "G1_COMPLETE_POPULATION": {
+      "condition": "120/120真实原生任务、20/20完整六臂区块、10个新基础身份及全部独立评分。"
+    },
+    "G2_COMMON_PREFIX_AND_CAUSAL_INTEGRITY": {
+      "condition": "全部六臂共同下降前态、原外生运动、后段作用时钟、唯一传播变化及特权隔离全部核验。"
+    },
+    "G3_ACTUAL_INTERVENTION_SUPPORT": {
+      "conditions": [
+        "至少16/20个区块实际触发后段干预，覆盖至少8个身份。",
+        "至少12个区块在六臂共同观察窗中完成原120tick运动过渡。",
+        "至少8个身份具有材料性真实N/L运动差异，沿用R110尺度。",
+        "至少8个身份的L运动C/K对出现真实不同消费目标。",
+        "至少7个身份出现真实不同应用水平命令。",
+        "全部无触发及原回退病例仍进入完整任务分母。"
+      ]
+    },
+    "G4_PREDICTION_MANIPULATION_SUCCESS": {
+      "conditions": [
+        "L运动的LC主要同输入评价至少覆盖12个区块及8个独立身份。",
+        "K相对于C的120tick主要归一化损失至少降低20%。",
+        "绝对归一化损失改善至少0.02。",
+        "至少6个不同身份具有K相对C的真实预测改善。",
+        "位置或速度分项均不得相对C恶化超过5%；C分项为零时直接报告绝对误差，不伪造相对改善。",
+        "K的主要综合损失不高于同输入V。",
+        "在LK事实轨迹上的固定同输入评价中，K相对C的综合损失仍至少降低10%，覆盖至少6个身份。",
+        "传播余项误差与完整预测误差均报告，不能只选择有利口径。"
+      ],
+      "failure_status": "KNOWN_COMMAND_RESIDUAL_DID_NOT_ESTABLISH_PREDICTION_MANIPULATION",
+      "important_boundary": "G4失败意味着当前驱动余项没有建立所需真实预测改善，不允许据此判断改善预测不能修复任务。"
+    },
+    "G5_REPLICATED_LEGAL_EFFECT_AND_REPAIR_HEADROOM": {
+      "conditions": [
+        "在L运动中LV相对LC完整任务净增至少2/20。",
+        "LV独占成功至少覆盖3个不同基础身份。",
+        "在N运动中NV相对NC完整任务净损失至少2/20，覆盖至少2个反向身份。",
+        "合法C/V任务交互至少0.20。",
+        "至少3个不同L运动修复机会身份具有G4同口径可核验的实际局部预测改善。"
+      ],
+      "important_boundary": "G5只用于确认本次新人口存在足够诊断机会，不是对R110原G4的重新确认，也不会改变原反号门失败。"
+    },
+    "G6_REPEATED_TASK_REPAIR": {
+      "conditions": [
+        "LK相对LC完整任务净增至少3/20。",
+        "毛恢复覆盖至少3个不同基础身份。",
+        "毛损失不超过1/20。",
+        "在具有实际预测改善的LV独占成功机会中，至少三分之二也被LK完成。",
+        "上述修复至少覆盖2个不同独立身份。",
+        "LK相对LV的全部固定任务净差不为负，毛损失不超过2例。",
+        "至少2个不同身份具有完整strict_K_repair_chain。"
+      ],
+      "pass_interpretation": "在本次指定运动条件下，已知驱动传播余项能够同时改善实际预测及完整任务，并修复多个真实监督恢复损失。支持传播项是可操纵的任务损失来源。",
+      "failure_interpretation": "G6失败不能自动解释为预测误差完全无关。必须按照独立预定的持续损失判据区分阴性、混合结果与支持不足。"
+    },
+    "G7_SAFETY_SCOPE_AND_EVIDENCE": {
+      "conditions": [
+        "全部120条真实任务保持原合法信息、安全监督及物理合同。",
+        "全部120条无严重安全事件。",
+        "所有固定分母、独立评分、预测冻结及实际命令完整。",
+        "N运动中的K收益、损害及全部反例单列。",
+        "不将特权诊断成果冒充公平算法性能。",
+        "资源账、原技术失败及标准JSON写盘回读完整。"
+      ]
+    },
+    "separate_persistence_gate_P": {
+      "required_preconditions": [
+        "G0",
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5",
+        "G7"
+      ],
+      "conditions": [
+        "在具有真实预测改善的LV独占成功机会中，至少三分之二仍未被LK完成。",
+        "持续失败覆盖至少2个不同独立身份。",
+        "LK相对LC的全部固定任务净增不超过1/20。",
+        "至少2个不同身份具有strict_persistence_chain。",
+        "不能由缺少真实K命令作用、原数值回退或预测评价缺失解释全部持续损失。"
+      ],
+      "pass_interpretation": "当前特权传播改善未达到预设任务修复尺度，并保留重复监督损失。支持本次指定传播误差修正不足以解释或解决观察到的任务问题。",
+      "important_boundary": "P不是对所有可能正确预测器的数学反证，也不是统计等效检验。不能据此断言任意预测精度改善均无任务价值。"
+    },
+    "threshold_disclosure": "本次20%预测改善、3/20任务净增、三分之二修复或持续失败，以及跨身份覆盖门均为事前新增的机制淘汰尺度，不是统计功效设计或R109/R110正式确认门的修订。"
+  },
+  "evaluation": {
+    "purpose": "在评价K是否修复任务之前，独立证明该传播干预确实改善了真实未来平台预测。",
+    "primary_population": "L运动条件下20个固定区块的原LC轨迹。",
+    "fixed_landmarks": {
+      "offsets_after_tB_ticks": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100
+      ],
+      "primary_forecast_horizon_ticks": 120,
+      "secondary_forecast_horizon_ticks": [
+        20,
+        240
+      ]
+    },
+    "same_input_shadow_comparison": [
+      "在每个固定LC地标保存当时原合法p_hat、v_hat、a_hat。",
+      "用同一个当前输入纯算术计算C、V、K三个预测。",
+      "不重新执行估计器、控制器或MPC。",
+      "全部影子预测在对应真实未来状态被用于评价之前冻结。",
+      "之后对同一LC真实平台未来状态计算预测误差。"
+    ],
+    "eligibility": [
+      "地标处已经实际进入后段。",
+      "当前合法拟合及原预测节点可识别。",
+      "预测目标时钟不晚于2724。",
+      "从地标至预测目标时钟尚未发生能够改变平台运动的实际接触或其他竞争事件。",
+      "原数值回退地标单独报告，不伪装为有效传播干预。"
+    ],
+    "reason_for_LC_anchor": "使用固定LC事实轨迹作为主要同输入评价人口，避免以LK是否成功或更早接触决定主要预测评价样本。",
+    "secondary_fixed_checks": [
+      "在LK事实轨迹的相同固定地标上，再计算同输入C/V/K影子预测，以核对实际K运行状态中的改善是否保持。",
+      "对NC及NK执行完全相同的固定地标评价。",
+      "单独报告三臂共同观察窗内实际消费预测的质量。",
+      "共同窗诊断不得替代固定事实轨迹上的主要同输入评价。"
+    ],
+    "prediction_metrics": {
+      "full_position_error": "norm(p_pred-p_actual_future)",
+      "full_velocity_error": "norm(v_pred-v_actual_future)",
+      "primary_normalized_loss": "0.5*((norm(p_pred-p_actual_future)/0.18)^2+(norm(v_pred-v_actual_future)/0.30)^2)",
+      "propagation_residual_error": "离线使用实际当前平台p和v剥离即时锚点误差，分别评价各预测余项与真实未来相对当前线性传播余项的误差。",
+      "normalization_boundary": "0.18米及0.30米每秒仅作为预先固定的原守卫量纲尺度，不将预测损失解释为安全证书或实际接触评分。"
+    },
+    "aggregation": "固定时距内先在地标平均，再按合同及基础身份等权。所有模型共享完全相同的有效地标集合。",
+    "required_missing_data_reporting": [
+      "缺少当前合法拟合。",
+      "原共同回退。",
+      "预测时距超过原期限。",
+      "实际提前接触。",
+      "平台状态缺项。",
+      "任何竞争终止。"
+    ],
+    "important_boundary": "相对于LC的同输入预测改善不能单独证明实际LK闭环全过程拥有更低预测误差。因此必须同时报告LK状态中的同输入质量和真实消费预测诊断。"
+  },
+  "statistics": {
+    "independent_unit": "基础身份。",
+    "primary_task_denominator": 20,
+    "aggregation": "同一基础身份内EE、LL等权，再按10个基础身份等权。",
+    "bootstrap_replicates": 10000,
+    "analysis_seed": 111128,
+    "resampling": "每次重采样完整基础身份，保留其两个合同及全部六臂。",
+    "required_descriptive_intervals": [
+      "合法delta_N与delta_L。",
+      "合法运动交互。",
+      "K_effect_N与K_effect_L。",
+      "K_vs_V_N与K_vs_V_L。",
+      "同输入预测损失改善。",
+      "C/K及C/V实际退出差。"
+    ],
+    "leave_one_identity_checks": 10,
+    "required_reporting": [
+      "全部20个六臂区块的实际结果。",
+      "全部任务毛增、毛失、净差及身份支持。",
+      "主要LC及LK影子预测的固定共同输入分母。",
+      "完整预测误差和锚点剥离后的传播误差。",
+      "K修复机会、实际修复及持续失败。",
+      "所有无触发、退化和名义损害。",
+      "EE与LL分别描述。",
+      "全部留一及固定重采样结果。"
+    ],
+    "inferential_boundary": "本轮不是正式显著性确认。区间及身份敏感性只描述当前新人工干预人口，不用于事后改变主要科学门。"
+  },
+  "K": {
+    "id": "K_ANCHORED_KNOWN_COMMAND_RESIDUAL",
+    "common_current_state": "每个外环使用该臂原合法流程产生的拟合p_hat、v_hat、a_hat及原即时估计协方差。",
+    "C": {
+      "p": "p_hat+h*v_hat+0.5*h^2*a_hat",
+      "v": "v_hat+h*a_hat"
+    },
+    "V": {
+      "p": "p_hat+h*v_hat",
+      "v": "v_hat"
+    },
+    "K": {
+      "command_position_residual": "r_p(t,h)=x_cmd(t+h)-x_cmd(t)-h*v_cmd(t)",
+      "command_velocity_residual": "r_v(t,h)=v_cmd(t+h)-v_cmd(t)",
+      "p": "p_hat+h*v_hat+r_p(t,h)",
+      "v": "v_hat+r_v(t,h)"
+    },
+    "command_definition": "x_cmd是冻结外生速度驱动对应的解析位移原函数，不是仿真中的真实平台位置；v_cmd是其一致的一阶导数。",
+    "axis_contract": [
+      "仅在原真实平台周期驱动对应的运动轴上添加余项。",
+      "其余原确定性恒速分量的余项为零。",
+      "若原实际C/V对非运动轴另有传播分量，必须按真实源码明确固定保留方式，不擅自修改其他坐标。",
+      "漂移分量沿原绝对时钟计算，其恒速余项解析消去。"
+    ],
+    "anchor_contract": [
+      "h=0时K严格返回原p_hat和v_hat。",
+      "不得使用真实当前位置代替p_hat。",
+      "不得使用真实当前速度代替v_hat。",
+      "不得修改原MMAE成员、权重及协方差。",
+      "不得修改监督器当前合法资格输入。",
+      "在原C/V正常传播未获准而使用共同回退时，K必须执行同一原回退。"
+    ],
+    "privileged_information_allowed": [
+      "当前绝对物理时钟。",
+      "预先冻结的外生驱动函数及其参数。",
+      "该次已实际发生的共同tB。",
+      "N/L指定运动干预的预定解析未来命令。"
+    ],
+    "privileged_information_forbidden": [
+      "未来真实平台位置及速度。",
+      "未来真实自机状态。",
+      "未来真实观测、噪声样本或测量采用结果。",
+      "未来真实监督模式、碰撞及接触时钟。",
+      "任一其他臂的轨迹或任务结果。",
+      "原始真实平台当前状态替换合法估计。",
+      "根据实际预测误差在线调整余项。"
+    ],
+    "source_isolation": "外生解析余项通过唯一只读接口提供给K的未来目标生成器。该接口不得进入估计器、监督器、MPC约束、物理参数或评分。C/V必须无法访问此接口。",
+    "important_boundary": "六臂仅在共同tB快照和各自后续同输入影子比较中具有相同当前估计。真实闭环分叉以后，各臂合法估计可以自然变化，不强制从另一臂复制状态。",
+    "no_future_physical_oracle": true,
+    "no_new_estimator": true,
+    "no_new_optimizer": true
+  },
+  "fixed_propagation_choice": "Only x replaced in K; fitted C y continuation retained. Components are identity-equal mean norms."
+}

@@ -1,0 +1,19 @@
+{
+  "original_C": true,
+  "original_V": true,
+  "isolated_position": true,
+  "isolated_velocity": true,
+  "zero_accel": true,
+  "zero_time": true,
+  "gradient": true,
+  "ratio": true,
+  "weights_constraints": true,
+  "unchanged_fallback": true,
+  "latch": true,
+  "no_relatch": true,
+  "native_motion": true,
+  "factorial": true,
+  "support_clock": true,
+  "wall_column_excluded": true,
+  "entry_no_world": true
+}

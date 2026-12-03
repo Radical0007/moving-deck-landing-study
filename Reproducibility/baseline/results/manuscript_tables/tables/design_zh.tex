@@ -1,0 +1,19 @@
+\begin{table}[!htbp]
+\caption{仿真航次分配。括号标出复用场景。\label{tab:design}}
+\begin{adjustwidth}{-\extralength}{0cm}
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrll@{}}
+\toprule
+实验 & 场景数 & 航次数 & 分支 & 干预因素 \\
+\midrule
+A1 / A2 & 18 / 40 & 144 / 480 & $t_R$ & 拟合历史 / 预测传播 \\
+B0 / B1 & 10 / 30 & 80 / 240 & $t_B$ & 进近与下降预测策略 \\
+C1 / C2 & 10 / 10 & 80 / 80 & $t_B$ & 运动与预测策略交互 \\
+D & (C2) & +40 & $t_B$ & 未来驱动指令 \\
+C3 & 40 & 320 & $t_B$ & 独立确认 \\
+S1--S6 & (C3 子集) & +960 & $t_B$ & 监督参数敏感性 \\
+\bottomrule
+\end{tabular*}
+\end{adjustwidth}
+\end{table}

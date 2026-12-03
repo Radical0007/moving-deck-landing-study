@@ -1,0 +1,18 @@
+{
+  "00": true,
+  "10": true,
+  "01": true,
+  "11": true,
+  "inactive": true,
+  "rejected_both_stages": true,
+  "valid_H_zero_applied": true,
+  "recovered_and_tD_C": true,
+  "tB_uses_assigned": true,
+  "reject_wrong_H": true,
+  "reject_wrong_fallback": true,
+  "reject_marker": true,
+  "reject_missing_coefficient": true,
+  "reject_outside_frozen_precision": true,
+  "no_trigger": true,
+  "zero_acceleration": true
+}

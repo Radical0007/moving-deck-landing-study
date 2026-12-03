@@ -1,0 +1,157 @@
+{
+  "DOI": "10.3390/s22176549",
+  "title": [
+    "Visual Servoing Approach to Autonomous UAV Landing on a Moving Vehicle"
+  ],
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-7237-1885",
+      "authenticated-orcid": false,
+      "given": "Azarakhsh",
+      "family": "Keipour",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Robotics AI, Amazon, Arlington, VA 22202, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-0739-9934",
+      "authenticated-orcid": false,
+      "given": "Guilherme A. S.",
+      "family": "Pereira",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Mechanical and Aerospace Engineering, West Virginia University, Morgantown, WV 26506, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-3015-9613",
+      "authenticated-orcid": false,
+      "given": "Rogerio",
+      "family": "Bonatti",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Autonomous Systems Group, Microsoft, Redmond, WA 98052, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Rohit",
+      "family": "Garg",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Gather AI, Pittsburgh, PA 15217, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Puru",
+      "family": "Rastogi",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Mowito, Bengaluru 560091, India"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-3603-585X",
+      "authenticated-orcid": false,
+      "given": "Geetesh",
+      "family": "Dubey",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Gather AI, Pittsburgh, PA 15217, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-8373-4688",
+      "authenticated-orcid": false,
+      "given": "Sebastian",
+      "family": "Scherer",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Robotics Institute, Carnegie Mellon University, Pittsburgh, PA 15213, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2022,
+        8,
+        30
+      ]
+    ]
+  },
+  "published": {
+    "date-parts": [
+      [
+        2022,
+        8,
+        30
+      ]
+    ]
+  },
+  "container-title": [
+    "Sensors"
+  ],
+  "volume": "22",
+  "issue": "17",
+  "page": "6549",
+  "article-number": null,
+  "publisher": "MDPI AG",
+  "URL": "https://doi.org/10.3390/s22176549"
+}

@@ -1,0 +1,14 @@
+{
+  "unique_flights": 2424,
+  "numerical_audit_rows": 59,
+  "recorded_prefix_blocks": 752,
+  "internal_replay_blocks": 520,
+  "deadline_flight_comparisons": 480,
+  "deadline_fields": 23,
+  "horizon_ticks_scored": 481,
+  "scalar_score_rows": 2640,
+  "coverage_rows": 1336,
+  "F2_exits_recomputed": 809,
+  "ramp_flights_with_contact": 1528,
+  "new_severe": 0
+}

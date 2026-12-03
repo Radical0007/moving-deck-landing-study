@@ -1,0 +1,11 @@
+{
+  "python": "3.11.18",
+  "platform": "Windows x86_64",
+  "quadrotor_upstream_commit": "781e4340fd1a83d643ae8f874b9ec0172d0a99d3",
+  "historical_repo_commit": "f7610b437413b5500b2d18c6640aa81612e1a8eb",
+  "numerical_versions_file": "requirements.txt",
+  "bullet": "3.2.5",
+  "cpu": "Intel Core i5-14600KF",
+  "worker_processes": 6,
+  "blas_threads_per_worker": 1
+}

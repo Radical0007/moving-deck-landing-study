@@ -1,0 +1,1654 @@
+{
+  "prediction": {
+    "LC": {
+      "20": {
+        "blocks": 20,
+        "identities": 10,
+        "landmarks": 120,
+        "improved_ids": [
+          111201,
+          111202,
+          111203,
+          111204,
+          111205,
+          111206,
+          111207,
+          111208,
+          111209,
+          111210
+        ],
+        "model_metrics": {
+          "C": {
+            "normalized": 0.00259567918268397,
+            "position": 0.005838405025155709,
+            "velocity": 0.015305788729124076,
+            "residual_position": 0.00019103266906017472,
+            "residual_velocity": 0.005305147523901208
+          },
+          "V": {
+            "normalized": 0.005580463986544257,
+            "position": 0.006031082286247976,
+            "velocity": 0.026699674057024808,
+            "residual_position": 0.0010999031602427914,
+            "residual_velocity": 0.02492079770248947
+          },
+          "K": {
+            "normalized": 0.0018484688943361566,
+            "position": 0.005799697825996198,
+            "velocity": 0.011631717323645091,
+            "residual_position": 6.165737676868257e-05,
+            "residual_velocity": 0.0005676142334468455
+          }
+        },
+        "absolute_improvement": 0.0007472102883478134,
+        "relative_improvement": 0.28786696496721415
+      },
+      "120": {
+        "blocks": 20,
+        "identities": 10,
+        "landmarks": 115,
+        "improved_ids": [
+          111201,
+          111202,
+          111203,
+          111204,
+          111205,
+          111206,
+          111207,
+          111208,
+          111209,
+          111210
+        ],
+        "model_metrics": {
+          "C": {
+            "normalized": 0.04231477905141578,
+            "position": 0.018841974415387704,
+            "velocity": 0.07158273894498021,
+            "residual_position": 0.013148978730463048,
+            "residual_velocity": 0.06493368437696335
+          },
+          "V": {
+            "normalized": 0.13970589457850086,
+            "position": 0.035579238248808744,
+            "velocity": 0.12854751729891542,
+            "residual_position": 0.03404828790101926,
+            "residual_velocity": 0.12869872717514622
+          },
+          "K": {
+            "normalized": 0.0028530846375775004,
+            "position": 0.009535916427133622,
+            "velocity": 0.010578027746602587,
+            "residual_position": 0.0008982235229142377,
+            "residual_velocity": 0.0032136258854470953
+          }
+        },
+        "absolute_improvement": 0.039461694413838275,
+        "relative_improvement": 0.9325747480777158
+      },
+      "240": {
+        "blocks": 19,
+        "identities": 10,
+        "landmarks": 114,
+        "improved_ids": [
+          111201,
+          111202,
+          111203,
+          111204,
+          111205,
+          111206,
+          111207,
+          111208,
+          111209,
+          111210
+        ],
+        "model_metrics": {
+          "C": {
+            "normalized": 0.43864928980281837,
+            "position": 0.08227390224107306,
+            "velocity": 0.2114929667537945,
+            "residual_position": 0.07496345156364648,
+            "residual_velocity": 0.20537128538177835
+          },
+          "V": {
+            "normalized": 0.6683773327622156,
+            "position": 0.12660130321690455,
+            "velocity": 0.2256860788074969,
+            "residual_position": 0.12417906984052522,
+            "residual_velocity": 0.22336876660958108
+          },
+          "K": {
+            "normalized": 0.005236180368185181,
+            "position": 0.013988040026501725,
+            "velocity": 0.010983336424679146,
+            "residual_position": 0.003617607246894887,
+            "residual_velocity": 0.0070728184872002635
+          }
+        },
+        "absolute_improvement": 0.4334131094346332,
+        "relative_improvement": 0.988062945752086
+      }
+    },
+    "LK": {
+      "20": {
+        "blocks": 20,
+        "identities": 10,
+        "landmarks": 120,
+        "improved_ids": [
+          111201,
+          111202,
+          111203,
+          111204,
+          111205,
+          111206,
+          111207,
+          111208,
+          111209,
+          111210
+        ],
+        "model_metrics": {
+          "C": {
+            "normalized": 0.00259567918268397,
+            "position": 0.005838405025155709,
+            "velocity": 0.015305788729124076,
+            "residual_position": 0.00019103266906017472,
+            "residual_velocity": 0.005305147523901208
+          },
+          "V": {
+            "normalized": 0.005580463986544257,
+            "position": 0.006031082286247976,
+            "velocity": 0.026699674057024808,
+            "residual_position": 0.0010999031602427914,
+            "residual_velocity": 0.02492079770248947
+          },
+          "K": {
+            "normalized": 0.0018484688943361566,
+            "position": 0.005799697825996198,
+            "velocity": 0.011631717323645091,
+            "residual_position": 6.165737676868256e-05,
+            "residual_velocity": 0.0005676142334468455
+          }
+        },
+        "absolute_improvement": 0.0007472102883478134,
+        "relative_improvement": 0.28786696496721415
+      },
+      "120": {
+        "blocks": 20,
+        "identities": 10,
+        "landmarks": 115,
+        "improved_ids": [
+          111201,
+          111202,
+          111203,
+          111204,
+          111205,
+          111206,
+          111207,
+          111208,
+          111209,
+          111210
+        ],
+        "model_metrics": {
+          "C": {
+            "normalized": 0.04231477905141578,
+            "position": 0.018841974415387704,
+            "velocity": 0.07158273894498021,
+            "residual_position": 0.013148978730463048,
+            "residual_velocity": 0.06493368437696335
+          },
+          "V": {
+            "normalized": 0.13970589457850086,
+            "position": 0.035579238248808744,
+            "velocity": 0.12854751729891542,
+            "residual_position": 0.03404828790101926,
+            "residual_velocity": 0.12869872717514622
+          },
+          "K": {
+            "normalized": 0.002853084637577501,
+            "position": 0.009535916427133622,
+            "velocity": 0.010578027746602587,
+            "residual_position": 0.0008982235229142377,
+            "residual_velocity": 0.0032136258854470953
+          }
+        },
+        "absolute_improvement": 0.039461694413838275,
+        "relative_improvement": 0.9325747480777158
+      },
+      "240": {
+        "blocks": 19,
+        "identities": 10,
+        "landmarks": 114,
+        "improved_ids": [
+          111201,
+          111202,
+          111203,
+          111204,
+          111205,
+          111206,
+          111207,
+          111208,
+          111209,
+          111210
+        ],
+        "model_metrics": {
+          "C": {
+            "normalized": 0.43864928980281837,
+            "position": 0.08227390224107306,
+            "velocity": 0.2114929667537945,
+            "residual_position": 0.07496345156364648,
+            "residual_velocity": 0.20537128538177835
+          },
+          "V": {
+            "normalized": 0.6683773327622156,
+            "position": 0.12660130321690455,
+            "velocity": 0.2256860788074969,
+            "residual_position": 0.12417906984052522,
+            "residual_velocity": 0.22336876660958108
+          },
+          "K": {
+            "normalized": 0.005236180368185181,
+            "position": 0.013988040026501725,
+            "velocity": 0.010983336424679146,
+            "residual_position": 0.003617607246894887,
+            "residual_velocity": 0.0070728184872002635
+          }
+        },
+        "absolute_improvement": 0.4334131094346332,
+        "relative_improvement": 0.988062945752086
+      }
+    },
+    "NC": {
+      "20": {
+        "blocks": 20,
+        "identities": 10,
+        "landmarks": 120,
+        "improved_ids": [
+          111202,
+          111204,
+          111206,
+          111207,
+          111209,
+          111210
+        ],
+        "model_metrics": {
+          "C": {
+            "normalized": 0.0011146341443912296,
+            "position": 0.005482250929869146,
+            "velocity": 0.007431556968031046,
+            "residual_position": 6.856087035385808e-05,
+            "residual_velocity": 0.0014728471102743203
+          },
+          "V": {
+            "normalized": 0.006088251523729294,
+            "position": 0.0057263818451132025,
+            "velocity": 0.028713571622347046,
+            "residual_position": 0.00122028566667484,
+            "residual_velocity": 0.027791350902880645
+          },
+          "K": {
+            "normalized": 0.0011051958373741481,
+            "position": 0.005486886677855253,
+            "velocity": 0.0072485811046695565,
+            "residual_position": 6.516401511460884e-05,
+            "residual_velocity": 0.0005586600163476638
+          }
+        },
+        "absolute_improvement": 9.43830701708153e-06,
+        "relative_improvement": 0.00846762775442912
+      },
+      "120": {
+        "blocks": 20,
+        "identities": 10,
+        "landmarks": 115,
+        "improved_ids": [
+          111201,
+          111202,
+          111203,
+          111204,
+          111205,
+          111206,
+          111207,
+          111208,
+          111209,
+          111210
+        ],
+        "model_metrics": {
+          "C": {
+            "normalized": 0.022995829597651275,
+            "position": 0.0118480162631769,
+            "velocity": 0.052448913500173555,
+            "residual_position": 0.008549123440615978,
+            "residual_velocity": 0.05184835380771976
+          },
+          "V": {
+            "normalized": 0.18520791738561854,
+            "position": 0.040560966754713976,
+            "velocity": 0.14943383436475352,
+            "residual_position": 0.03911770290224536,
+            "residual_velocity": 0.14958398017669128
+          },
+          "K": {
+            "normalized": 0.0016011221349910472,
+            "position": 0.007581121060555593,
+            "velocity": 0.006532850651190166,
+            "residual_position": 0.0009118176034468668,
+            "residual_velocity": 0.0033424620121815323
+          }
+        },
+        "absolute_improvement": 0.02139470746266023,
+        "relative_improvement": 0.9303733693019459
+      },
+      "240": {
+        "blocks": 19,
+        "identities": 10,
+        "landmarks": 114,
+        "improved_ids": [
+          111201,
+          111202,
+          111203,
+          111204,
+          111205,
+          111206,
+          111207,
+          111208,
+          111209,
+          111210
+        ],
+        "model_metrics": {
+          "C": {
+            "normalized": 0.40170738718208376,
+            "position": 0.06722264202542935,
+            "velocity": 0.20586547832545815,
+            "residual_position": 0.06599374100975304,
+            "residual_velocity": 0.20575645377805815
+          },
+          "V": {
+            "normalized": 0.861140561943271,
+            "position": 0.14418395527062283,
+            "velocity": 0.25620472297805497,
+            "residual_position": 0.1431774881234043,
+            "residual_velocity": 0.2565154669610159
+          },
+          "K": {
+            "normalized": 0.0025745974253157593,
+            "position": 0.009780959145927325,
+            "velocity": 0.007627491725692834,
+            "residual_position": 0.003676640797370483,
+            "residual_velocity": 0.0072635120097800055
+          }
+        },
+        "absolute_improvement": 0.399132789756768,
+        "relative_improvement": 0.9935908636299269
+      }
+    },
+    "NK": {
+      "20": {
+        "blocks": 20,
+        "identities": 10,
+        "landmarks": 120,
+        "improved_ids": [
+          111202,
+          111204,
+          111206,
+          111207,
+          111209,
+          111210
+        ],
+        "model_metrics": {
+          "C": {
+            "normalized": 0.0011146341443912296,
+            "position": 0.005482250929869146,
+            "velocity": 0.0074315569680310474,
+            "residual_position": 6.856087035385808e-05,
+            "residual_velocity": 0.0014728471102743203
+          },
+          "V": {
+            "normalized": 0.006088251523729294,
+            "position": 0.0057263818451132025,
+            "velocity": 0.028713571622347046,
+            "residual_position": 0.00122028566667484,
+            "residual_velocity": 0.027791350902880645
+          },
+          "K": {
+            "normalized": 0.0011051958373741481,
+            "position": 0.005486886677855253,
+            "velocity": 0.0072485811046695565,
+            "residual_position": 6.516401511460885e-05,
+            "residual_velocity": 0.0005586600163476639
+          }
+        },
+        "absolute_improvement": 9.43830701708153e-06,
+        "relative_improvement": 0.00846762775442912
+      },
+      "120": {
+        "blocks": 20,
+        "identities": 10,
+        "landmarks": 115,
+        "improved_ids": [
+          111201,
+          111202,
+          111203,
+          111204,
+          111205,
+          111206,
+          111207,
+          111208,
+          111209,
+          111210
+        ],
+        "model_metrics": {
+          "C": {
+            "normalized": 0.022995829597651275,
+            "position": 0.0118480162631769,
+            "velocity": 0.052448913500173555,
+            "residual_position": 0.008549123440615978,
+            "residual_velocity": 0.05184835380771976
+          },
+          "V": {
+            "normalized": 0.18520791738561854,
+            "position": 0.040560966754713976,
+            "velocity": 0.14943383436475352,
+            "residual_position": 0.03911770290224536,
+            "residual_velocity": 0.14958398017669128
+          },
+          "K": {
+            "normalized": 0.0016011221349910472,
+            "position": 0.007581121060555593,
+            "velocity": 0.006532850651190166,
+            "residual_position": 0.000911817603446867,
+            "residual_velocity": 0.0033424620121815323
+          }
+        },
+        "absolute_improvement": 0.02139470746266023,
+        "relative_improvement": 0.9303733693019459
+      },
+      "240": {
+        "blocks": 19,
+        "identities": 10,
+        "landmarks": 114,
+        "improved_ids": [
+          111201,
+          111202,
+          111203,
+          111204,
+          111205,
+          111206,
+          111207,
+          111208,
+          111209,
+          111210
+        ],
+        "model_metrics": {
+          "C": {
+            "normalized": 0.40170738718208376,
+            "position": 0.06722264202542935,
+            "velocity": 0.20586547832545815,
+            "residual_position": 0.06599374100975304,
+            "residual_velocity": 0.20575645377805815
+          },
+          "V": {
+            "normalized": 0.861140561943271,
+            "position": 0.14418395527062283,
+            "velocity": 0.25620472297805497,
+            "residual_position": 0.1431774881234043,
+            "residual_velocity": 0.2565154669610159
+          },
+          "K": {
+            "normalized": 0.0025745974253157593,
+            "position": 0.009780959145927325,
+            "velocity": 0.007627491725692832,
+            "residual_position": 0.003676640797370483,
+            "residual_velocity": 0.0072635120097800055
+          }
+        },
+        "absolute_improvement": 0.399132789756768,
+        "relative_improvement": 0.9935908636299269
+      }
+    }
+  },
+  "tasks": {
+    "NC": {
+      "n": 20,
+      "success": 15,
+      "timely": 15,
+      "no_contact": 1,
+      "late_qualifying": 4
+    },
+    "NV": {
+      "n": 20,
+      "success": 10,
+      "timely": 10,
+      "no_contact": 8,
+      "late_qualifying": 2
+    },
+    "NK": {
+      "n": 20,
+      "success": 15,
+      "timely": 15,
+      "no_contact": 1,
+      "late_qualifying": 4
+    },
+    "LC": {
+      "n": 20,
+      "success": 10,
+      "timely": 10,
+      "no_contact": 7,
+      "late_qualifying": 3
+    },
+    "LV": {
+      "n": 20,
+      "success": 12,
+      "timely": 12,
+      "no_contact": 2,
+      "late_qualifying": 6
+    },
+    "LK": {
+      "n": 20,
+      "success": 13,
+      "timely": 13,
+      "no_contact": 3,
+      "late_qualifying": 4
+    }
+  },
+  "opportunities": [
+    {
+      "base": 111203,
+      "contract": "EE",
+      "actual": {
+        "LV": {
+          "method": "LV",
+          "latch": 1920,
+          "recovery": 1680,
+          "post_slot": 1940,
+          "post_actual": 1940,
+          "run_hash": "1167c2c4838ebb0e236e30ff87eb2e3fbc83b75ab4ac5e300fb85faf15098399",
+          "QR": 47,
+          "score": {
+            "success": true,
+            "contact_tick": 2437,
+            "stable_ticks": 407,
+            "completion_tick": 2593,
+            "severe": {
+              "ground": false,
+              "impact": false,
+              "tilt": false,
+              "numerical": false
+            },
+            "qualifying_contact": true,
+            "failure": null
+          },
+          "exits": [
+            1380
+          ],
+          "entries": [
+            1140,
+            1920
+          ],
+          "cutoff_eligible": true,
+          "raw_first": 2437,
+          "steps": 2880,
+          "drive_transition_start": 1940,
+          "drive_transition_end": 2060,
+          "actual_full_exits": [
+            1380
+          ]
+        },
+        "LK": {
+          "method": "LK",
+          "latch": 1920,
+          "recovery": 1680,
+          "post_slot": 1940,
+          "post_actual": 1940,
+          "run_hash": "e7d9dc19a590ba977344e2bfdfe6d3f0a1b1332b022631b0cd719a4058a2b0f4",
+          "QR": 47,
+          "score": {
+            "success": true,
+            "contact_tick": 2437,
+            "stable_ticks": 407,
+            "completion_tick": 2593,
+            "severe": {
+              "ground": false,
+              "impact": false,
+              "tilt": false,
+              "numerical": false
+            },
+            "qualifying_contact": true,
+            "failure": null
+          },
+          "exits": [
+            1380
+          ],
+          "entries": [
+            1140,
+            1920
+          ],
+          "cutoff_eligible": true,
+          "raw_first": 2437,
+          "steps": 2880
+        },
+        "NC": {
+          "method": "NC",
+          "latch": 1920,
+          "recovery": 1680,
+          "post_slot": 1940,
+          "post_actual": 1940,
+          "run_hash": "f3d4c5aa5f1539dcdedca95e47b71622a0df6e3050b56a5413e439ec8ea2dac9",
+          "QR": 47,
+          "score": {
+            "success": true,
+            "contact_tick": 2435,
+            "stable_ticks": 409,
+            "completion_tick": 2591,
+            "severe": {
+              "ground": false,
+              "impact": false,
+              "tilt": false,
+              "numerical": false
+            },
+            "qualifying_contact": true,
+            "failure": null
+          },
+          "exits": [
+            1380
+          ],
+          "entries": [
+            1140,
+            1920
+          ],
+          "cutoff_eligible": true,
+          "raw_first": 2435,
+          "steps": 2880,
+          "drive_transition_start": null,
+          "drive_transition_end": null,
+          "actual_full_exits": [
+            1380
+          ]
+        },
+        "NV": {
+          "method": "NV",
+          "latch": 1920,
+          "recovery": 1680,
+          "post_slot": 1940,
+          "post_actual": 1940,
+          "run_hash": "0f404b244843bbd6cabb5935899af58447adbf5362fe95dce8c69cc486237812",
+          "QR": 47,
+          "score": {
+            "success": true,
+            "contact_tick": 2435,
+            "stable_ticks": 409,
+            "completion_tick": 2591,
+            "severe": {
+              "ground": false,
+              "impact": false,
+              "tilt": false,
+              "numerical": false
+            },
+            "qualifying_contact": true,
+            "failure": null
+          },
+          "exits": [
+            1380
+          ],
+          "entries": [
+            1140,
+            1920
+          ],
+          "cutoff_eligible": true,
+          "raw_first": 2435,
+          "steps": 2880,
+          "drive_transition_start": null,
+          "drive_transition_end": null,
+          "actual_full_exits": [
+            1380
+          ]
+        },
+        "NK": {
+          "method": "NK",
+          "latch": 1920,
+          "recovery": 1680,
+          "post_slot": 1940,
+          "post_actual": 1940,
+          "run_hash": "38582baf65fa23af087945358ec539a4e27ea3da631aeff5ee018b719d011757",
+          "QR": 47,
+          "score": {
+            "success": true,
+            "contact_tick": 2436,
+            "stable_ticks": 408,
+            "completion_tick": 2592,
+            "severe": {
+              "ground": false,
+              "impact": false,
+              "tilt": false,
+              "numerical": false
+            },
+            "qualifying_contact": true,
+            "failure": null
+          },
+          "exits": [
+            1380
+          ],
+          "entries": [
+            1140,
+            1920
+          ],
+          "cutoff_eligible": true,
+          "raw_first": 2436,
+          "steps": 2880
+        },
+        "LC": {
+          "method": "LC",
+          "latch": 1920,
+          "recovery": 1680,
+          "post_slot": 1940,
+          "post_actual": 1940,
+          "run_hash": "9a9810d10aff84f232d679a87d2ed687d27b7fababba19594e8ce1dc0cd358ab",
+          "QR": 69,
+          "score": {
+            "success": false,
+            "contact_tick": null,
+            "stable_ticks": 0,
+            "completion_tick": null,
+            "severe": {
+              "ground": false,
+              "impact": false,
+              "tilt": false,
+              "numerical": false
+            },
+            "qualifying_contact": false,
+            "failure": "F2"
+          },
+          "exits": [
+            1380,
+            2280
+          ],
+          "entries": [
+            1140,
+            1920,
+            2560
+          ],
+          "cutoff_eligible": false,
+          "raw_first": null,
+          "steps": 2880,
+          "drive_transition_start": 1940,
+          "drive_transition_end": 2060,
+          "actual_full_exits": [
+            1380,
+            2280
+          ]
+        }
+      },
+      "tB": 1940
+    },
+    {
+      "base": 111204,
+      "contract": "EE",
+      "actual": {
+        "NC": {
+          "method": "NC",
+          "latch": 1940,
+          "recovery": 1680,
+          "post_slot": 1960,
+          "post_actual": 1960,
+          "run_hash": "53481678b6c31b66e6659c5cbd12208549cec473a1a716583e34e16944876392",
+          "QR": 60,
+          "score": {
+            "success": true,
+            "contact_tick": 2696,
+            "stable_ticks": 148,
+            "completion_tick": 2852,
+            "severe": {
+              "ground": false,
+              "impact": false,
+              "tilt": false,
+              "numerical": false
+            },
+            "qualifying_contact": true,
+            "failure": null
+          },
+          "exits": [],
+          "entries": [
+            1940
+          ],
+          "cutoff_eligible": true,
+          "raw_first": 2696,
+          "steps": 2880,
+          "drive_transition_start": null,
+          "drive_transition_end": null,
+          "actual_full_exits": []
+        },
+        "NV": {
+          "method": "NV",
+          "latch": 1940,
+          "recovery": 1680,
+          "post_slot": 1960,
+          "post_actual": 1960,
+          "run_hash": "039ec0682ba240ecaffc80b1fe666d00c526d4325cf444d9ed9621d72d565aeb",
+          "QR": 69,
+          "score": {
+            "success": false,
+            "contact_tick": null,
+            "stable_ticks": 0,
+            "completion_tick": null,
+            "severe": {
+              "ground": false,
+              "impact": false,
+              "tilt": false,
+              "numerical": false
+            },
+            "qualifying_contact": false,
+            "failure": "F2"
+          },
+          "exits": [
+            2160
+          ],
+          "entries": [
+            1940,
+            2380
+          ],
+          "cutoff_eligible": false,
+          "raw_first": null,
+          "steps": 2880,
+          "drive_transition_start": null,
+          "drive_transition_end": null,
+          "actual_full_exits": [
+            2160
+          ]
+        },
+        "NK": {
+          "method": "NK",
+          "latch": 1940,
+          "recovery": 1680,
+          "post_slot": 1960,
+          "post_actual": 1960,
+          "run_hash": "3751cbd94f265b5cc7aa189ee2af785fa9bab740c072d89c6e37519450452591",
+          "QR": 60,
+          "score": {
+            "success": true,
+            "contact_tick": 2698,
+            "stable_ticks": 146,
+            "completion_tick": 2854,
+            "severe": {
+              "ground": false,
+              "impact": false,
+              "tilt": false,
+              "numerical": false
+            },
+            "qualifying_contact": true,
+            "failure": null
+          },
+          "exits": [],
+          "entries": [
+            1940
+          ],
+          "cutoff_eligible": true,
+          "raw_first": 2698,
+          "steps": 2880
+        },
+        "LC": {
+          "method": "LC",
+          "latch": 1940,
+          "recovery": 1680,
+          "post_slot": 1960,
+          "post_actual": 1960,
+          "run_hash": "da218b1aa8aa7b7fa4ed7c70a5ecb735ac3ac3b6c162b92ed05c62d88ba1ef35",
+          "QR": 69,
+          "score": {
+            "success": false,
+            "contact_tick": null,
+            "stable_ticks": 0,
+            "completion_tick": null,
+            "severe": {
+              "ground": false,
+              "impact": false,
+              "tilt": false,
+              "numerical": false
+            },
+            "qualifying_contact": false,
+            "failure": "F2"
+          },
+          "exits": [
+            2640
+          ],
+          "entries": [
+            1940
+          ],
+          "cutoff_eligible": false,
+          "raw_first": null,
+          "steps": 2880,
+          "drive_transition_start": 1960,
+          "drive_transition_end": 2080,
+          "actual_full_exits": [
+            2640
+          ]
+        },
+        "LV": {
+          "method": "LV",
+          "latch": 1940,
+          "recovery": 1680,
+          "post_slot": 1960,
+          "post_actual": 1960,
+          "run_hash": "179c87f979e32c9723259b119eee224e92f36fecb73b0b0ba21c03a12006f4c9",
+          "QR": 60,
+          "score": {
+            "success": true,
+            "contact_tick": 2694,
+            "stable_ticks": 150,
+            "completion_tick": 2850,
+            "severe": {
+              "ground": false,
+              "impact": false,
+              "tilt": false,
+              "numerical": false
+            },
+            "qualifying_contact": true,
+            "failure": null
+          },
+          "exits": [],
+          "entries": [
+            1940
+          ],
+          "cutoff_eligible": true,
+          "raw_first": 2694,
+          "steps": 2880,
+          "drive_transition_start": 1960,
+          "drive_transition_end": 2080,
+          "actual_full_exits": []
+        },
+        "LK": {
+          "method": "LK",
+          "latch": 1940,
+          "recovery": 1680,
+          "post_slot": 1960,
+          "post_actual": 1960,
+          "run_hash": "9a808fdfd882f499f9c60779c87c403324d81192dca12661c612a2ce9ee26992",
+          "QR": 69,
+          "score": {
+            "success": false,
+            "contact_tick": null,
+            "stable_ticks": 0,
+            "completion_tick": null,
+            "severe": {
+              "ground": false,
+              "impact": false,
+              "tilt": false,
+              "numerical": false
+            },
+            "qualifying_contact": false,
+            "failure": "F2"
+          },
+          "exits": [
+            2640
+          ],
+          "entries": [
+            1940
+          ],
+          "cutoff_eligible": false,
+          "raw_first": null,
+          "steps": 2880
+        }
+      },
+      "tB": 1960
+    },
+    {
+      "base": 111204,
+      "contract": "LL",
+      "actual": {
+        "NV": {
+          "method": "NV",
+          "latch": 2100,
+          "recovery": 2040,
+          "post_slot": 2120,
+          "post_actual": 2120,
+          "run_hash": "788ff9eee1ed19f087f7bb74275fbadb4fbb55922d1f2c17464d5ea88fb22ee5",
+          "QR": 42,
+          "score": {
+            "success": true,
+            "contact_tick": 2697,
+            "stable_ticks": 147,
+            "completion_tick": 2853,
+            "severe": {
+              "ground": false,
+              "impact": false,
+              "tilt": false,
+              "numerical": false
+            },
+            "qualifying_contact": true,
+            "failure": null
+          },
+          "exits": [
+            960,
+            1720
+          ],
+          "entries": [
+            820,
+            1700,
+            2100
+          ],
+          "cutoff_eligible": true,
+          "raw_first": 2697,
+          "steps": 2880,
+          "drive_transition_start": null,
+          "drive_transition_end": null,
+          "actual_full_exits": [
+            960,
+            1720
+          ]
+        },
+        "NK": {
+          "method": "NK",
+          "latch": 2100,
+          "recovery": 2040,
+          "post_slot": 2120,
+          "post_actual": 2120,
+          "run_hash": "8f086c544bf207eee58334abe3a35b69c17f0bda53e5da313e4711cde7406b13",
+          "QR": 42,
+          "score": {
+            "success": true,
+            "contact_tick": 2695,
+            "stable_ticks": 149,
+            "completion_tick": 2851,
+            "severe": {
+              "ground": false,
+              "impact": false,
+              "tilt": false,
+              "numerical": false
+            },
+            "qualifying_contact": true,
+            "failure": null
+          },
+          "exits": [
+            960,
+            1720
+          ],
+          "entries": [
+            820,
+            1700,
+            2100
+          ],
+          "cutoff_eligible": true,
+          "raw_first": 2695,
+          "steps": 2880
+        },
+        "LC": {
+          "method": "LC",
+          "latch": 2100,
+          "recovery": 2040,
+          "post_slot": 2120,
+          "post_actual": 2120,
+          "run_hash": "29eaaef4815ef51e9a57ec46d87087ce9d024cdb1c152c9779ef1a02b8e79466",
+          "QR": 51,
+          "score": {
+            "success": false,
+            "contact_tick": null,
+            "stable_ticks": 0,
+            "completion_tick": null,
+            "severe": {
+              "ground": false,
+              "impact": false,
+              "tilt": false,
+              "numerical": false
+            },
+            "qualifying_contact": false,
+            "failure": "F2"
+          },
+          "exits": [
+            960,
+            1720,
+            2660
+          ],
+          "entries": [
+            820,
+            1700,
+            2100
+          ],
+          "cutoff_eligible": false,
+          "raw_first": null,
+          "steps": 2880,
+          "drive_transition_start": 2120,
+          "drive_transition_end": 2240,
+          "actual_full_exits": [
+            960,
+            1720,
+            2660
+          ]
+        },
+        "LV": {
+          "method": "LV",
+          "latch": 2100,
+          "recovery": 2040,
+          "post_slot": 2120,
+          "post_actual": 2120,
+          "run_hash": "a109be93f70f91956f215a54e6911a421e808bab0ed695e51436d157825264d5",
+          "QR": 42,
+          "score": {
+            "success": true,
+            "contact_tick": 2696,
+            "stable_ticks": 148,
+            "completion_tick": 2852,
+            "severe": {
+              "ground": false,
+              "impact": false,
+              "tilt": false,
+              "numerical": false
+            },
+            "qualifying_contact": true,
+            "failure": null
+          },
+          "exits": [
+            960,
+            1720
+          ],
+          "entries": [
+            820,
+            1700,
+            2100
+          ],
+          "cutoff_eligible": true,
+          "raw_first": 2696,
+          "steps": 2880,
+          "drive_transition_start": 2120,
+          "drive_transition_end": 2240,
+          "actual_full_exits": [
+            960,
+            1720
+          ]
+        },
+        "LK": {
+          "method": "LK",
+          "latch": 2100,
+          "recovery": 2040,
+          "post_slot": 2120,
+          "post_actual": 2120,
+          "run_hash": "7b32b4d2325f087236e8ee15bc133b58f548e4c23e5cefe0428f2c63e8cf472e",
+          "QR": 42,
+          "score": {
+            "success": true,
+            "contact_tick": 2697,
+            "stable_ticks": 147,
+            "completion_tick": 2853,
+            "severe": {
+              "ground": false,
+              "impact": false,
+              "tilt": false,
+              "numerical": false
+            },
+            "qualifying_contact": true,
+            "failure": null
+          },
+          "exits": [
+            960,
+            1720
+          ],
+          "entries": [
+            820,
+            1700,
+            2100
+          ],
+          "cutoff_eligible": true,
+          "raw_first": 2697,
+          "steps": 2880
+        },
+        "NC": {
+          "method": "NC",
+          "latch": 2100,
+          "recovery": 2040,
+          "post_slot": 2120,
+          "post_actual": 2120,
+          "run_hash": "7e1bab5eb424bd0e0174486a0908d4ae699c61b746c49d371abdb967cc6799d0",
+          "QR": 42,
+          "score": {
+            "success": true,
+            "contact_tick": 2697,
+            "stable_ticks": 147,
+            "completion_tick": 2853,
+            "severe": {
+              "ground": false,
+              "impact": false,
+              "tilt": false,
+              "numerical": false
+            },
+            "qualifying_contact": true,
+            "failure": null
+          },
+          "exits": [
+            960,
+            1720
+          ],
+          "entries": [
+            820,
+            1700,
+            2100
+          ],
+          "cutoff_eligible": true,
+          "raw_first": 2697,
+          "steps": 2880,
+          "drive_transition_start": null,
+          "drive_transition_end": null,
+          "actual_full_exits": [
+            960,
+            1720
+          ]
+        }
+      },
+      "tB": 2120
+    },
+    {
+      "base": 111206,
+      "contract": "EE",
+      "actual": {
+        "LV": {
+          "method": "LV",
+          "latch": 1740,
+          "recovery": 1680,
+          "post_slot": 1760,
+          "post_actual": 1760,
+          "run_hash": "c83af3c6704f833bc0d512c1857034651a5544c52462d8dc1a95f1976f0e7d71",
+          "QR": 50,
+          "score": {
+            "success": true,
+            "contact_tick": 2495,
+            "stable_ticks": 349,
+            "completion_tick": 2651,
+            "severe": {
+              "ground": false,
+              "impact": false,
+              "tilt": false,
+              "numerical": false
+            },
+            "qualifying_contact": true,
+            "failure": null
+          },
+          "exits": [],
+          "entries": [
+            1740
+          ],
+          "cutoff_eligible": true,
+          "raw_first": 2495,
+          "steps": 2880,
+          "drive_transition_start": 1760,
+          "drive_transition_end": 1880,
+          "actual_full_exits": []
+        },
+        "LK": {
+          "method": "LK",
+          "latch": 1740,
+          "recovery": 1680,
+          "post_slot": 1760,
+          "post_actual": 1760,
+          "run_hash": "c7998a6cc079339d82af0093d53fb94a2fcac5c951baee5e1ea66438205fea67",
+          "QR": 50,
+          "score": {
+            "success": true,
+            "contact_tick": 2495,
+            "stable_ticks": 349,
+            "completion_tick": 2651,
+            "severe": {
+              "ground": false,
+              "impact": false,
+              "tilt": false,
+              "numerical": false
+            },
+            "qualifying_contact": true,
+            "failure": null
+          },
+          "exits": [],
+          "entries": [
+            1740
+          ],
+          "cutoff_eligible": true,
+          "raw_first": 2495,
+          "steps": 2880
+        },
+        "NC": {
+          "method": "NC",
+          "latch": 1740,
+          "recovery": 1680,
+          "post_slot": 1760,
+          "post_actual": 1760,
+          "run_hash": "70c5d5b58b458319fe1a96746b1a40fe2b1eddc54e5f79ee025ada78ae09e735",
+          "QR": 50,
+          "score": {
+            "success": true,
+            "contact_tick": 2497,
+            "stable_ticks": 347,
+            "completion_tick": 2653,
+            "severe": {
+              "ground": false,
+              "impact": false,
+              "tilt": false,
+              "numerical": false
+            },
+            "qualifying_contact": true,
+            "failure": null
+          },
+          "exits": [],
+          "entries": [
+            1740
+          ],
+          "cutoff_eligible": true,
+          "raw_first": 2497,
+          "steps": 2880,
+          "drive_transition_start": null,
+          "drive_transition_end": null,
+          "actual_full_exits": []
+        },
+        "NV": {
+          "method": "NV",
+          "latch": 1740,
+          "recovery": 1680,
+          "post_slot": 1760,
+          "post_actual": 1760,
+          "run_hash": "6e243f7eadbe1a1587359271051835f10a650a76767c7733f0b3df7c6b99ecf8",
+          "QR": 60,
+          "score": {
+            "success": true,
+            "contact_tick": 2697,
+            "stable_ticks": 147,
+            "completion_tick": 2853,
+            "severe": {
+              "ground": false,
+              "impact": false,
+              "tilt": false,
+              "numerical": false
+            },
+            "qualifying_contact": true,
+            "failure": null
+          },
+          "exits": [
+            2080
+          ],
+          "entries": [
+            1740,
+            2280
+          ],
+          "cutoff_eligible": true,
+          "raw_first": 2697,
+          "steps": 2880,
+          "drive_transition_start": null,
+          "drive_transition_end": null,
+          "actual_full_exits": [
+            2080
+          ]
+        },
+        "NK": {
+          "method": "NK",
+          "latch": 1740,
+          "recovery": 1680,
+          "post_slot": 1760,
+          "post_actual": 1760,
+          "run_hash": "64855062925d2766c84b6e5f702125a3522e5b07e97ef7d3562d53ef86d2647e",
+          "QR": 50,
+          "score": {
+            "success": true,
+            "contact_tick": 2495,
+            "stable_ticks": 349,
+            "completion_tick": 2651,
+            "severe": {
+              "ground": false,
+              "impact": false,
+              "tilt": false,
+              "numerical": false
+            },
+            "qualifying_contact": true,
+            "failure": null
+          },
+          "exits": [],
+          "entries": [
+            1740
+          ],
+          "cutoff_eligible": true,
+          "raw_first": 2495,
+          "steps": 2880
+        },
+        "LC": {
+          "method": "LC",
+          "latch": 1740,
+          "recovery": 1680,
+          "post_slot": 1760,
+          "post_actual": 1760,
+          "run_hash": "87a62d99fd5e223370730bde4dd15a60739e088692a3b326be02e1a376363abd",
+          "QR": 69,
+          "score": {
+            "success": false,
+            "contact_tick": null,
+            "stable_ticks": 0,
+            "completion_tick": null,
+            "severe": {
+              "ground": false,
+              "impact": false,
+              "tilt": false,
+              "numerical": false
+            },
+            "qualifying_contact": false,
+            "failure": "F2"
+          },
+          "exits": [
+            1860,
+            2660
+          ],
+          "entries": [
+            1740,
+            2080
+          ],
+          "cutoff_eligible": false,
+          "raw_first": null,
+          "steps": 2880,
+          "drive_transition_start": 1760,
+          "drive_transition_end": 1880,
+          "actual_full_exits": [
+            1860,
+            2660
+          ]
+        }
+      },
+      "tB": 1760
+    },
+    {
+      "base": 111209,
+      "contract": "EE",
+      "actual": {
+        "LV": {
+          "method": "LV",
+          "latch": 1740,
+          "recovery": 1680,
+          "post_slot": 1760,
+          "post_actual": 1760,
+          "run_hash": "c5e307d20af0055c4b2b3dc791a060a2954d06908ef4d4c9231a55f7bf82fc00",
+          "QR": 50,
+          "score": {
+            "success": true,
+            "contact_tick": 2495,
+            "stable_ticks": 349,
+            "completion_tick": 2651,
+            "severe": {
+              "ground": false,
+              "impact": false,
+              "tilt": false,
+              "numerical": false
+            },
+            "qualifying_contact": true,
+            "failure": null
+          },
+          "exits": [],
+          "entries": [
+            1740
+          ],
+          "cutoff_eligible": true,
+          "raw_first": 2495,
+          "steps": 2880,
+          "drive_transition_start": 1760,
+          "drive_transition_end": 1880,
+          "actual_full_exits": []
+        },
+        "LK": {
+          "method": "LK",
+          "latch": 1740,
+          "recovery": 1680,
+          "post_slot": 1760,
+          "post_actual": 1760,
+          "run_hash": "932a37d3c33e50d6a1550d2558cef9097ea3cfe7b2e132d976cae0b3cb57c5fd",
+          "QR": 63,
+          "score": {
+            "success": false,
+            "contact_tick": 2757,
+            "stable_ticks": 87,
+            "completion_tick": null,
+            "severe": {
+              "ground": false,
+              "impact": false,
+              "tilt": false,
+              "numerical": false
+            },
+            "qualifying_contact": true,
+            "failure": "F5"
+          },
+          "exits": [
+            2160
+          ],
+          "entries": [
+            1740,
+            2340
+          ],
+          "cutoff_eligible": false,
+          "raw_first": 2757,
+          "steps": 2880
+        },
+        "NC": {
+          "method": "NC",
+          "latch": 1740,
+          "recovery": 1680,
+          "post_slot": 1760,
+          "post_actual": 1760,
+          "run_hash": "c7f076fb356765d935d413229eb6e85a97d16ff254117955b6d3447d0d59a4f3",
+          "QR": 50,
+          "score": {
+            "success": true,
+            "contact_tick": 2497,
+            "stable_ticks": 347,
+            "completion_tick": 2653,
+            "severe": {
+              "ground": false,
+              "impact": false,
+              "tilt": false,
+              "numerical": false
+            },
+            "qualifying_contact": true,
+            "failure": null
+          },
+          "exits": [],
+          "entries": [
+            1740
+          ],
+          "cutoff_eligible": true,
+          "raw_first": 2497,
+          "steps": 2880,
+          "drive_transition_start": null,
+          "drive_transition_end": null,
+          "actual_full_exits": []
+        },
+        "NV": {
+          "method": "NV",
+          "latch": 1740,
+          "recovery": 1680,
+          "post_slot": 1760,
+          "post_actual": 1760,
+          "run_hash": "0f224aad5cc0e071fef1260f1aae5449316f0a180474341dc6ae0c5bc4a76fe4",
+          "QR": 50,
+          "score": {
+            "success": true,
+            "contact_tick": 2495,
+            "stable_ticks": 349,
+            "completion_tick": 2651,
+            "severe": {
+              "ground": false,
+              "impact": false,
+              "tilt": false,
+              "numerical": false
+            },
+            "qualifying_contact": true,
+            "failure": null
+          },
+          "exits": [],
+          "entries": [
+            1740
+          ],
+          "cutoff_eligible": true,
+          "raw_first": 2495,
+          "steps": 2880,
+          "drive_transition_start": null,
+          "drive_transition_end": null,
+          "actual_full_exits": []
+        },
+        "NK": {
+          "method": "NK",
+          "latch": 1740,
+          "recovery": 1680,
+          "post_slot": 1760,
+          "post_actual": 1760,
+          "run_hash": "6c2b0fbb4d40423c1a41d5cc4db5521d52612e6a665d1a338f6f8fac20a8b0b1",
+          "QR": 50,
+          "score": {
+            "success": true,
+            "contact_tick": 2497,
+            "stable_ticks": 347,
+            "completion_tick": 2653,
+            "severe": {
+              "ground": false,
+              "impact": false,
+              "tilt": false,
+              "numerical": false
+            },
+            "qualifying_contact": true,
+            "failure": null
+          },
+          "exits": [],
+          "entries": [
+            1740
+          ],
+          "cutoff_eligible": true,
+          "raw_first": 2497,
+          "steps": 2880
+        },
+        "LC": {
+          "method": "LC",
+          "latch": 1740,
+          "recovery": 1680,
+          "post_slot": 1760,
+          "post_actual": 1760,
+          "run_hash": "1279b1cddc828c98405e69a7e7886a83149d703afb8ee09e512e2498aefcffd9",
+          "QR": 64,
+          "score": {
+            "success": false,
+            "contact_tick": 2774,
+            "stable_ticks": 70,
+            "completion_tick": null,
+            "severe": {
+              "ground": false,
+              "impact": false,
+              "tilt": false,
+              "numerical": false
+            },
+            "qualifying_contact": true,
+            "failure": "F5"
+          },
+          "exits": [
+            2060
+          ],
+          "entries": [
+            1740,
+            2340
+          ],
+          "cutoff_eligible": false,
+          "raw_first": 2774,
+          "steps": 2880,
+          "drive_transition_start": 1760,
+          "drive_transition_end": 1880,
+          "actual_full_exits": [
+            2060
+          ]
+        }
+      },
+      "tB": 1760
+    }
+  ],
+  "shadow_prediction_SHA256": "585a275ab1833e7994f29d2eeb0e8784b8c07dc2fa1f4ce9d08040c7853db5a8"
+}

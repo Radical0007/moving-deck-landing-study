@@ -1,0 +1,322 @@
+[
+  {
+    "base": 110201,
+    "schedule": "EE",
+    "stratum": "factorial",
+    "contrast": "N",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110201,
+    "schedule": "EE",
+    "stratum": "factorial",
+    "contrast": "L",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110201,
+    "schedule": "LL",
+    "stratum": "factorial",
+    "contrast": "N",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110201,
+    "schedule": "LL",
+    "stratum": "factorial",
+    "contrast": "L",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110202,
+    "schedule": "EE",
+    "stratum": "factorial",
+    "contrast": "N",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110202,
+    "schedule": "EE",
+    "stratum": "factorial",
+    "contrast": "L",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110202,
+    "schedule": "LL",
+    "stratum": "factorial",
+    "contrast": "N",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110202,
+    "schedule": "LL",
+    "stratum": "factorial",
+    "contrast": "L",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110203,
+    "schedule": "EE",
+    "stratum": "factorial",
+    "contrast": "N",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110203,
+    "schedule": "EE",
+    "stratum": "factorial",
+    "contrast": "L",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110203,
+    "schedule": "LL",
+    "stratum": "factorial",
+    "contrast": "N",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110203,
+    "schedule": "LL",
+    "stratum": "factorial",
+    "contrast": "L",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110204,
+    "schedule": "EE",
+    "stratum": "factorial",
+    "contrast": "N",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110204,
+    "schedule": "EE",
+    "stratum": "factorial",
+    "contrast": "L",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110204,
+    "schedule": "LL",
+    "stratum": "factorial",
+    "contrast": "N",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110204,
+    "schedule": "LL",
+    "stratum": "factorial",
+    "contrast": "L",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110205,
+    "schedule": "EE",
+    "stratum": "factorial",
+    "contrast": "N",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110205,
+    "schedule": "EE",
+    "stratum": "factorial",
+    "contrast": "L",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110205,
+    "schedule": "LL",
+    "stratum": "factorial",
+    "contrast": "N",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110205,
+    "schedule": "LL",
+    "stratum": "factorial",
+    "contrast": "L",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110206,
+    "schedule": "EE",
+    "stratum": "factorial",
+    "contrast": "N",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110206,
+    "schedule": "EE",
+    "stratum": "factorial",
+    "contrast": "L",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110206,
+    "schedule": "LL",
+    "stratum": "factorial",
+    "contrast": "N",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110206,
+    "schedule": "LL",
+    "stratum": "factorial",
+    "contrast": "L",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110207,
+    "schedule": "EE",
+    "stratum": "factorial",
+    "contrast": "N",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110207,
+    "schedule": "EE",
+    "stratum": "factorial",
+    "contrast": "L",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110207,
+    "schedule": "LL",
+    "stratum": "factorial",
+    "contrast": "N",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110207,
+    "schedule": "LL",
+    "stratum": "factorial",
+    "contrast": "L",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110208,
+    "schedule": "EE",
+    "stratum": "factorial",
+    "contrast": "N",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110208,
+    "schedule": "EE",
+    "stratum": "factorial",
+    "contrast": "L",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110208,
+    "schedule": "LL",
+    "stratum": "factorial",
+    "contrast": "N",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110208,
+    "schedule": "LL",
+    "stratum": "factorial",
+    "contrast": "L",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110209,
+    "schedule": "EE",
+    "stratum": "factorial",
+    "contrast": "N",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110209,
+    "schedule": "EE",
+    "stratum": "factorial",
+    "contrast": "L",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110209,
+    "schedule": "LL",
+    "stratum": "factorial",
+    "contrast": "N",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110209,
+    "schedule": "LL",
+    "stratum": "factorial",
+    "contrast": "L",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110210,
+    "schedule": "EE",
+    "stratum": "factorial",
+    "contrast": "N",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110210,
+    "schedule": "EE",
+    "stratum": "factorial",
+    "contrast": "L",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110210,
+    "schedule": "LL",
+    "stratum": "factorial",
+    "contrast": "N",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 110210,
+    "schedule": "LL",
+    "stratum": "factorial",
+    "contrast": "L",
+    "scheduled": true,
+    "both_applied": true
+  }
+]

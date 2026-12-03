@@ -1,0 +1,8 @@
+{
+  "tick": 1500,
+  "status": "VALID_H_BEFORE_RECOVERY",
+  "rank": 4,
+  "used_rows": 96,
+  "fitted_consumed_max_abs": 0.0,
+  "base_consumed_max_abs": 0.2997030921403508
+}

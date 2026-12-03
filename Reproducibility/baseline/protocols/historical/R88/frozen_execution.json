@@ -1,0 +1,29 @@
+{
+  "protocol_id": "M04-R88-COMMON-PREFIX-FIXED-EARLY-HISTORY-RETENTION-FALSIFICATION-v1",
+  "local_code": {
+    "scripts/admit88.py": "6e3e77930f4faa06fc677a63199f7819e542e4bd5d81ad79ccdddec84fed68b1",
+    "scripts/audit83.py": "2b22aebe479d07ab830af40be7ee18c7ea3b4ca2a6fbdf1727aa21ba36247f53",
+    "scripts/build88.py": "036854ced2336b4ca805e1b8689ee741b3c00cefbd79f650152f3485e1500734",
+    "scripts/common83.py": "90bb9e70ed2dda6c1e091551425a761a5113d01a1e27443c7137645045f96d4f",
+    "scripts/dispatch.ps1": "530e85c7b5e37e581f49fd3ad3930cba6fd84b97423c34cee1d9a8691e224288",
+    "scripts/native_run.py": "cbf52896d8d7b819f04ebb5ea56de29394005ba07251fa109284dd4bda0629bd",
+    "scripts/recapture_logging.py": "3d091222ae1033f61553e68c82145aa981aaa889b2259efc085deb0f9229e416",
+    "scripts/registered_child.py": "600d9818f9c142e5285d02e98edd0eff114d3a8395bb826fa44c151e57abd244",
+    "scripts/registered_job.py": "abc6ef4ec3c589a9c6067528e159dab4c404c76fb6b479ea2927152415fb8662",
+    "scripts/run_recap.py": "b790c5661975c5565cf1af4f2b94a7cb32c097a597c93ca85a4e014cc721c097",
+    "scripts/score88.py": "1c12b578af43d68433be55d4640a77cd04920f1ec16b209c673807a929846b48",
+    "scripts/work88.py": "0917bef483d40dd2da8f9518d3a314abd7b98adb03cf0bde830125eab652f3fa"
+  },
+  "inherited": {
+    "native_run": "0d22280165c60c8926cd45b9e84d68c481124f4d4dfa1599ca1071006d07b851",
+    "audit": "84ef9be6c5426e013f65b855128d7f38da6c752b44c6fda71d35ecc36b5ac709"
+  },
+  "specs": {
+    "J0001": "a3ac1850c81100dc20f647705db990cf65fea6f5d6231e0c8e18ecb6d69f4abd",
+    "J0002": "277eba25746fbb3a862ce230deb4f979dd47e9d3c4aa8fef96e368cdd16ce21a"
+  },
+  "source_sha256": "3d522d86628c934f4af1917b156982a4e3fa04ff36c3ae10322baef59b92f950",
+  "roster_sha256": "98394043701e7bdf6fcf8f4837440f8ea4dc471f048c62a84df4d54c43b8ba9a",
+  "hard_utc": "2026-11-28T15:14:12.848000+00:00",
+  "native_reply_id": "5e622ffa-b454-4755-bcec-f1dfd3e53cde"
+}

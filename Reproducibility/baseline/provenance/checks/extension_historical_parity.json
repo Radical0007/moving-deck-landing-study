@@ -1,0 +1,17 @@
+{
+  "arrays": "bit-identical",
+  "score": {
+    "success": false,
+    "contact_tick": null,
+    "stable_ticks": 0,
+    "completion_tick": null,
+    "severe": {
+      "ground": false,
+      "impact": false,
+      "tilt": false,
+      "numerical": false
+    },
+    "qualifying_contact": false,
+    "failure": "F2"
+  }
+}

@@ -1,0 +1,3122 @@
+[
+  {
+    "base": 730000001,
+    "schedule": "EE",
+    "deadline": 11,
+    "actual": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_complete",
+      "actual_L": "both_complete",
+      "long_N": "both_complete",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000001,
+    "schedule": "LL",
+    "deadline": 11,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000001,
+    "schedule": "EE",
+    "deadline": 12,
+    "actual": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_complete",
+      "actual_L": "both_complete",
+      "long_N": "both_complete",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000001,
+    "schedule": "LL",
+    "deadline": 12,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000001,
+    "schedule": "EE",
+    "deadline": 13,
+    "actual": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_complete",
+      "actual_L": "both_complete",
+      "long_N": "both_complete",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000001,
+    "schedule": "LL",
+    "deadline": 13,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000002,
+    "schedule": "EE",
+    "deadline": 11,
+    "actual": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 0,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 0,
+      "LV": 1
+    },
+    "A": 1,
+    "B": 1,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_complete",
+      "actual_L": "V_gain",
+      "long_N": "both_complete",
+      "long_L": "V_gain"
+    }
+  },
+  {
+    "base": 730000002,
+    "schedule": "LL",
+    "deadline": 11,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000002,
+    "schedule": "EE",
+    "deadline": 12,
+    "actual": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 0,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 0,
+      "LV": 1
+    },
+    "A": 1,
+    "B": 1,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_complete",
+      "actual_L": "V_gain",
+      "long_N": "both_complete",
+      "long_L": "V_gain"
+    }
+  },
+  {
+    "base": 730000002,
+    "schedule": "LL",
+    "deadline": 12,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000002,
+    "schedule": "EE",
+    "deadline": 13,
+    "actual": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 0,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 0,
+      "LV": 1
+    },
+    "A": 1,
+    "B": 1,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_complete",
+      "actual_L": "V_gain",
+      "long_N": "both_complete",
+      "long_L": "V_gain"
+    }
+  },
+  {
+    "base": 730000002,
+    "schedule": "LL",
+    "deadline": 13,
+    "actual": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_complete",
+      "actual_L": "both_complete",
+      "long_N": "both_complete",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000003,
+    "schedule": "EE",
+    "deadline": 11,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000003,
+    "schedule": "LL",
+    "deadline": 11,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000003,
+    "schedule": "EE",
+    "deadline": 12,
+    "actual": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 1,
+    "B": 1,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "V_loss",
+      "actual_L": "both_complete",
+      "long_N": "V_loss",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000003,
+    "schedule": "LL",
+    "deadline": 12,
+    "actual": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 1,
+    "B": 1,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "V_loss",
+      "actual_L": "both_complete",
+      "long_N": "V_loss",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000003,
+    "schedule": "EE",
+    "deadline": 13,
+    "actual": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_complete",
+      "actual_L": "both_complete",
+      "long_N": "both_complete",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000003,
+    "schedule": "LL",
+    "deadline": 13,
+    "actual": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_complete",
+      "actual_L": "both_complete",
+      "long_N": "both_complete",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000004,
+    "schedule": "EE",
+    "deadline": 11,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000004,
+    "schedule": "LL",
+    "deadline": 11,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000004,
+    "schedule": "EE",
+    "deadline": 12,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000004,
+    "schedule": "LL",
+    "deadline": 12,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000004,
+    "schedule": "EE",
+    "deadline": 13,
+    "actual": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 0
+    },
+    "long": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "V_loss",
+      "actual_L": "V_loss",
+      "long_N": "V_loss",
+      "long_L": "V_loss"
+    }
+  },
+  {
+    "base": 730000004,
+    "schedule": "LL",
+    "deadline": 13,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000005,
+    "schedule": "EE",
+    "deadline": 11,
+    "actual": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_complete",
+      "actual_L": "both_complete",
+      "long_N": "both_complete",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000005,
+    "schedule": "LL",
+    "deadline": 11,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000005,
+    "schedule": "EE",
+    "deadline": 12,
+    "actual": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_complete",
+      "actual_L": "both_complete",
+      "long_N": "both_complete",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000005,
+    "schedule": "LL",
+    "deadline": 12,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000005,
+    "schedule": "EE",
+    "deadline": 13,
+    "actual": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_complete",
+      "actual_L": "both_complete",
+      "long_N": "both_complete",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000005,
+    "schedule": "LL",
+    "deadline": 13,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000006,
+    "schedule": "EE",
+    "deadline": 11,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000006,
+    "schedule": "LL",
+    "deadline": 11,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000006,
+    "schedule": "EE",
+    "deadline": 12,
+    "actual": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 0
+    },
+    "long": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "V_loss",
+      "actual_L": "V_loss",
+      "long_N": "V_loss",
+      "long_L": "V_loss"
+    }
+  },
+  {
+    "base": 730000006,
+    "schedule": "LL",
+    "deadline": 12,
+    "actual": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 0
+    },
+    "long": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "V_loss",
+      "actual_L": "V_loss",
+      "long_N": "V_loss",
+      "long_L": "V_loss"
+    }
+  },
+  {
+    "base": 730000006,
+    "schedule": "EE",
+    "deadline": 13,
+    "actual": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 1,
+    "B": 1,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "V_loss",
+      "actual_L": "both_complete",
+      "long_N": "V_loss",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000006,
+    "schedule": "LL",
+    "deadline": 13,
+    "actual": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 0
+    },
+    "long": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "V_loss",
+      "actual_L": "V_loss",
+      "long_N": "V_loss",
+      "long_L": "V_loss"
+    }
+  },
+  {
+    "base": 730000007,
+    "schedule": "EE",
+    "deadline": 11,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000007,
+    "schedule": "LL",
+    "deadline": 11,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000007,
+    "schedule": "EE",
+    "deadline": 12,
+    "actual": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 1,
+    "B": 1,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "V_loss",
+      "actual_L": "both_complete",
+      "long_N": "V_loss",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000007,
+    "schedule": "LL",
+    "deadline": 12,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000007,
+    "schedule": "EE",
+    "deadline": 13,
+    "actual": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_complete",
+      "actual_L": "both_complete",
+      "long_N": "both_complete",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000007,
+    "schedule": "LL",
+    "deadline": 13,
+    "actual": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 0,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 0,
+      "LV": 1
+    },
+    "A": 1,
+    "B": 1,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_complete",
+      "actual_L": "V_gain",
+      "long_N": "both_complete",
+      "long_L": "V_gain"
+    }
+  },
+  {
+    "base": 730000008,
+    "schedule": "EE",
+    "deadline": 11,
+    "actual": {
+      "NC": 0,
+      "NV": 1,
+      "LC": 0,
+      "LV": 1
+    },
+    "long": {
+      "NC": 0,
+      "NV": 1,
+      "LC": 0,
+      "LV": 1
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "V_gain",
+      "actual_L": "V_gain",
+      "long_N": "V_gain",
+      "long_L": "V_gain"
+    }
+  },
+  {
+    "base": 730000008,
+    "schedule": "LL",
+    "deadline": 11,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000008,
+    "schedule": "EE",
+    "deadline": 12,
+    "actual": {
+      "NC": 0,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 0,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": -1,
+    "B": -1,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "V_gain",
+      "actual_L": "both_complete",
+      "long_N": "V_gain",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000008,
+    "schedule": "LL",
+    "deadline": 12,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000008,
+    "schedule": "EE",
+    "deadline": 13,
+    "actual": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_complete",
+      "actual_L": "both_complete",
+      "long_N": "both_complete",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000008,
+    "schedule": "LL",
+    "deadline": 13,
+    "actual": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_complete",
+      "actual_L": "both_complete",
+      "long_N": "both_complete",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000009,
+    "schedule": "EE",
+    "deadline": 11,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000009,
+    "schedule": "LL",
+    "deadline": 11,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000009,
+    "schedule": "EE",
+    "deadline": 12,
+    "actual": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 1,
+    "B": 1,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "V_loss",
+      "actual_L": "both_complete",
+      "long_N": "V_loss",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000009,
+    "schedule": "LL",
+    "deadline": 12,
+    "actual": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 1,
+    "B": 1,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "V_loss",
+      "actual_L": "both_complete",
+      "long_N": "V_loss",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000009,
+    "schedule": "EE",
+    "deadline": 13,
+    "actual": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 1,
+    "B": 1,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "V_loss",
+      "actual_L": "both_complete",
+      "long_N": "V_loss",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000009,
+    "schedule": "LL",
+    "deadline": 13,
+    "actual": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 1,
+    "B": 1,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "V_loss",
+      "actual_L": "both_complete",
+      "long_N": "V_loss",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000010,
+    "schedule": "EE",
+    "deadline": 11,
+    "actual": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_complete",
+      "actual_L": "both_complete",
+      "long_N": "both_complete",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000010,
+    "schedule": "LL",
+    "deadline": 11,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000010,
+    "schedule": "EE",
+    "deadline": 12,
+    "actual": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_complete",
+      "actual_L": "both_complete",
+      "long_N": "both_complete",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000010,
+    "schedule": "LL",
+    "deadline": 12,
+    "actual": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 1,
+    "B": 1,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "V_loss",
+      "actual_L": "both_complete",
+      "long_N": "V_loss",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000010,
+    "schedule": "EE",
+    "deadline": 13,
+    "actual": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_complete",
+      "actual_L": "both_complete",
+      "long_N": "both_complete",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000010,
+    "schedule": "LL",
+    "deadline": 13,
+    "actual": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 1,
+    "B": 1,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "V_loss",
+      "actual_L": "both_complete",
+      "long_N": "V_loss",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000011,
+    "schedule": "EE",
+    "deadline": 11,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000011,
+    "schedule": "LL",
+    "deadline": 11,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000011,
+    "schedule": "EE",
+    "deadline": 12,
+    "actual": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 0
+    },
+    "long": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "V_loss",
+      "actual_L": "V_loss",
+      "long_N": "V_loss",
+      "long_L": "V_loss"
+    }
+  },
+  {
+    "base": 730000011,
+    "schedule": "LL",
+    "deadline": 12,
+    "actual": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 1,
+    "B": 1,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "V_loss",
+      "actual_L": "both_complete",
+      "long_N": "V_loss",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000011,
+    "schedule": "EE",
+    "deadline": 13,
+    "actual": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 1,
+    "B": 1,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "V_loss",
+      "actual_L": "both_complete",
+      "long_N": "V_loss",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000011,
+    "schedule": "LL",
+    "deadline": 13,
+    "actual": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_complete",
+      "actual_L": "both_complete",
+      "long_N": "both_complete",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000012,
+    "schedule": "EE",
+    "deadline": 11,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000012,
+    "schedule": "LL",
+    "deadline": 11,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000012,
+    "schedule": "EE",
+    "deadline": 12,
+    "actual": {
+      "NC": 0,
+      "NV": 1,
+      "LC": 0,
+      "LV": 1
+    },
+    "long": {
+      "NC": 0,
+      "NV": 1,
+      "LC": 0,
+      "LV": 1
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "V_gain",
+      "actual_L": "V_gain",
+      "long_N": "V_gain",
+      "long_L": "V_gain"
+    }
+  },
+  {
+    "base": 730000012,
+    "schedule": "LL",
+    "deadline": 12,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000012,
+    "schedule": "EE",
+    "deadline": 13,
+    "actual": {
+      "NC": 0,
+      "NV": 1,
+      "LC": 0,
+      "LV": 1
+    },
+    "long": {
+      "NC": 0,
+      "NV": 1,
+      "LC": 0,
+      "LV": 1
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "V_gain",
+      "actual_L": "V_gain",
+      "long_N": "V_gain",
+      "long_L": "V_gain"
+    }
+  },
+  {
+    "base": 730000012,
+    "schedule": "LL",
+    "deadline": 13,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000013,
+    "schedule": "EE",
+    "deadline": 11,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000013,
+    "schedule": "LL",
+    "deadline": 11,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000013,
+    "schedule": "EE",
+    "deadline": 12,
+    "actual": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 0,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 0,
+      "LV": 1
+    },
+    "A": 2,
+    "B": 2,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "V_loss",
+      "actual_L": "V_gain",
+      "long_N": "V_loss",
+      "long_L": "V_gain"
+    }
+  },
+  {
+    "base": 730000013,
+    "schedule": "LL",
+    "deadline": 12,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000013,
+    "schedule": "EE",
+    "deadline": 13,
+    "actual": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 1,
+    "B": 1,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "V_loss",
+      "actual_L": "both_complete",
+      "long_N": "V_loss",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000013,
+    "schedule": "LL",
+    "deadline": 13,
+    "actual": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 0
+    },
+    "long": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "V_loss",
+      "actual_L": "V_loss",
+      "long_N": "V_loss",
+      "long_L": "V_loss"
+    }
+  },
+  {
+    "base": 730000014,
+    "schedule": "EE",
+    "deadline": 11,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000014,
+    "schedule": "LL",
+    "deadline": 11,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000014,
+    "schedule": "EE",
+    "deadline": 12,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000014,
+    "schedule": "LL",
+    "deadline": 12,
+    "actual": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 1,
+    "B": 1,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "V_loss",
+      "actual_L": "both_complete",
+      "long_N": "V_loss",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000014,
+    "schedule": "EE",
+    "deadline": 13,
+    "actual": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 1,
+    "B": 1,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "V_loss",
+      "actual_L": "both_complete",
+      "long_N": "V_loss",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000014,
+    "schedule": "LL",
+    "deadline": 13,
+    "actual": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 1,
+    "B": 1,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "V_loss",
+      "actual_L": "both_complete",
+      "long_N": "V_loss",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000015,
+    "schedule": "EE",
+    "deadline": 11,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000015,
+    "schedule": "LL",
+    "deadline": 11,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000015,
+    "schedule": "EE",
+    "deadline": 12,
+    "actual": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 0,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 0,
+      "LV": 1
+    },
+    "A": 1,
+    "B": 1,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_complete",
+      "actual_L": "V_gain",
+      "long_N": "both_complete",
+      "long_L": "V_gain"
+    }
+  },
+  {
+    "base": 730000015,
+    "schedule": "LL",
+    "deadline": 12,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000015,
+    "schedule": "EE",
+    "deadline": 13,
+    "actual": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 0,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 0,
+      "LV": 1
+    },
+    "A": 1,
+    "B": 1,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_complete",
+      "actual_L": "V_gain",
+      "long_N": "both_complete",
+      "long_L": "V_gain"
+    }
+  },
+  {
+    "base": 730000015,
+    "schedule": "LL",
+    "deadline": 13,
+    "actual": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 1,
+    "B": 1,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "V_loss",
+      "actual_L": "both_complete",
+      "long_N": "V_loss",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000016,
+    "schedule": "EE",
+    "deadline": 11,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000016,
+    "schedule": "LL",
+    "deadline": 11,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000016,
+    "schedule": "EE",
+    "deadline": 12,
+    "actual": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_complete",
+      "actual_L": "both_fail",
+      "long_N": "both_complete",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000016,
+    "schedule": "LL",
+    "deadline": 12,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000016,
+    "schedule": "EE",
+    "deadline": 13,
+    "actual": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_complete",
+      "actual_L": "both_fail",
+      "long_N": "both_complete",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000016,
+    "schedule": "LL",
+    "deadline": 13,
+    "actual": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 1,
+    "B": 1,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "V_loss",
+      "actual_L": "both_fail",
+      "long_N": "V_loss",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000017,
+    "schedule": "EE",
+    "deadline": 11,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000017,
+    "schedule": "LL",
+    "deadline": 11,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000017,
+    "schedule": "EE",
+    "deadline": 12,
+    "actual": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 1,
+    "B": 1,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "V_loss",
+      "actual_L": "both_fail",
+      "long_N": "V_loss",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000017,
+    "schedule": "LL",
+    "deadline": 12,
+    "actual": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_complete",
+      "actual_L": "both_complete",
+      "long_N": "both_complete",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000017,
+    "schedule": "EE",
+    "deadline": 13,
+    "actual": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_complete",
+      "actual_L": "both_complete",
+      "long_N": "both_complete",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000017,
+    "schedule": "LL",
+    "deadline": 13,
+    "actual": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_complete",
+      "actual_L": "both_complete",
+      "long_N": "both_complete",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000018,
+    "schedule": "EE",
+    "deadline": 11,
+    "actual": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 0,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 0,
+      "LV": 1
+    },
+    "A": 1,
+    "B": 1,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_complete",
+      "actual_L": "V_gain",
+      "long_N": "both_complete",
+      "long_L": "V_gain"
+    }
+  },
+  {
+    "base": 730000018,
+    "schedule": "LL",
+    "deadline": 11,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000018,
+    "schedule": "EE",
+    "deadline": 12,
+    "actual": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 0,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 0,
+      "LV": 1
+    },
+    "A": 1,
+    "B": 1,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_complete",
+      "actual_L": "V_gain",
+      "long_N": "both_complete",
+      "long_L": "V_gain"
+    }
+  },
+  {
+    "base": 730000018,
+    "schedule": "LL",
+    "deadline": 12,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000018,
+    "schedule": "EE",
+    "deadline": 13,
+    "actual": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_complete",
+      "actual_L": "both_complete",
+      "long_N": "both_complete",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000018,
+    "schedule": "LL",
+    "deadline": 13,
+    "actual": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 0
+    },
+    "long": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 1,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "V_loss",
+      "actual_L": "V_loss",
+      "long_N": "V_loss",
+      "long_L": "V_loss"
+    }
+  },
+  {
+    "base": 730000019,
+    "schedule": "EE",
+    "deadline": 11,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000019,
+    "schedule": "LL",
+    "deadline": 11,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000019,
+    "schedule": "EE",
+    "deadline": 12,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000019,
+    "schedule": "LL",
+    "deadline": 12,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000019,
+    "schedule": "EE",
+    "deadline": 13,
+    "actual": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 0,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 0,
+      "LV": 1
+    },
+    "A": 1,
+    "B": 1,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_complete",
+      "actual_L": "V_gain",
+      "long_N": "both_complete",
+      "long_L": "V_gain"
+    }
+  },
+  {
+    "base": 730000019,
+    "schedule": "LL",
+    "deadline": 13,
+    "actual": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 0,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 0,
+      "LC": 0,
+      "LV": 1
+    },
+    "A": 2,
+    "B": 2,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "V_loss",
+      "actual_L": "V_gain",
+      "long_N": "V_loss",
+      "long_L": "V_gain"
+    }
+  },
+  {
+    "base": 730000020,
+    "schedule": "EE",
+    "deadline": 11,
+    "actual": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_complete",
+      "actual_L": "both_complete",
+      "long_N": "both_complete",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000020,
+    "schedule": "LL",
+    "deadline": 11,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000020,
+    "schedule": "EE",
+    "deadline": 12,
+    "actual": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_complete",
+      "actual_L": "both_complete",
+      "long_N": "both_complete",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000020,
+    "schedule": "LL",
+    "deadline": 12,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  },
+  {
+    "base": 730000020,
+    "schedule": "EE",
+    "deadline": 13,
+    "actual": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "long": {
+      "NC": 1,
+      "NV": 1,
+      "LC": 1,
+      "LV": 1
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_complete",
+      "actual_L": "both_complete",
+      "long_N": "both_complete",
+      "long_L": "both_complete"
+    }
+  },
+  {
+    "base": 730000020,
+    "schedule": "LL",
+    "deadline": 13,
+    "actual": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "long": {
+      "NC": 0,
+      "NV": 0,
+      "LC": 0,
+      "LV": 0
+    },
+    "A": 0,
+    "B": 0,
+    "residual": 0,
+    "pair_classes": {
+      "actual_N": "both_fail",
+      "actual_L": "both_fail",
+      "long_N": "both_fail",
+      "long_L": "both_fail"
+    }
+  }
+]

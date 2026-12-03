@@ -1,0 +1,204 @@
+{
+  "status": "FAIL_MATERIAL_POST_REACQUISITION_EARLY_HISTORY_TASK_INCREMENT",
+  "G": {
+    "G0": true,
+    "G1": true,
+    "G2": true,
+    "G3": true,
+    "G4": false,
+    "G5": false,
+    "G6": true,
+    "G7": true
+  },
+  "planned": 144,
+  "actual": 144,
+  "panels": {
+    "NONUNIFORM": {
+      "pairs": 48,
+      "identities": 12,
+      "A": 31,
+      "B": 31,
+      "gross_recoveries": 0,
+      "gross_losses": 0,
+      "net": 0,
+      "gain_identities": [],
+      "by_seed": [
+        {
+          "seed": 880201,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pairs": 4
+        },
+        {
+          "seed": 880202,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pairs": 4
+        },
+        {
+          "seed": 880203,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pairs": 4
+        },
+        {
+          "seed": 880204,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pairs": 4
+        },
+        {
+          "seed": 880205,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pairs": 4
+        },
+        {
+          "seed": 880206,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pairs": 4
+        },
+        {
+          "seed": 880207,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pairs": 4
+        },
+        {
+          "seed": 880208,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pairs": 4
+        },
+        {
+          "seed": 880209,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pairs": 4
+        },
+        {
+          "seed": 880210,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pairs": 4
+        },
+        {
+          "seed": 880211,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pairs": 4
+        },
+        {
+          "seed": 880212,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pairs": 4
+        }
+      ],
+      "bootstrap_95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "CONSTANT": {
+      "pairs": 24,
+      "identities": 6,
+      "A": 24,
+      "B": 24,
+      "gross_recoveries": 0,
+      "gross_losses": 0,
+      "net": 0,
+      "gain_identities": [],
+      "by_seed": [
+        {
+          "seed": 880101,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pairs": 4
+        },
+        {
+          "seed": 880102,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pairs": 4
+        },
+        {
+          "seed": 880103,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pairs": 4
+        },
+        {
+          "seed": 880104,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pairs": 4
+        },
+        {
+          "seed": 880105,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pairs": 4
+        },
+        {
+          "seed": 880106,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pairs": 4
+        }
+      ],
+      "bootstrap_95_pp": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "prefix_failures": [],
+  "exposure_nominal": 48,
+  "strict_nominal": 0,
+  "no_fork": 1,
+  "post_fits": [
+    2442,
+    2462
+  ],
+  "post_valid": [
+    2442,
+    2462
+  ],
+  "R83_status_preserved": true,
+  "originality_NN09": "NOT_ESTABLISHED",
+  "unseen_confirmation": "NOT_RUN",
+  "online_vector_fits": 6182,
+  "independent_QR": 6182,
+  "raw_operations": {
+    "episodes": 144,
+    "mpc_episodes": 144,
+    "measurement": 41472,
+    "outer": 18272,
+    "solves": 18272,
+    "bottom_start": 18272,
+    "bottom_iter": 135209,
+    "bottom_returns": 18272,
+    "inner": 73059,
+    "phys": 414720
+  }
+}

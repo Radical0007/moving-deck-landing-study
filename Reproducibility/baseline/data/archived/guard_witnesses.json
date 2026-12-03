@@ -1,0 +1,100 @@
+{
+  "EE": {
+    "events_repair": [],
+    "events_loss_C": [
+      {
+        "exit_tick": 2640,
+        "non_descent_gap_ticks": 60,
+        "reference_gap_m": 0.12083333333333274,
+        "win_guard": [
+          0.009201338884028853,
+          0.0,
+          0.097643665405044,
+          0.11602362515948317
+        ],
+        "lose_guard": [
+          0.009201338884028852,
+          0.0,
+          0.1994614412067898,
+          0.19951185197653018
+        ],
+        "win_actual_z": 0.32185989515246793,
+        "lose_actual_z": 0.3216453974359621,
+        "win_complete": true,
+        "lose_complete": false
+      }
+    ],
+    "events_loss_K": [
+      {
+        "exit_tick": 2640,
+        "non_descent_gap_ticks": 60,
+        "reference_gap_m": 0.12083333333333274,
+        "win_guard": [
+          0.009201338884028853,
+          0.0,
+          0.097643665405044,
+          0.11602362515948317
+        ],
+        "lose_guard": [
+          0.009201338884028852,
+          0.0,
+          0.19030222089392757,
+          0.17381324936865866
+        ],
+        "win_actual_z": 0.32185989515246793,
+        "lose_actual_z": 0.3217065029878319,
+        "win_complete": true,
+        "lose_complete": false
+      }
+    ]
+  },
+  "LL": {
+    "events_repair": [
+      {
+        "exit_tick": 2660,
+        "non_descent_gap_ticks": 40,
+        "reference_gap_m": 0.07916666666666611,
+        "win_guard": [
+          0.009200671030830986,
+          0.0,
+          0.15691647136893108,
+          0.20112133546118913
+        ],
+        "lose_guard": [
+          0.009200671030830986,
+          0.0,
+          0.19402123861303017,
+          0.22785937389930044
+        ],
+        "win_actual_z": 0.3008764958750091,
+        "lose_actual_z": 0.3007529960250608,
+        "win_complete": true,
+        "lose_complete": false
+      }
+    ],
+    "events_loss_C": [
+      {
+        "exit_tick": 2660,
+        "non_descent_gap_ticks": 40,
+        "reference_gap_m": 0.07916666666666611,
+        "win_guard": [
+          0.009200671030830986,
+          0.0,
+          0.1196854253065635,
+          0.1721594948483784
+        ],
+        "lose_guard": [
+          0.009200671030830986,
+          0.0,
+          0.19402123861303017,
+          0.22785937389930044
+        ],
+        "win_actual_z": 0.3007267532378278,
+        "lose_actual_z": 0.3007529960250608,
+        "win_complete": true,
+        "lose_complete": false
+      }
+    ],
+    "events_loss_K": []
+  }
+}

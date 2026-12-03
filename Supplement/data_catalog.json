@@ -1,0 +1,1159 @@
+{
+  "unit_and_missingness_guide": "DATA_DICTIONARY.md",
+  "tables": {
+    "all_flights.csv": {
+      "keys": [
+        "case_id"
+      ],
+      "rows": 2744,
+      "columns": [
+        "case_id",
+        "cohort",
+        "setting",
+        "scenario",
+        "schedule",
+        "preview",
+        "motion",
+        "Y",
+        "qualified",
+        "severe"
+      ],
+      "source": "scripts/followup.py; flight_outcomes.csv and rescored R02 flights",
+      "sha256": "066f328f09ac13e10665100789c6777a92dd350f45cf3101c75fab5500fb4a89"
+    },
+    "allocation_exposure.csv": {
+      "keys": [
+        "cohort",
+        "setting",
+        "motion",
+        "schedule",
+        "preview"
+      ],
+      "rows": 212,
+      "columns": [
+        "cohort",
+        "setting",
+        "motion",
+        "schedule",
+        "preview",
+        "reuses_C2",
+        "scenarios",
+        "assigned",
+        "reached",
+        "exposed",
+        "complete",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "severe"
+      ],
+      "source": "scripts/summarize.py; verified per-flight and fixed-input exports",
+      "sha256": "80eb1c7536bcc971a812dba015afcc5b0c6b037f055ec5e3d4df456051dc39fb"
+    },
+    "arm_counts.csv": {
+      "keys": [
+        "cohort",
+        "arm"
+      ],
+      "rows": 40,
+      "columns": [
+        "cohort",
+        "arm",
+        "scenarios",
+        "assigned",
+        "completed",
+        "percentage"
+      ],
+      "source": "scripts/summarize.py; verified per-flight and fixed-input exports",
+      "sha256": "89109833cf17a7a71678960b4c60eda6d11bd31847bbe84302ec53f70f3e1c47"
+    },
+    "c3_node_windows.csv": {
+      "keys": [
+        "source_case",
+        "issue_tick",
+        "operator"
+      ],
+      "rows": 3736,
+      "columns": [
+        "source_case",
+        "scenario",
+        "schedule",
+        "arm",
+        "issue_tick",
+        "operator",
+        "node_1",
+        "node_2",
+        "node_3",
+        "node_4",
+        "node_5",
+        "node_6",
+        "node_7",
+        "node_8",
+        "node_9",
+        "node_10",
+        "node_11",
+        "node_12",
+        "weighted_mean"
+      ],
+      "source": "scripts/forecast_readback.py; native C3 fits and 12 realized future deck states",
+      "sha256": "0230898caaf38f098a27cc961e2bcd63c63d2af100e560c5af56635197a8a395"
+    },
+    "c3_scenarios.csv": {
+      "keys": [
+        "cohort",
+        "scenario"
+      ],
+      "rows": 40,
+      "columns": [
+        "cohort",
+        "scenario",
+        "NC_EE",
+        "NV_EE",
+        "LC_EE",
+        "LV_EE",
+        "NC_LL",
+        "NV_LL",
+        "LC_LL",
+        "LV_LL",
+        "delta_N",
+        "delta_T",
+        "Delta",
+        "Gamma"
+      ],
+      "source": "scripts/summarize.py; verified per-flight and fixed-input exports",
+      "sha256": "f2e57e9b99a46a8c917e98d83fad85426517057297cc0efd6d5719546b0e901f"
+    },
+    "cohort_effects.csv": {
+      "keys": [
+        "cohort",
+        "effect"
+      ],
+      "rows": 30,
+      "columns": [
+        "cohort",
+        "effect",
+        "n",
+        "seed",
+        "draws",
+        "mean_pp",
+        "lower_pp",
+        "upper_pp",
+        "positive",
+        "negative",
+        "tied",
+        "p_greater",
+        "loo_min_pp",
+        "loo_max_pp"
+      ],
+      "source": "scripts/summarize.py; verified per-flight and fixed-input exports",
+      "sha256": "b8381cdf8f5b5f6ea0b002eadb8b3ecf0ecc8ac6aa18c407ab300b9617c2cf58"
+    },
+    "deadline_curve.csv": {
+      "keys": [
+        "horizon_tick"
+      ],
+      "rows": 481,
+      "columns": [
+        "horizon_tick",
+        "horizon_s",
+        "blocks",
+        "NC",
+        "NV",
+        "LC",
+        "LV",
+        "delta_N_pp",
+        "delta_T_pp",
+        "Delta_pp"
+      ],
+      "source": "scripts/summarize.py; deadline_scenario_grid.csv",
+      "sha256": "fc50bd8064bed9df12aca4ae9d8d65e930d493f8bebeb4e47de109dfc35be658"
+    },
+    "deadline_prefix_fields.csv": {
+      "keys": [
+        "comparison",
+        "field"
+      ],
+      "rows": 69,
+      "columns": [
+        "comparison",
+        "field",
+        "flights",
+        "equal",
+        "max_abs_difference",
+        "shape_or_nan_mismatch"
+      ],
+      "source": "scripts/reanalyze.py; original native archives in Raw/",
+      "sha256": "b4998e8a0360dbc55867bf679771a81874c2536eaf46524928e9ac072ecb352a"
+    },
+    "deadline_prefix_pairs.csv": {
+      "keys": [
+        "scenario",
+        "schedule",
+        "arm",
+        "comparison"
+      ],
+      "rows": 480,
+      "columns": [
+        "scenario",
+        "schedule",
+        "arm",
+        "comparison",
+        "checked_fields",
+        "mismatches"
+      ],
+      "source": "scripts/reanalyze.py; original native archives in Raw/",
+      "sha256": "658ef008c81f30816f6f8371dd9356f97a1a09bae2329180e60c44f0036130fc"
+    },
+    "deadline_scenario_grid.csv": {
+      "keys": [
+        "scenario",
+        "schedule",
+        "horizon_tick"
+      ],
+      "rows": 19240,
+      "columns": [
+        "scenario",
+        "schedule",
+        "horizon_tick",
+        "NC",
+        "NV",
+        "LC",
+        "LV"
+      ],
+      "source": "scripts/reanalyze.py; original native archives in Raw/",
+      "sha256": "180a83ce9e9e994d2b98ea5f8046fbe152dda982c7065a96e656a8a5217b6ec5"
+    },
+    "drive_tracking.csv": {
+      "keys": [
+        "cohort",
+        "motion",
+        "preview"
+      ],
+      "rows": 94,
+      "columns": [
+        "cohort",
+        "motion",
+        "preview",
+        "assigned",
+        "samples",
+        "bias_m_s",
+        "rmse_m_s",
+        "max_abs_m_s"
+      ],
+      "source": "scripts/summarize.py; verified per-flight and fixed-input exports",
+      "sha256": "85f42602f48517e60ea9319a657ab56b9ec7c0e2266d78d620e37e6991feca05"
+    },
+    "execution_times.csv": {
+      "keys": [
+        "case_id"
+      ],
+      "rows": 1280,
+      "columns": [
+        "case_id",
+        "start_utc",
+        "recorded_elapsed_s",
+        "start_plus_elapsed_utc",
+        "ledger_sha256",
+        "metadata_sha256"
+      ],
+      "source": "provenance/catalog/execution_times.csv; native start ledgers",
+      "sha256": "5600618cf0a5e2e3310fd67e592d5dad4356eed61435868a1a87b289301c850a"
+    },
+    "flight_event_solver.csv": {
+      "keys": [
+        "case_id"
+      ],
+      "rows": 2424,
+      "columns": [
+        "case_id",
+        "cohort",
+        "setting",
+        "scenario",
+        "schedule",
+        "motion",
+        "preview",
+        "first_exit_tick",
+        "exit_count",
+        "recovery_s",
+        "qualified_contact_tick",
+        "support_margin_s",
+        "actual_support_headroom_s",
+        "longest_support_ticks",
+        "mpc_calls",
+        "solver_nonzero_status",
+        "fallback",
+        "max_iterations",
+        "recorded_solver_s",
+        "drive_precontact_samples",
+        "drive_signed_sum",
+        "drive_sq_sum",
+        "drive_max_abs"
+      ],
+      "source": "scripts/reanalyze.py; original native archives in Raw/",
+      "sha256": "19838ccfe2c86684724e0900119b257a6ef6e7d0a84d4f1f1b986c45edd4c3b7"
+    },
+    "flight_event_summary.csv": {
+      "keys": [
+        "cohort",
+        "motion",
+        "preview",
+        "measure"
+      ],
+      "rows": 658,
+      "columns": [
+        "cohort",
+        "motion",
+        "preview",
+        "assigned",
+        "measure",
+        "observed",
+        "q25",
+        "median",
+        "q75"
+      ],
+      "source": "scripts/summarize.py; verified per-flight and fixed-input exports",
+      "sha256": "e5528e049e7be49126022f2a4bd7e50501883ba18b30133a902f3f6033d5b8ee"
+    },
+    "flight_outcomes.csv": {
+      "keys": [
+        "case_id"
+      ],
+      "rows": 2424,
+      "columns": [
+        "case_id",
+        "cohort",
+        "setting",
+        "scenario",
+        "schedule",
+        "motion",
+        "preview",
+        "Y",
+        "failure",
+        "reached_branch",
+        "exposed",
+        "A1_first_reference_changed",
+        "tR",
+        "tD",
+        "branch_tick",
+        "first_contact_tick",
+        "completion_tick",
+        "qualified",
+        "severe",
+        "ground",
+        "impact",
+        "tilt",
+        "numerical"
+      ],
+      "source": "scripts/reanalyze.py; original native archives in Raw/",
+      "sha256": "b2363d76a18e23eb4e7200db23f3a6bd99f707815a6176cc23d4647721454ef0"
+    },
+    "forecast_coverage.csv": {
+      "keys": [
+        "cohort",
+        "regime",
+        "source",
+        "mask",
+        "horizon_ticks"
+      ],
+      "rows": 1336,
+      "columns": [
+        "cohort",
+        "regime",
+        "source",
+        "mask",
+        "horizon_ticks",
+        "assigned_scenarios",
+        "eligible_scenarios",
+        "assigned_blocks",
+        "eligible_blocks",
+        "candidate_landmarks",
+        "valid_landmarks",
+        "no_branch",
+        "no_update",
+        "unavailable_fit",
+        "deadline",
+        "contact",
+        "missing_state",
+        "other_arm_missing"
+      ],
+      "source": "scripts/forecasts.py, called by reanalyze.py",
+      "sha256": "41d514bf8160971e128a92c457e1801ae82ae3d90ae75b0d7c704d9d64b975c1"
+    },
+    "forecast_ordering.csv": {
+      "keys": [
+        "cohort",
+        "regime",
+        "source",
+        "mask",
+        "horizon_ticks"
+      ],
+      "rows": 224,
+      "columns": [
+        "cohort",
+        "regime",
+        "source",
+        "mask",
+        "horizon_ticks",
+        "normalized_CA_minus_CV",
+        "tracking_CA_minus_CV"
+      ],
+      "source": "scripts/check_claims.py; forecast_scores.csv",
+      "sha256": "a379959b9c2eabd6fdf42d3fb9e30f301ac7db0b03456b940a945c06e271eac7"
+    },
+    "forecast_scores.csv": {
+      "keys": [
+        "cohort",
+        "regime",
+        "source",
+        "mask",
+        "horizon_ticks",
+        "operator"
+      ],
+      "rows": 2640,
+      "columns": [
+        "cohort",
+        "regime",
+        "source",
+        "mask",
+        "horizon_ticks",
+        "operator",
+        "mean_norm_position_m",
+        "mean_norm_velocity_m_s",
+        "normalized_loss",
+        "tracking_weighted_score"
+      ],
+      "source": "scripts/forecasts.py, called by reanalyze.py",
+      "sha256": "343b66fed19d114d53187ca90c65b8c2a9a0cbb01291be6a13b7d3f953a950b5"
+    },
+    "historical_F2_counts.csv": {
+      "keys": [
+        "grouping",
+        "group",
+        "trigger"
+      ],
+      "rows": 182,
+      "columns": [
+        "grouping",
+        "group",
+        "trigger",
+        "all_events",
+        "first_exits",
+        "last_exits",
+        "unique_flights",
+        "median_remaining_mission_s"
+      ],
+      "source": "baseline/statistics/historical_F2_counts.csv",
+      "sha256": "97f50c05a245f3617b246246a5b2e3ca9f5fe635006dd070e217bb1b3122e408"
+    },
+    "historical_F2_events.csv": {
+      "keys": [
+        "case_id",
+        "event"
+      ],
+      "rows": 809,
+      "columns": [
+        "case_id",
+        "round",
+        "base",
+        "schedule",
+        "arm",
+        "regime",
+        "event",
+        "first",
+        "last",
+        "tick",
+        "time_s",
+        "remaining_mission_s",
+        "remaining_contact_s",
+        "mask",
+        "trigger",
+        "margin_m",
+        "speed_m_s",
+        "sigma_m",
+        "age_s"
+      ],
+      "source": "baseline/statistics/historical_F2_events.csv; native F2 exits verified by check_claims.py",
+      "sha256": "10aa3d93749dee2bfb566899153236d5f75af5c0b728d85da241687cf2159717"
+    },
+    "historical_F2_trials.csv": {
+      "keys": [
+        "case_id"
+      ],
+      "rows": 378,
+      "columns": [
+        "case_id",
+        "round",
+        "arm",
+        "regime",
+        "exits",
+        "first",
+        "last",
+        "ever"
+      ],
+      "source": "baseline/statistics/historical_F2_trials.csv",
+      "sha256": "ed1a2724a417fec4b201c7c551eb97dd6d581c39a35de06910aa0f7e8b225dbb"
+    },
+    "historical_control_pairs.csv": {
+      "keys": [
+        "cohort",
+        "base",
+        "schedule",
+        "regime",
+        "contrast"
+      ],
+      "rows": 120,
+      "columns": [
+        "cohort",
+        "base",
+        "schedule",
+        "regime",
+        "contrast",
+        "updates",
+        "first_delta_ux",
+        "common_command_rms_diff",
+        "ca_mean_abs_ux",
+        "other_mean_abs_ux",
+        "ca_tracking_rmse",
+        "other_tracking_rmse",
+        "ca_mean_signed_x_forecast_error",
+        "other_mean_signed_x_forecast_error",
+        "paired_endpoints",
+        "ca_fallbacks",
+        "other_fallbacks"
+      ],
+      "source": "baseline/statistics/historical_control_pairs.csv",
+      "sha256": "74d00cf0504f5543d1dfde55dc8499b5f169161808f451aea6eed5df94588a6c"
+    },
+    "historical_control_timeseries.csv": {
+      "keys": [
+        "cohort",
+        "base",
+        "schedule",
+        "arm",
+        "tick"
+      ],
+      "rows": 1652,
+      "columns": [
+        "cohort",
+        "base",
+        "schedule",
+        "arm",
+        "branch_tick",
+        "tick",
+        "margin",
+        "speed",
+        "sigma",
+        "age",
+        "ux",
+        "uy",
+        "zref",
+        "z",
+        "drone_x",
+        "drone_vx",
+        "deck_x",
+        "deck_vx",
+        "deck_ax",
+        "drone_ax",
+        "xy_error",
+        "vel_error",
+        "predicted_x_500",
+        "predicted_vx_500",
+        "predicted_ax_node6",
+        "truth_x_500",
+        "truth_vx_500",
+        "horizon_available",
+        "rotor1",
+        "rotor2",
+        "rotor3",
+        "rotor4",
+        "state",
+        "reason",
+        "solver_ok"
+      ],
+      "source": "baseline/statistics/historical_control_timeseries.csv",
+      "sha256": "e830f411d81125e56631f26945dba7db84d33c1c45767c4393d8e3a8b592b4de"
+    },
+    "historical_gate_definitions.csv": {
+      "keys": [
+        "cohort",
+        "gate"
+      ],
+      "rows": 60,
+      "columns": [
+        "cohort",
+        "gate",
+        "original_definition",
+        "source_file",
+        "source_sha256"
+      ],
+      "source": "provenance/catalog/historical_gate_definitions.csv",
+      "sha256": "1a298add435a9d2657afeacf55a4e6342782a40ac66a10559ee84ff033face73"
+    },
+    "historical_nodes_forecast_coverage.csv": {
+      "keys": [
+        "cohort",
+        "regime",
+        "source",
+        "mask",
+        "horizon_ticks"
+      ],
+      "rows": 442,
+      "columns": [
+        "cohort",
+        "regime",
+        "source",
+        "mask",
+        "horizon_ticks",
+        "assigned_scenarios",
+        "eligible_scenarios",
+        "assigned_blocks",
+        "eligible_blocks",
+        "candidate_landmarks",
+        "valid_landmarks",
+        "no_branch",
+        "no_update",
+        "unavailable_fit",
+        "deadline",
+        "contact",
+        "missing_state",
+        "other_arm_missing"
+      ],
+      "source": "scripts/historical_nodes.py; matched native targets",
+      "sha256": "79adbc81281ff49338c2f229c82797e512215dadbaac1514e1318f9b536e331e"
+    },
+    "historical_nodes_forecast_scores.csv": {
+      "keys": [
+        "cohort",
+        "regime",
+        "source",
+        "mask",
+        "horizon_ticks",
+        "operator"
+      ],
+      "rows": 910,
+      "columns": [
+        "cohort",
+        "regime",
+        "source",
+        "mask",
+        "horizon_ticks",
+        "operator",
+        "mean_norm_position_m",
+        "mean_norm_velocity_m_s",
+        "normalized_loss",
+        "tracking_weighted_score"
+      ],
+      "source": "scripts/historical_nodes.py; matched native targets",
+      "sha256": "5646136dd95dc9b1252f0ea12f56469752fc5e6c24ff33dd6a63ecd8e2eef908"
+    },
+    "historical_paired_counts.csv": {
+      "keys": [
+        "protocol",
+        "stratum",
+        "contrast"
+      ],
+      "rows": 38,
+      "columns": [
+        "protocol",
+        "stratum",
+        "contrast",
+        "n",
+        "bases",
+        "gross_gain",
+        "gross_loss",
+        "same_success",
+        "same_failure",
+        "positive_identities",
+        "negative_identities",
+        "tied_identities",
+        "mean"
+      ],
+      "source": "baseline/statistics/historical_paired_counts.csv",
+      "sha256": "b431fab6d3e6304f3b46079990402a76b2a909bd135a73fb29165aa97713feb4"
+    },
+    "historical_shadow_validation.csv": {
+      "keys": [
+        "singleton"
+      ],
+      "rows": 1,
+      "columns": [
+        "sealed_landmarks",
+        "valid_model_horizon_comparisons",
+        "forecast_tolerance_abs",
+        "error_tolerance_abs",
+        "raw_state_source"
+      ],
+      "source": "scripts/historical_nodes.py; single validation record",
+      "sha256": "96edfc6f4bbb5541bbb4aa217f5f6ce5cf27fc54851c668287e1a0f80acad138"
+    },
+    "prefix_blocks.csv": {
+      "keys": [
+        "cohort",
+        "config",
+        "scenario",
+        "schedule",
+        "approach"
+      ],
+      "rows": 752,
+      "columns": [
+        "cohort",
+        "config",
+        "scenario",
+        "schedule",
+        "approach",
+        "flights",
+        "branch_tick",
+        "exact_recorded_fields",
+        "differences"
+      ],
+      "source": "scripts/reanalyze.py; original native archives in Raw/",
+      "sha256": "bf2020989f2906baad9238dec453ca6f9af0d4454dc3134c71a7d65bbae0b8f2"
+    },
+    "prefix_fields.csv": {
+      "keys": [
+        "cohort",
+        "field"
+      ],
+      "rows": 150,
+      "columns": [
+        "cohort",
+        "field",
+        "comparisons",
+        "equal",
+        "max_abs_difference",
+        "shape_or_nan_mismatch"
+      ],
+      "source": "scripts/reanalyze.py; original native archives in Raw/",
+      "sha256": "9442e7260c118071a6f8fa12f957305e9560af39c7ac981f1cf127ac67719c0f"
+    },
+    "protocol_decisions.csv": {
+      "keys": [
+        "round",
+        "gate"
+      ],
+      "rows": 53,
+      "columns": [
+        "round",
+        "decision",
+        "gate",
+        "met"
+      ],
+      "source": "scripts/summarize.py; baseline/statistics/historical_audit.json",
+      "sha256": "008fbc169742545fb91c9bb00f87b52d9e1273add2592cf6ddbc392d22f83e9d"
+    },
+    "protocol_inventory.csv": {
+      "keys": [
+        "file"
+      ],
+      "rows": 17,
+      "columns": [
+        "file",
+        "bytes",
+        "sha256"
+      ],
+      "source": "provenance/catalog/protocol_inventory.csv",
+      "sha256": "d6ee68ffba948a9223a7391acc14d08e95ee2f8e53ac687b717404ffe90cea0c"
+    },
+    "r01_deadline_pairs.csv": {
+      "keys": [
+        "short_s",
+        "long_s",
+        "scenario",
+        "schedule",
+        "arm"
+      ],
+      "rows": 480,
+      "columns": [
+        "scenario",
+        "schedule",
+        "arm",
+        "short_s",
+        "long_s",
+        "short_case",
+        "long_case",
+        "short_Y",
+        "long_Y",
+        "long_first_contact_tick",
+        "qualified",
+        "contact_band",
+        "recorded_prefix_exact",
+        "long_at_short_Y"
+      ],
+      "source": "scripts/followup.py; evidence/followup and Raw/New_Experiment_Raw.zip",
+      "sha256": "c7e1f041ad77bcf48a583e8b076a5e430646c0d8701875337e357316c945bdde"
+    },
+    "r01_transitions.csv": {
+      "keys": [
+        "short_s",
+        "long_s",
+        "arm"
+      ],
+      "rows": 15,
+      "columns": [
+        "short_s",
+        "long_s",
+        "arm",
+        "pairs",
+        "Y00",
+        "Y01",
+        "Y10",
+        "Y11",
+        "by_short",
+        "in_extension",
+        "other"
+      ],
+      "source": "scripts/followup.py; evidence/followup and Raw/New_Experiment_Raw.zip",
+      "sha256": "466d8852ed73527e523ff80befebf16130ee55744e94d3d2150e3de6594cd172"
+    },
+    "r02_arm_counts.csv": {
+      "keys": [
+        "arm"
+      ],
+      "rows": 8,
+      "columns": [
+        "arm",
+        "assigned",
+        "completed",
+        "qualified",
+        "timely",
+        "late",
+        "unqualified",
+        "no_contact"
+      ],
+      "source": "scripts/followup.py; evidence/followup and Raw/R02_Native_Flights.zip",
+      "sha256": "4c6cceff25c536699fd021f3d0a104f8774cca1c7b62100312f02f28666e7fdd"
+    },
+    "r02_contrasts.csv": {
+      "keys": [
+        "effect"
+      ],
+      "rows": 25,
+      "columns": [
+        "effect",
+        "mean_pp",
+        "lower_pp",
+        "upper_pp",
+        "positive",
+        "negative",
+        "tied",
+        "loo_min_pp",
+        "loo_max_pp"
+      ],
+      "source": "scripts/followup.py; evidence/followup and Raw/R02_Native_Flights.zip",
+      "sha256": "b9ad89d470125ef862ac8849fe7efafe3a44d76a989d7a78c8028712a31b3f98"
+    },
+    "r02_flights.csv": {
+      "keys": [
+        "case_id"
+      ],
+      "rows": 320,
+      "columns": [
+        "case_id",
+        "scenario",
+        "schedule",
+        "arm",
+        "Y",
+        "qualified",
+        "timely",
+        "first_contact_tick",
+        "completion_tick",
+        "failure",
+        "severe",
+        "branch_tick",
+        "raw_sha256"
+      ],
+      "source": "scripts/followup.py; evidence/followup and Raw/R02_Native_Flights.zip",
+      "sha256": "eb4bfecb6de1a7140fb8c90e6460dc311c076001245579a5b5f7fc26a4f84928"
+    },
+    "r02_gates.csv": {
+      "keys": [
+        "gate"
+      ],
+      "rows": 8,
+      "columns": [
+        "gate",
+        "passed"
+      ],
+      "source": "scripts/followup.py; evidence/followup and Raw/R02_Native_Flights.zip",
+      "sha256": "f6082aa2a62a9d6176a13598ef85f7f157c2fccd03231e78dd3d6420b13d52e0"
+    },
+    "r02_prefixes.csv": {
+      "keys": [
+        "scenario",
+        "schedule"
+      ],
+      "rows": 40,
+      "columns": [
+        "scenario",
+        "schedule",
+        "source_case",
+        "linked_arms",
+        "recorded_digest",
+        "boundary_tick",
+        "bank_diagnostic_arrays",
+        "mpc_checks",
+        "pid_updates",
+        "max_bank_abs",
+        "max_accel_or_flag_abs",
+        "max_rpm_abs",
+        "bank_internal_sha256",
+        "mpc_internal_sha256",
+        "pid_internal_sha256"
+      ],
+      "source": "scripts/followup.py; evidence/followup and Raw/R02_Native_Flights.zip",
+      "sha256": "86746f41f6b68b6c86ff42448b201957b8bf13a934bf8139c6258d338f57d6d4"
+    },
+    "r02_scenario_effects.csv": {
+      "keys": [
+        "scenario"
+      ],
+      "rows": 20,
+      "columns": [
+        "scenario",
+        "D_N",
+        "V_N_1",
+        "V_N_0",
+        "V_N",
+        "P_N_1",
+        "P_N_0",
+        "P_N",
+        "J_N",
+        "D_L",
+        "V_L_1",
+        "V_L_0",
+        "V_L",
+        "P_L_1",
+        "P_L_0",
+        "P_L",
+        "J_L",
+        "I_full",
+        "I_v",
+        "I_p",
+        "I_joint",
+        "I_v_0",
+        "I_v_1",
+        "I_p_0",
+        "I_p_1",
+        "I_v_minus_p"
+      ],
+      "source": "scripts/followup.py; evidence/followup and Raw/R02_Native_Flights.zip",
+      "sha256": "ea5464e28b59413eb40ed0fc3d13b2280285b15a970ed84677bd0df81205bd41"
+    },
+    "r03_arm_endpoints.csv": {
+      "keys": [
+        "cohort",
+        "population",
+        "arm"
+      ],
+      "rows": 16,
+      "columns": [
+        "cohort",
+        "arm",
+        "population",
+        "scenarios",
+        "n",
+        "Q",
+        "L",
+        "R_other",
+        "Y",
+        "severe"
+      ],
+      "source": "scripts/followup.py; evidence/followup and paired cohorts from Raw/New_Experiment_Raw.zip and Raw/R02_Native_Flights.zip",
+      "sha256": "ea7d7164b13f2303687158f8e72aba547b1223c908386434e29622e8922602a7"
+    },
+    "r03_events.csv": {
+      "keys": [
+        "case_id"
+      ],
+      "rows": 480,
+      "columns": [
+        "case_id",
+        "cohort",
+        "scenario",
+        "schedule",
+        "arm",
+        "Q",
+        "L",
+        "R_other",
+        "Y",
+        "first_contact_tick",
+        "zero_command_tick",
+        "support_start_tick",
+        "completion_tick",
+        "severe",
+        "failure"
+      ],
+      "source": "scripts/followup.py; evidence/followup and paired cohorts from Raw/New_Experiment_Raw.zip and Raw/R02_Native_Flights.zip",
+      "sha256": "9e5f32fd6723f372c79bbd7be18e0165f7f484b51fb624c63c4a391c96b6b7da"
+    },
+    "r03_margins.csv": {
+      "keys": [
+        "cohort",
+        "scenario",
+        "schedule"
+      ],
+      "rows": 120,
+      "columns": [
+        "cohort",
+        "scenario",
+        "schedule",
+        "eligible_edges",
+        "selection",
+        "tD",
+        "tB",
+        "z_after",
+        "updates",
+        "T_ref",
+        "M",
+        "ref_segment_end_tick"
+      ],
+      "source": "scripts/followup.py; evidence/followup and paired cohorts from Raw/New_Experiment_Raw.zip and Raw/R02_Native_Flights.zip",
+      "sha256": "671041418be51d5b86ea34c0d5947268fa05ffa05a945c8471cbe10c61413858"
+    },
+    "r03_matches.csv": {
+      "keys": [
+        "r02_scenario"
+      ],
+      "rows": 16,
+      "columns": [
+        "r02_scenario",
+        "c3_scenario",
+        "r02_EE_ticks",
+        "c3_EE_ticks",
+        "abs_EE_ticks",
+        "r02_LL_ticks",
+        "c3_LL_ticks",
+        "abs_LL_ticks"
+      ],
+      "source": "scripts/followup.py; evidence/followup and paired cohorts from Raw/New_Experiment_Raw.zip and Raw/R02_Native_Flights.zip",
+      "sha256": "b5eeac2cc7259d5502d9da0f24aaecab4ed7f70b14f8f188439bbb1eafce8fde"
+    },
+    "reconstructed_prefix_states.csv": {
+      "keys": [
+        "cohort",
+        "setting",
+        "scenario",
+        "schedule",
+        "approach"
+      ],
+      "rows": 520,
+      "columns": [
+        "cohort",
+        "setting",
+        "scenario",
+        "schedule",
+        "approach",
+        "source_case",
+        "linked_arms",
+        "boundary_tick",
+        "bank_diagnostic_arrays",
+        "mpc_checks",
+        "pid_updates",
+        "max_bank_abs",
+        "max_accel_or_flag_abs",
+        "max_rpm_abs",
+        "bank_internal_sha256",
+        "mpc_internal_sha256",
+        "pid_internal_sha256"
+      ],
+      "source": "scripts/internal_states.py; deterministic replay on linked common-prefix inputs",
+      "sha256": "c4ce3081542f671aef3f852397083bfe28f390da4f0ac73ceaf7a2b37f6eb6a0"
+    },
+    "reference_verification.csv": {
+      "keys": [
+        "key"
+      ],
+      "rows": 22,
+      "columns": [
+        "number",
+        "key",
+        "title",
+        "authors_in_revised_bib",
+        "year",
+        "venue",
+        "volume",
+        "pages_or_article",
+        "doi",
+        "primary_url",
+        "record",
+        "checked_detail"
+      ],
+      "source": "provenance/catalog/reference_verification.csv; baseline primary-source records",
+      "sha256": "812b3ac2cd8e79d8b89e05b7b28b0ef1eb712c77f2324c36e1c062603a796705"
+    },
+    "scenario_interactions.csv": {
+      "keys": [
+        "cohort",
+        "scenario"
+      ],
+      "rows": 200,
+      "columns": [
+        "cohort",
+        "scenario",
+        "NC_EE",
+        "NV_EE",
+        "LC_EE",
+        "LV_EE",
+        "NC_LL",
+        "NV_LL",
+        "LC_LL",
+        "LV_LL",
+        "delta_N",
+        "delta_T",
+        "Delta",
+        "Gamma"
+      ],
+      "source": "scripts/summarize.py; verified per-flight and fixed-input exports",
+      "sha256": "408df9a63e740b7f7583f8201d9e61b37c483a35c2cc1655fad79b41b62fe053"
+    },
+    "sensitivity_paired_change.csv": {
+      "keys": [
+        "setting"
+      ],
+      "rows": 6,
+      "columns": [
+        "setting",
+        "scenarios",
+        "blocks",
+        "reference",
+        "mean_pp",
+        "lower_pp",
+        "upper_pp",
+        "positive",
+        "negative",
+        "tied",
+        "p_greater",
+        "loo_min_pp",
+        "loo_max_pp"
+      ],
+      "source": "scripts/summarize.py; verified per-flight and fixed-input exports",
+      "sha256": "1da889fe811100d5945668377e62364877dcb29d23324dac0e9373789f03dde9"
+    },
+    "solver_by_arm.csv": {
+      "keys": [
+        "cohort",
+        "motion",
+        "preview"
+      ],
+      "rows": 94,
+      "columns": [
+        "cohort",
+        "motion",
+        "preview",
+        "assigned",
+        "calls",
+        "nonzero_status",
+        "fallback",
+        "max_iterations",
+        "timed_calls",
+        "sum_wall_s",
+        "mean_wall_ms"
+      ],
+      "source": "scripts/summarize.py; verified per-flight and fixed-input exports",
+      "sha256": "f329f339dc18ec9e9e9bae352ecb29b27d5764d5baf7927ac856af384bb529e9"
+    }
+  }
+}

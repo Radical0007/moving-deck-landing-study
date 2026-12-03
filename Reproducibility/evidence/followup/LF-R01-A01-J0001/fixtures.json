@@ -1,0 +1,17 @@
+{
+  "same_trace_three_cutoffs": true,
+  "contact_at_D_minus_156": true,
+  "contact_at_D_minus_155": true,
+  "119_vs_120": true,
+  "interrupted_support": true,
+  "first_unqualified_fixed": true,
+  "severe_can_revoke": true,
+  "same_contact_different_completion": true,
+  "cancel_for_zero_interaction": true,
+  "same_score_different_command": true,
+  "numerical_vs_wall": true,
+  "early_censored": true,
+  "triangular": true,
+  "signed_contributions": true,
+  "standard_json_roundtrip": true
+}

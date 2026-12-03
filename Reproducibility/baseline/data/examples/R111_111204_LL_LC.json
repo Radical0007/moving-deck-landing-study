@@ -1,0 +1,203 @@
+{
+  "episode": "R111_111204_LL_LC",
+  "id": "R111-111204",
+  "role": "privileged_mechanism_development",
+  "motion": "NONUNIFORM",
+  "condition": "LL",
+  "method": "MMAE-PERIODIC-MPC",
+  "privileged": false,
+  "periodic_shadow": false,
+  "replay": false,
+  "initial_y": 0.1095538789391663,
+  "phase": 2.3844586087031368,
+  "physical": {
+    "vehicle": 1,
+    "ground": 0,
+    "deck": 2,
+    "deck_link": 0,
+    "drone_mass": 0.027,
+    "g": 9.8,
+    "kf": 3.16e-10,
+    "km": 7.94e-12,
+    "max_rpm": 21702.64377525105,
+    "collision": [
+      [
+        1,
+        -1,
+        5,
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "unknown_file",
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    ],
+    "drone_dynamics": [
+      0.027,
+      0.5,
+      [
+        1.4e-05,
+        1.4e-05,
+        2.17e-05
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      0.0,
+      0.0,
+      0.0,
+      -1.0,
+      -1.0,
+      2,
+      0.001
+    ],
+    "deck_dynamics": [
+      2.0,
+      0.8,
+      [
+        0.042083333333333334,
+        0.042083333333333334,
+        0.08333333333333333
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      0.0,
+      0.0,
+      0.0,
+      -1.0,
+      -1.0,
+      2,
+      0.001
+    ],
+    "prismatic_axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "controller_hz": 48,
+    "physical_hz": 240,
+    "deck_AABB": [
+      [
+        -0.25,
+        -0.25,
+        0.2
+      ],
+      [
+        0.25,
+        0.25,
+        0.25
+      ]
+    ]
+  },
+  "steps": 2880,
+  "outer": 144,
+  "motion_motor_force_limit_N": 50,
+  "contact_trigger_tick": null,
+  "numerical_termination": false,
+  "obs_count": 216,
+  "raw_sha256": "29eaaef4815ef51e9a57ec46d87087ce9d024cdb1c152c9779ef1a02b8e79466",
+  "original_score": {
+    "success": false,
+    "first_touch": null,
+    "touchdown_valid": false,
+    "severe": {
+      "ground": false,
+      "impact": false,
+      "tilt": false,
+      "numerical": false
+    },
+    "longest_stable_s": 0.0,
+    "stable_ticks": 0,
+    "failure": "F2",
+    "ever_descended": true,
+    "interruption_count": 3,
+    "uncertainty_or_distance_loss_transitions": 3,
+    "final_xy_distance": 0.1996902753017641,
+    "side_steps": 0,
+    "ground_steps": 0,
+    "force_rectified_sum": 0.0,
+    "noise_release": 216,
+    "state_outer_seconds": {
+      "0": 3.4166666666666665,
+      "1": 3.0,
+      "2": 5.583333333333333
+    },
+    "states_physics_seconds": {
+      "0": 3.4166666666666665,
+      "1": 3.0,
+      "2": 5.583333333333333,
+      "3": 0.0,
+      "4": 0.0
+    },
+    "max_age": 1.4583333333333333,
+    "pos_est_RMSE": 0.06482107710055554,
+    "vel_est_RMSE": 0.150227380847074,
+    "max_position_sigma": 0.4398785243250035,
+    "position_uncertainty_contract": "iso independent axes; sigma=sqrt(P00)",
+    "dropout_recovery_tick_s": [
+      5.0,
+      8.5
+    ],
+    "after_reacquisition_to_descent_s": [
+      2.0833333333333335,
+      0.25
+    ],
+    "max_applied_rpm": 21000.1381059723,
+    "rotor_clipped_counts": 0,
+    "deck_velocity_tracking_RMSE": 0.0,
+    "solves": 144,
+    "fallbacks": 0,
+    "actual_solver_wall_s": 0.14995290015940554,
+    "max_proposed_constraint_violation": 0.0,
+    "CPU_seconds": 0.484375,
+    "wall_seconds": 0.47878780000610277
+  },
+  "latch_tick": 2100,
+  "factorial": "LC",
+  "motion_started": 2120,
+  "K_authority": false,
+  "operations": {
+    "episodes": 1,
+    "mpc_episodes": 1,
+    "world": 1,
+    "measurement": 288,
+    "outer": 144,
+    "solves": 144,
+    "bottom_start": 144,
+    "bottom_iter": 1084,
+    "bottom_returns": 144,
+    "inner": 576,
+    "platform_drive": 2880,
+    "phys": 2880,
+    "fits": 51
+  }
+}

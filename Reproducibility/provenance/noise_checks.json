@@ -1,0 +1,9 @@
+{
+  "equal_full_noise_blocks": {
+    "C3": 80,
+    "R02": 40
+  },
+  "samples_per_flight": 288,
+  "axes": 3,
+  "equality": "dtype, shape and SHA256 of all realized sample bytes"
+}

@@ -1,0 +1,17 @@
+cohort,arm,population,scenarios,n,Q,L,R_other,Y,severe
+C3,NC,all,40,80,65,18,0,47,0
+C3,NC,matched,16,32,28,9,0,19,0
+C3,NV,all,40,80,41,14,0,27,0
+C3,NV,matched,16,32,18,8,0,10,0
+C3,LC,all,40,80,45,12,0,33,0
+C3,LC,matched,16,32,18,5,0,13,0
+C3,LV,all,40,80,57,16,0,41,0
+C3,LV,matched,16,32,26,8,0,18,0
+R02,NC,all,20,40,33,8,0,25,0
+R02,NC,matched,16,32,28,7,0,21,0
+R02,NV,all,20,40,20,8,0,12,0
+R02,NV,matched,16,32,16,7,0,9,0
+R02,LC,all,20,40,25,4,0,21,0
+R02,LC,matched,16,32,21,4,0,17,0
+R02,LV,all,20,40,28,11,0,17,0
+R02,LV,matched,16,32,24,10,0,14,0

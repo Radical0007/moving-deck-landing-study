@@ -1,0 +1,119 @@
+{
+  "DOI": "10.1016/j.oceaneng.2026.125162",
+  "title": [
+    "Physically constrained multi-harmonic preview of 6-DOF deck motion for prediction-enhanced UAV landing"
+  ],
+  "author": [
+    {
+      "given": "Zhenghao",
+      "family": "Shen",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-6569-6286",
+      "authenticated-orcid": false,
+      "given": "Guiyong",
+      "family": "Zhang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Wuhong",
+      "family": "Guo",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Baotai",
+      "family": "Yao",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Zhifan",
+      "family": "Zhang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Yutong",
+      "family": "Sui",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jiuyang",
+      "family": "Cang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        5
+      ]
+    ]
+  },
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        5
+      ]
+    ]
+  },
+  "container-title": [
+    "Ocean Engineering"
+  ],
+  "volume": "355",
+  "issue": null,
+  "page": "125162",
+  "article-number": "125162",
+  "publisher": "Elsevier BV",
+  "URL": "https://doi.org/10.1016/j.oceaneng.2026.125162"
+}

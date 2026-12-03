@@ -1,0 +1,3469 @@
+{
+  "status": "FORMAL_JOINT_POST_STAGE_EFFECT_NOT_CONFIRMED",
+  "gates": {
+    "F0": true,
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": false,
+    "F5": false,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "U": false
+  },
+  "planned": 240,
+  "actual": 240,
+  "fixed_base_groups": 30,
+  "panel": {
+    "low": {
+      "methods": {
+        "CC": {
+          "n": 32,
+          "success": 2,
+          "timely": 2,
+          "raw_no_contact": 30,
+          "late_qualifying": 0
+        },
+        "CV": {
+          "n": 32,
+          "success": 10,
+          "timely": 10,
+          "raw_no_contact": 20,
+          "late_qualifying": 2
+        },
+        "VV": {
+          "n": 32,
+          "success": 13,
+          "timely": 13,
+          "raw_no_contact": 17,
+          "late_qualifying": 2
+        },
+        "VC": {
+          "n": 32,
+          "success": 5,
+          "timely": 5,
+          "raw_no_contact": 27,
+          "late_qualifying": 0
+        }
+      },
+      "complete": 32,
+      "planned": 32,
+      "pre_C_post": 3,
+      "pre_V_post": 3,
+      "interaction": 0,
+      "P1": {
+        "n": 32,
+        "net": 8,
+        "gross_gain": 8,
+        "gross_loss": 0,
+        "both_success": 2,
+        "both_fail": 22,
+        "exposure": 27,
+        "exposure_ids": [
+          25695627,
+          365478307,
+          456450878,
+          522203100,
+          727615711,
+          816924142,
+          1042701957,
+          1059055607,
+          1287343856,
+          1296247077,
+          1603423997,
+          1627131354,
+          1670311347,
+          1730616439,
+          1892175457,
+          2056351754
+        ],
+        "different_command_ids": [
+          25695627,
+          365478307,
+          456450878,
+          522203100,
+          727615711,
+          816924142,
+          1042701957,
+          1059055607,
+          1287343856,
+          1296247077,
+          1603423997,
+          1627131354,
+          1670311347,
+          1730616439,
+          1892175457,
+          2056351754
+        ],
+        "gain_ids": [
+          25695627,
+          727615711,
+          816924142,
+          1287343856,
+          1627131354,
+          1730616439,
+          1892175457
+        ],
+        "loss_ids": [],
+        "fewer_exits": 11,
+        "more_exits": 1,
+        "fewer_exit_ids": [
+          25695627,
+          522203100,
+          727615711,
+          816924142,
+          1042701957,
+          1287343856,
+          1627131354,
+          1670311347,
+          1730616439,
+          1892175457
+        ],
+        "strict_ids": [
+          25695627,
+          727615711,
+          816924142,
+          1287343856,
+          1627131354,
+          1730616439,
+          1892175457
+        ],
+        "exit_reduction": 11,
+        "discordant": [
+          {
+            "base": 727615711,
+            "contract": "EE",
+            "delta": 1,
+            "C": {
+              "method": "CC",
+              "latch": 1740,
+              "recovery": 1680,
+              "post_slot": 1760,
+              "post_actual": 1760,
+              "run_hash": "ffeaa603458417b5e5769b9da04e620b6ce780d0989e0e364095671eff981ff6",
+              "QR": 69,
+              "score": {
+                "success": false,
+                "contact_tick": null,
+                "stable_ticks": 0,
+                "completion_tick": null,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": false,
+                "failure": "F2"
+              },
+              "exits": [
+                820,
+                1440,
+                1800,
+                2220
+              ],
+              "entries": [
+                780,
+                1020,
+                1740,
+                1900
+              ],
+              "cutoff_eligible": false,
+              "raw_first": null,
+              "steps": 2880
+            },
+            "V": {
+              "method": "CV",
+              "latch": 1740,
+              "recovery": 1680,
+              "post_slot": 1760,
+              "post_actual": 1760,
+              "run_hash": "910117338bb371ecfef449126addb05210846dc08526d1e7d76704db481d1930",
+              "QR": 33,
+              "score": {
+                "success": true,
+                "contact_tick": 2159,
+                "stable_ticks": 685,
+                "completion_tick": 2315,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": true,
+                "failure": null
+              },
+              "exits": [
+                820,
+                1440
+              ],
+              "entries": [
+                780,
+                1020,
+                1740
+              ],
+              "cutoff_eligible": true,
+              "raw_first": 2159,
+              "steps": 2880
+            },
+            "observed": {
+              "prefix_SHA256": "90d9af1055148f5ce740bfded904132fd637d889bd5b4f31bb37d9ae56b7ad5c",
+              "boundary": 1760,
+              "latch": 1740,
+              "post_slot": 1760,
+              "c_actual": 1760,
+              "v_actual": 1760,
+              "first_differing_preview": 1760,
+              "first_differing_applied_horizontal": 1760,
+              "common_end": 2159,
+              "C_exits": [
+                1800
+              ],
+              "V_exits": [],
+              "C_rise_ticks": 60,
+              "V_rise_ticks": 0,
+              "first_different_supervision": 1800,
+              "last_C_reference": 0.42916666666666636,
+              "last_V_reference": 0.2625,
+              "last_C_mode": 1,
+              "last_V_mode": 1,
+              "strict": [
+                {
+                  "t": 1800,
+                  "non_descent_difference_ticks": 100,
+                  "reference_difference_m": 0.16666666666666696,
+                  "C_guard": [
+                    0.009250121517737575,
+                    0.0,
+                    0.02487615998624519,
+                    0.31669424290727305
+                  ],
+                  "V_guard": [
+                    0.009250121517737575,
+                    0.0,
+                    0.0274604487618175,
+                    0.27777506146113473
+                  ],
+                  "C_z": 0.6454164027645197,
+                  "V_z": 0.645353148501743
+                }
+              ]
+            }
+          },
+          {
+            "base": 1892175457,
+            "contract": "EE",
+            "delta": 1,
+            "C": {
+              "method": "CC",
+              "latch": 1840,
+              "recovery": 1680,
+              "post_slot": 1860,
+              "post_actual": 1860,
+              "run_hash": "f89e06fc246592fd3a0b2940f134bfab536760da78dbd36f59dbb87366f6caf7",
+              "QR": 69,
+              "score": {
+                "success": false,
+                "contact_tick": null,
+                "stable_ticks": 0,
+                "completion_tick": null,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": false,
+                "failure": "F2"
+              },
+              "exits": [
+                1420,
+                2180
+              ],
+              "entries": [
+                1100,
+                1840
+              ],
+              "cutoff_eligible": false,
+              "raw_first": null,
+              "steps": 2880
+            },
+            "V": {
+              "method": "CV",
+              "latch": 1840,
+              "recovery": 1680,
+              "post_slot": 1860,
+              "post_actual": 1860,
+              "run_hash": "c83ef4a73c52c1422ad9e94ba95ac727b1537ac0aafdaef2f027bd9c3807c9c5",
+              "QR": 39,
+              "score": {
+                "success": true,
+                "contact_tick": 2274,
+                "stable_ticks": 570,
+                "completion_tick": 2430,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": true,
+                "failure": null
+              },
+              "exits": [
+                1420
+              ],
+              "entries": [
+                1100,
+                1840
+              ],
+              "cutoff_eligible": true,
+              "raw_first": 2274,
+              "steps": 2880
+            },
+            "observed": {
+              "prefix_SHA256": "5fef63da2838c85c4fbf2d76f288c036569fe644a5c663a33013029c432e7605",
+              "boundary": 1860,
+              "latch": 1840,
+              "post_slot": 1860,
+              "c_actual": 1860,
+              "v_actual": 1860,
+              "first_differing_preview": 1860,
+              "first_differing_applied_horizontal": 1860,
+              "common_end": 2274,
+              "C_exits": [
+                2180
+              ],
+              "V_exits": [],
+              "C_rise_ticks": 100,
+              "V_rise_ticks": 0,
+              "first_different_supervision": 2180,
+              "last_C_reference": 0.466666666666666,
+              "last_V_reference": 0.2625,
+              "last_C_mode": 2,
+              "last_V_mode": 1,
+              "strict": [
+                {
+                  "t": 2180,
+                  "non_descent_difference_ticks": 100,
+                  "reference_difference_m": 0.204166666666666,
+                  "C_guard": [
+                    0.008877715960310987,
+                    0.0,
+                    0.09792906219929681,
+                    0.3033364942620384
+                  ],
+                  "V_guard": [
+                    0.008877715960310987,
+                    0.0,
+                    0.06739074273232984,
+                    0.10064365388047401
+                  ],
+                  "C_z": 0.36355679767631255,
+                  "V_z": 0.36372819257739125
+                }
+              ]
+            }
+          },
+          {
+            "base": 1627131354,
+            "contract": "EE",
+            "delta": 1,
+            "C": {
+              "method": "CC",
+              "latch": 1860,
+              "recovery": 1680,
+              "post_slot": 1880,
+              "post_actual": 1880,
+              "run_hash": "38e73038dc6c4d8e25b9bdc3481181bf26569bd1bd15a7668841c6370faceb22",
+              "QR": 69,
+              "score": {
+                "success": false,
+                "contact_tick": null,
+                "stable_ticks": 0,
+                "completion_tick": null,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": false,
+                "failure": "F2"
+              },
+              "exits": [
+                1440,
+                1880,
+                2360
+              ],
+              "entries": [
+                1060,
+                1860,
+                2060
+              ],
+              "cutoff_eligible": false,
+              "raw_first": null,
+              "steps": 2880
+            },
+            "V": {
+              "method": "CV",
+              "latch": 1860,
+              "recovery": 1680,
+              "post_slot": 1880,
+              "post_actual": 1880,
+              "run_hash": "ab5c22d417f5cb49b5447659c6d38a0b1921de8ec41b96e25f86add0bb798248",
+              "QR": 48,
+              "score": {
+                "success": true,
+                "contact_tick": 2458,
+                "stable_ticks": 386,
+                "completion_tick": 2614,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": true,
+                "failure": null
+              },
+              "exits": [
+                1440,
+                1880
+              ],
+              "entries": [
+                1060,
+                1860,
+                2040
+              ],
+              "cutoff_eligible": true,
+              "raw_first": 2458,
+              "steps": 2880
+            },
+            "observed": {
+              "prefix_SHA256": "31dc3325fe5bda63728df515943264a31baefbac9770916ea8bbbceb6c30c665",
+              "boundary": 1880,
+              "latch": 1860,
+              "post_slot": 1880,
+              "c_actual": 1880,
+              "v_actual": 1880,
+              "first_differing_preview": 1880,
+              "first_differing_applied_horizontal": 1880,
+              "common_end": 2458,
+              "C_exits": [
+                1880,
+                2360
+              ],
+              "V_exits": [
+                1880
+              ],
+              "C_rise_ticks": 120,
+              "V_rise_ticks": 20,
+              "first_different_supervision": 1980,
+              "last_C_reference": 0.4916666666666663,
+              "last_V_reference": 0.2625,
+              "last_C_mode": 2,
+              "last_V_mode": 1,
+              "strict": [
+                {
+                  "t": 2360,
+                  "non_descent_difference_ticks": 100,
+                  "reference_difference_m": 0.2291666666666663,
+                  "C_guard": [
+                    0.008696668847038767,
+                    0.0,
+                    0.06707144387164637,
+                    0.34394800603668046
+                  ],
+                  "V_guard": [
+                    0.008696668847038767,
+                    0.0,
+                    0.027786744838409375,
+                    0.24028207497171683
+                  ],
+                  "C_z": 0.38902196632730857,
+                  "V_z": 0.3678502031862925
+                }
+              ]
+            }
+          },
+          {
+            "base": 25695627,
+            "contract": "EE",
+            "delta": 1,
+            "C": {
+              "method": "CC",
+              "latch": 1740,
+              "recovery": 1680,
+              "post_slot": 1760,
+              "post_actual": 1760,
+              "run_hash": "4c5af6399319566b3ed4e89c93f557ed4c6044732956529444824fa94015952d",
+              "QR": 69,
+              "score": {
+                "success": false,
+                "contact_tick": null,
+                "stable_ticks": 0,
+                "completion_tick": null,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": false,
+                "failure": "F2"
+              },
+              "exits": [
+                1400,
+                1860,
+                2800
+              ],
+              "entries": [
+                1320,
+                1740,
+                2380
+              ],
+              "cutoff_eligible": false,
+              "raw_first": null,
+              "steps": 2880
+            },
+            "V": {
+              "method": "CV",
+              "latch": 1740,
+              "recovery": 1680,
+              "post_slot": 1760,
+              "post_actual": 1760,
+              "run_hash": "db1f59cadc4d2f8ee0d248ec7153f2ed9636c820c57dea025412acef4521f30f",
+              "QR": 46,
+              "score": {
+                "success": true,
+                "contact_tick": 2416,
+                "stable_ticks": 428,
+                "completion_tick": 2572,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": true,
+                "failure": null
+              },
+              "exits": [
+                1400
+              ],
+              "entries": [
+                1320,
+                1740
+              ],
+              "cutoff_eligible": true,
+              "raw_first": 2416,
+              "steps": 2880
+            },
+            "observed": {
+              "prefix_SHA256": "4f3344191fced66b25e33ef7d977e3040477992ec37e6f45e3045d55e033efb0",
+              "boundary": 1760,
+              "latch": 1740,
+              "post_slot": 1760,
+              "c_actual": 1760,
+              "v_actual": 1760,
+              "first_differing_preview": 1760,
+              "first_differing_applied_horizontal": 1760,
+              "common_end": 2416,
+              "C_exits": [
+                1860
+              ],
+              "V_exits": [],
+              "C_rise_ticks": 0,
+              "V_rise_ticks": 0,
+              "first_different_supervision": 1860,
+              "last_C_reference": 0.7999999999999998,
+              "last_V_reference": 0.2625,
+              "last_C_mode": 1,
+              "last_V_mode": 1,
+              "strict": [
+                {
+                  "t": 1860,
+                  "non_descent_difference_ticks": 520,
+                  "reference_difference_m": 0.5416666666666671,
+                  "C_guard": [
+                    0.009632776950883524,
+                    0.0,
+                    0.1801281410290836,
+                    0.3394080859241072
+                  ],
+                  "V_guard": [
+                    0.009632776950883524,
+                    0.0,
+                    0.16179418088490902,
+                    0.22787363791906867
+                  ],
+                  "C_z": 0.8460260232410202,
+                  "V_z": 0.8459657860995263
+                }
+              ]
+            }
+          },
+          {
+            "base": 1287343856,
+            "contract": "EE",
+            "delta": 1,
+            "C": {
+              "method": "CC",
+              "latch": 1740,
+              "recovery": 1680,
+              "post_slot": 1760,
+              "post_actual": 1760,
+              "run_hash": "b5714b078c93a28a133760291bfa7604b162f2cd56f09a2c7ad2b335f75c028e",
+              "QR": 69,
+              "score": {
+                "success": false,
+                "contact_tick": null,
+                "stable_ticks": 0,
+                "completion_tick": null,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": false,
+                "failure": "F2"
+              },
+              "exits": [
+                1000,
+                1460,
+                1760,
+                2260
+              ],
+              "entries": [
+                880,
+                1100,
+                1740,
+                1940
+              ],
+              "cutoff_eligible": false,
+              "raw_first": null,
+              "steps": 2880
+            },
+            "V": {
+              "method": "CV",
+              "latch": 1740,
+              "recovery": 1680,
+              "post_slot": 1760,
+              "post_actual": 1760,
+              "run_hash": "85dc91434345822d33cf10bf929e2636e4835d4dc4e5d0f5928ead0e8de7d54e",
+              "QR": 39,
+              "score": {
+                "success": true,
+                "contact_tick": 2276,
+                "stable_ticks": 568,
+                "completion_tick": 2432,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": true,
+                "failure": null
+              },
+              "exits": [
+                1000,
+                1460,
+                1760
+              ],
+              "entries": [
+                880,
+                1100,
+                1740,
+                1860
+              ],
+              "cutoff_eligible": true,
+              "raw_first": 2276,
+              "steps": 2880
+            },
+            "observed": {
+              "prefix_SHA256": "b64d1d95420a30693f72d3e3b75943a5de183c3be75e1e2dcbd3ac19a5b27cf8",
+              "boundary": 1760,
+              "latch": 1740,
+              "post_slot": 1760,
+              "c_actual": 1760,
+              "v_actual": 1760,
+              "first_differing_preview": 1760,
+              "first_differing_applied_horizontal": 1760,
+              "common_end": 2276,
+              "C_exits": [
+                1760,
+                2260
+              ],
+              "V_exits": [
+                1760
+              ],
+              "C_rise_ticks": 40,
+              "V_rise_ticks": 20,
+              "first_different_supervision": 1840,
+              "last_C_reference": 0.38749999999999973,
+              "last_V_reference": 0.2625,
+              "last_C_mode": 2,
+              "last_V_mode": 1,
+              "strict": [
+                {
+                  "t": 2260,
+                  "non_descent_difference_ticks": 20,
+                  "reference_difference_m": 0.12499999999999972,
+                  "C_guard": [
+                    0.00860955329800861,
+                    0.0,
+                    0.03526433558138756,
+                    0.37699653827545077
+                  ],
+                  "V_guard": [
+                    0.008609553298008608,
+                    0.0,
+                    0.043410767578018795,
+                    0.21681587934770338
+                  ],
+                  "C_z": 0.3681145486242658,
+                  "V_z": 0.2844595099416331
+                }
+              ]
+            }
+          },
+          {
+            "base": 816924142,
+            "contract": "EE",
+            "delta": 1,
+            "C": {
+              "method": "CC",
+              "latch": 1940,
+              "recovery": 1680,
+              "post_slot": 1960,
+              "post_actual": 1960,
+              "run_hash": "dd4cdf483cb42d74f7d9ad3a31839e01d035c08934e37fed4096f8f4d6558caf",
+              "QR": 69,
+              "score": {
+                "success": false,
+                "contact_tick": null,
+                "stable_ticks": 0,
+                "completion_tick": null,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": false,
+                "failure": "F2"
+              },
+              "exits": [
+                1420,
+                2120,
+                2360
+              ],
+              "entries": [
+                1220,
+                1940,
+                2280
+              ],
+              "cutoff_eligible": false,
+              "raw_first": null,
+              "steps": 2880
+            },
+            "V": {
+              "method": "CV",
+              "latch": 1940,
+              "recovery": 1680,
+              "post_slot": 1960,
+              "post_actual": 1960,
+              "run_hash": "78f919f72a923f464df3250aade1993bed7639ae599c815017a4fd010d021d1b",
+              "QR": 50,
+              "score": {
+                "success": true,
+                "contact_tick": 2496,
+                "stable_ticks": 348,
+                "completion_tick": 2652,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": true,
+                "failure": null
+              },
+              "exits": [
+                1420
+              ],
+              "entries": [
+                1220,
+                1940
+              ],
+              "cutoff_eligible": true,
+              "raw_first": 2496,
+              "steps": 2880
+            },
+            "observed": {
+              "prefix_SHA256": "c3c2a646060aa3161a0261e4e38d4ea6ac49ed3ab6e8b289af2cbd8167bc6b99",
+              "boundary": 1960,
+              "latch": 1940,
+              "post_slot": 1960,
+              "c_actual": 1960,
+              "v_actual": 1960,
+              "first_differing_preview": 1960,
+              "first_differing_applied_horizontal": 1960,
+              "common_end": 2496,
+              "C_exits": [
+                2120,
+                2360
+              ],
+              "V_exits": [],
+              "C_rise_ticks": 140,
+              "V_rise_ticks": 0,
+              "first_different_supervision": 2120,
+              "last_C_reference": 0.7,
+              "last_V_reference": 0.2625,
+              "last_C_mode": 2,
+              "last_V_mode": 1,
+              "strict": [
+                {
+                  "t": 2120,
+                  "non_descent_difference_ticks": 300,
+                  "reference_difference_m": 0.43749999999999994,
+                  "C_guard": [
+                    0.008947100824657385,
+                    0.0,
+                    0.18720182621909487,
+                    0.14716438741348092
+                  ],
+                  "V_guard": [
+                    0.008947100824657385,
+                    0.0,
+                    0.1254421980200337,
+                    0.06902582349448402
+                  ],
+                  "C_z": 0.6566229239075497,
+                  "V_z": 0.656752479693551
+                },
+                {
+                  "t": 2360,
+                  "non_descent_difference_ticks": 140,
+                  "reference_difference_m": 0.43749999999999994,
+                  "C_guard": [
+                    0.008992574332614195,
+                    0.0,
+                    0.06922126126022118,
+                    0.33985158465738213
+                  ],
+                  "V_guard": [
+                    0.00899257433261421,
+                    0.0,
+                    0.044613213738537896,
+                    0.20605085995049394
+                  ],
+                  "C_z": 0.6227530114830749,
+                  "V_z": 0.40520932054706044
+                }
+              ]
+            }
+          },
+          {
+            "base": 1730616439,
+            "contract": "EE",
+            "delta": 1,
+            "C": {
+              "method": "CC",
+              "latch": 1760,
+              "recovery": 1680,
+              "post_slot": 1780,
+              "post_actual": 1780,
+              "run_hash": "2e4cfb6bb8424cff75f0d2dceeab21531b840d3f332ccba85db4bbf4ccf0e7b2",
+              "QR": 69,
+              "score": {
+                "success": false,
+                "contact_tick": null,
+                "stable_ticks": 0,
+                "completion_tick": null,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": false,
+                "failure": "F2"
+              },
+              "exits": [
+                1420,
+                2120
+              ],
+              "entries": [
+                1080,
+                1760,
+                2760
+              ],
+              "cutoff_eligible": false,
+              "raw_first": null,
+              "steps": 2880
+            },
+            "V": {
+              "method": "CV",
+              "latch": 1760,
+              "recovery": 1680,
+              "post_slot": 1780,
+              "post_actual": 1780,
+              "run_hash": "3abcd088fb77f0a9761b0a74a010f9f822ac167c2f39de58aee02148018b7fd6",
+              "QR": 34,
+              "score": {
+                "success": true,
+                "contact_tick": 2175,
+                "stable_ticks": 669,
+                "completion_tick": 2331,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": true,
+                "failure": null
+              },
+              "exits": [
+                1420
+              ],
+              "entries": [
+                1080,
+                1760
+              ],
+              "cutoff_eligible": true,
+              "raw_first": 2175,
+              "steps": 2880
+            },
+            "observed": {
+              "prefix_SHA256": "9c051d3b59207cef790c49ac3c0a34346072aced330bc72835324939c7705174",
+              "boundary": 1780,
+              "latch": 1760,
+              "post_slot": 1780,
+              "c_actual": 1780,
+              "v_actual": 1780,
+              "first_differing_preview": 1780,
+              "first_differing_applied_horizontal": 1780,
+              "common_end": 2175,
+              "C_exits": [
+                2120
+              ],
+              "V_exits": [],
+              "C_rise_ticks": 60,
+              "V_rise_ticks": 0,
+              "first_different_supervision": 2120,
+              "last_C_reference": 0.38749999999999973,
+              "last_V_reference": 0.2625,
+              "last_C_mode": 2,
+              "last_V_mode": 1,
+              "strict": [
+                {
+                  "t": 2120,
+                  "non_descent_difference_ticks": 60,
+                  "reference_difference_m": 0.12499999999999972,
+                  "C_guard": [
+                    0.00918915252965323,
+                    0.0,
+                    0.10630551915314197,
+                    0.32888563458057174
+                  ],
+                  "V_guard": [
+                    0.009189152529653232,
+                    0.0,
+                    0.08325943976820056,
+                    0.1674348474828974
+                  ],
+                  "C_z": 0.32635433705248673,
+                  "V_z": 0.3262025343145265
+                }
+              ]
+            }
+          },
+          {
+            "base": 1730616439,
+            "contract": "LL",
+            "delta": 1,
+            "C": {
+              "method": "CC",
+              "latch": 2100,
+              "recovery": 2040,
+              "post_slot": 2120,
+              "post_actual": 2120,
+              "run_hash": "9c43cceef2f2b474a09c9cf751af4ff622472cb5b5831863cb9cbd53130fbb08",
+              "QR": 51,
+              "score": {
+                "success": false,
+                "contact_tick": null,
+                "stable_ticks": 0,
+                "completion_tick": null,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": false,
+                "failure": "F2"
+              },
+              "exits": [
+                820,
+                960,
+                1680,
+                2120
+              ],
+              "entries": [
+                780,
+                900,
+                1320,
+                2100,
+                2800
+              ],
+              "cutoff_eligible": false,
+              "raw_first": null,
+              "steps": 2880
+            },
+            "V": {
+              "method": "CV",
+              "latch": 2100,
+              "recovery": 2040,
+              "post_slot": 2120,
+              "post_actual": 2120,
+              "run_hash": "69ead506734d0b3577c211dff0211d037638fd6b47f5ccc3d450c71451103a58",
+              "QR": 38,
+              "score": {
+                "success": true,
+                "contact_tick": 2618,
+                "stable_ticks": 226,
+                "completion_tick": 2774,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": true,
+                "failure": null
+              },
+              "exits": [
+                820,
+                960,
+                1680,
+                2120
+              ],
+              "entries": [
+                780,
+                900,
+                1320,
+                2100,
+                2200
+              ],
+              "cutoff_eligible": true,
+              "raw_first": 2618,
+              "steps": 2880
+            },
+            "observed": {
+              "prefix_SHA256": "13e0e2030cdd8be5b9a7ec078b092b5b16e5fdc4fec0900219bb8e5bf858d5bd",
+              "boundary": 2120,
+              "latch": 2100,
+              "post_slot": 2120,
+              "c_actual": 2120,
+              "v_actual": 2120,
+              "first_differing_preview": 2120,
+              "first_differing_applied_horizontal": 2120,
+              "common_end": 2618,
+              "C_exits": [
+                2120
+              ],
+              "V_exits": [
+                2120
+              ],
+              "C_rise_ticks": 20,
+              "V_rise_ticks": 20,
+              "first_different_supervision": 2160,
+              "last_C_reference": 0.7,
+              "last_V_reference": 0.2625,
+              "last_C_mode": 2,
+              "last_V_mode": 1,
+              "strict": []
+            }
+          }
+        ]
+      },
+      "P2": {
+        "n": 32,
+        "net": 8,
+        "gross_gain": 8,
+        "gross_loss": 0,
+        "both_success": 5,
+        "both_fail": 19,
+        "exposure": 28,
+        "exposure_ids": [
+          25695627,
+          365478307,
+          456450878,
+          522203100,
+          727615711,
+          816924142,
+          1042701957,
+          1059055607,
+          1287343856,
+          1296247077,
+          1603423997,
+          1627131354,
+          1670311347,
+          1730616439,
+          1892175457,
+          2056351754
+        ],
+        "different_command_ids": [
+          25695627,
+          365478307,
+          456450878,
+          522203100,
+          727615711,
+          816924142,
+          1042701957,
+          1059055607,
+          1287343856,
+          1296247077,
+          1603423997,
+          1627131354,
+          1670311347,
+          1730616439,
+          1892175457,
+          2056351754
+        ],
+        "gain_ids": [
+          25695627,
+          456450878,
+          522203100,
+          816924142,
+          1627131354,
+          1730616439
+        ],
+        "loss_ids": [],
+        "fewer_exits": 12,
+        "more_exits": 1,
+        "fewer_exit_ids": [
+          25695627,
+          456450878,
+          522203100,
+          816924142,
+          1042701957,
+          1627131354,
+          1670311347,
+          1730616439,
+          2056351754
+        ],
+        "strict_ids": [
+          25695627,
+          456450878,
+          522203100,
+          816924142,
+          1627131354,
+          1730616439
+        ],
+        "exit_reduction": 14,
+        "discordant": [
+          {
+            "base": 522203100,
+            "contract": "EE",
+            "delta": 1,
+            "C": {
+              "method": "VC",
+              "latch": 1740,
+              "recovery": 1680,
+              "post_slot": 1760,
+              "post_actual": 1760,
+              "run_hash": "a59ef2beca46132fba6081fa363825c9ac3efc1b9413f50491ffbeec70e6c483",
+              "QR": 69,
+              "score": {
+                "success": false,
+                "contact_tick": null,
+                "stable_ticks": 0,
+                "completion_tick": null,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": false,
+                "failure": "F2"
+              },
+              "exits": [
+                1900,
+                2780
+              ],
+              "entries": [
+                1740,
+                2480
+              ],
+              "cutoff_eligible": false,
+              "raw_first": null,
+              "steps": 2880
+            },
+            "V": {
+              "method": "VV",
+              "latch": 1740,
+              "recovery": 1680,
+              "post_slot": 1760,
+              "post_actual": 1760,
+              "run_hash": "2bb83d1250651fc03a05fa0870c0314401afa20518acda5e0d01aa58609181a2",
+              "QR": 50,
+              "score": {
+                "success": true,
+                "contact_tick": 2498,
+                "stable_ticks": 346,
+                "completion_tick": 2654,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": true,
+                "failure": null
+              },
+              "exits": [],
+              "entries": [
+                1740
+              ],
+              "cutoff_eligible": true,
+              "raw_first": 2498,
+              "steps": 2880
+            },
+            "observed": {
+              "prefix_SHA256": "04d539d54ec38b016ceb116f0b3e25d83f0379416d96b718d50847d1a4109673",
+              "boundary": 1760,
+              "latch": 1740,
+              "post_slot": 1760,
+              "c_actual": 1760,
+              "v_actual": 1760,
+              "first_differing_preview": 1760,
+              "first_differing_applied_horizontal": 1760,
+              "common_end": 2498,
+              "C_exits": [
+                1900
+              ],
+              "V_exits": [],
+              "C_rise_ticks": 0,
+              "V_rise_ticks": 0,
+              "first_different_supervision": 1900,
+              "last_C_reference": 0.8624999999999999,
+              "last_V_reference": 0.2625,
+              "last_C_mode": 1,
+              "last_V_mode": 1,
+              "strict": [
+                {
+                  "t": 1900,
+                  "non_descent_difference_ticks": 580,
+                  "reference_difference_m": 0.6041666666666672,
+                  "C_guard": [
+                    0.009266857206474254,
+                    0.0,
+                    0.18979111055059691,
+                    0.3719669461576653
+                  ],
+                  "V_guard": [
+                    0.009266857206474254,
+                    0.0,
+                    0.1384480448471649,
+                    0.16686123098874756
+                  ],
+                  "C_z": 0.8858542084079462,
+                  "V_z": 0.8863363760517591
+                }
+              ]
+            }
+          },
+          {
+            "base": 1627131354,
+            "contract": "EE",
+            "delta": 1,
+            "C": {
+              "method": "VC",
+              "latch": 1860,
+              "recovery": 1680,
+              "post_slot": 1880,
+              "post_actual": 1880,
+              "run_hash": "736f5cceae9867f4048bc22aa3d4caa36a078981393db448a26544e88e973c26",
+              "QR": 69,
+              "score": {
+                "success": false,
+                "contact_tick": null,
+                "stable_ticks": 0,
+                "completion_tick": null,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": false,
+                "failure": "F2"
+              },
+              "exits": [
+                1440,
+                1920,
+                2360
+              ],
+              "entries": [
+                1060,
+                1860,
+                2060
+              ],
+              "cutoff_eligible": false,
+              "raw_first": null,
+              "steps": 2880
+            },
+            "V": {
+              "method": "VV",
+              "latch": 1860,
+              "recovery": 1680,
+              "post_slot": 1880,
+              "post_actual": 1880,
+              "run_hash": "b40a57019d15e1ba0a3bece1e098aaf69cc54cfd09bd83db4267d44edbb9e618",
+              "QR": 39,
+              "score": {
+                "success": true,
+                "contact_tick": 2279,
+                "stable_ticks": 565,
+                "completion_tick": 2435,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": true,
+                "failure": null
+              },
+              "exits": [
+                1440
+              ],
+              "entries": [
+                1060,
+                1860
+              ],
+              "cutoff_eligible": true,
+              "raw_first": 2279,
+              "steps": 2880
+            },
+            "observed": {
+              "prefix_SHA256": "a5d6c0a7cffda2bc60e486dc4eade1fee0e376b0f1af66c00b5977086fd7dc0d",
+              "boundary": 1880,
+              "latch": 1860,
+              "post_slot": 1880,
+              "c_actual": 1880,
+              "v_actual": 1880,
+              "first_differing_preview": 1880,
+              "first_differing_applied_horizontal": 1880,
+              "common_end": 2279,
+              "C_exits": [
+                1920
+              ],
+              "V_exits": [],
+              "C_rise_ticks": 60,
+              "V_rise_ticks": 0,
+              "first_different_supervision": 1920,
+              "last_C_reference": 0.470833333333333,
+              "last_V_reference": 0.2625,
+              "last_C_mode": 1,
+              "last_V_mode": 1,
+              "strict": [
+                {
+                  "t": 1920,
+                  "non_descent_difference_ticks": 140,
+                  "reference_difference_m": 0.20833333333333365,
+                  "C_guard": [
+                    0.008887301373501712,
+                    0.0,
+                    0.10099692778104027,
+                    0.30132108765621546
+                  ],
+                  "V_guard": [
+                    0.008887301373501712,
+                    0.0,
+                    0.10259056355049148,
+                    0.26480413987817597
+                  ],
+                  "C_z": 0.6447920206876044,
+                  "V_z": 0.6447382900390441
+                }
+              ]
+            }
+          },
+          {
+            "base": 25695627,
+            "contract": "EE",
+            "delta": 1,
+            "C": {
+              "method": "VC",
+              "latch": 1740,
+              "recovery": 1680,
+              "post_slot": 1760,
+              "post_actual": 1760,
+              "run_hash": "2c4888b740e12cdb059f6c76a6474d121d3f6c217786a43b6fd05f57017e53b8",
+              "QR": 69,
+              "score": {
+                "success": false,
+                "contact_tick": null,
+                "stable_ticks": 0,
+                "completion_tick": null,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": false,
+                "failure": "F2"
+              },
+              "exits": [
+                1400,
+                1860,
+                2260,
+                2500,
+                2680
+              ],
+              "entries": [
+                1320,
+                1740,
+                2180,
+                2380,
+                2580,
+                2820
+              ],
+              "cutoff_eligible": false,
+              "raw_first": null,
+              "steps": 2880
+            },
+            "V": {
+              "method": "VV",
+              "latch": 1740,
+              "recovery": 1680,
+              "post_slot": 1760,
+              "post_actual": 1760,
+              "run_hash": "625a757b558f3b2d016e096f5ded91b17a25df34cec47d9177b7f48628e7c95a",
+              "QR": 46,
+              "score": {
+                "success": true,
+                "contact_tick": 2416,
+                "stable_ticks": 428,
+                "completion_tick": 2572,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": true,
+                "failure": null
+              },
+              "exits": [
+                1400
+              ],
+              "entries": [
+                1320,
+                1740
+              ],
+              "cutoff_eligible": true,
+              "raw_first": 2416,
+              "steps": 2880
+            },
+            "observed": {
+              "prefix_SHA256": "a1a4de6509db50e2c381da17960340b8797c8dd3431ce9f1a26e82e7ada5fdae",
+              "boundary": 1760,
+              "latch": 1740,
+              "post_slot": 1760,
+              "c_actual": 1760,
+              "v_actual": 1760,
+              "first_differing_preview": 1760,
+              "first_differing_applied_horizontal": 1760,
+              "common_end": 2416,
+              "C_exits": [
+                1860,
+                2260
+              ],
+              "V_exits": [],
+              "C_rise_ticks": 0,
+              "V_rise_ticks": 0,
+              "first_different_supervision": 1860,
+              "last_C_reference": 0.7166666666666663,
+              "last_V_reference": 0.2625,
+              "last_C_mode": 1,
+              "last_V_mode": 1,
+              "strict": [
+                {
+                  "t": 1860,
+                  "non_descent_difference_ticks": 440,
+                  "reference_difference_m": 0.4583333333333336,
+                  "C_guard": [
+                    0.009632776950883526,
+                    0.0,
+                    0.14565762369483867,
+                    0.347459244020519
+                  ],
+                  "V_guard": [
+                    0.009632776950883526,
+                    0.0,
+                    0.12104833294910856,
+                    0.25150674470607814
+                  ],
+                  "C_z": 0.8459197093605606,
+                  "V_z": 0.8459087424775411
+                },
+                {
+                  "t": 2260,
+                  "non_descent_difference_ticks": 120,
+                  "reference_difference_m": 0.4583333333333336,
+                  "C_guard": [
+                    0.009240213537690575,
+                    0.0,
+                    0.043643383354958695,
+                    0.3575549136016369
+                  ],
+                  "V_guard": [
+                    0.009240213537690575,
+                    0.0,
+                    0.07147533340044769,
+                    0.2642606513903846
+                  ],
+                  "C_z": 0.7645244664940918,
+                  "V_z": 0.4258832141774038
+                }
+              ]
+            }
+          },
+          {
+            "base": 25695627,
+            "contract": "LL",
+            "delta": 1,
+            "C": {
+              "method": "VC",
+              "latch": 2220,
+              "recovery": 2040,
+              "post_slot": 2240,
+              "post_actual": 2240,
+              "run_hash": "c8467a06781e5a862e0eb93a639bef71358517ebf2cd095bd967aef6b5c24174",
+              "QR": 51,
+              "score": {
+                "success": false,
+                "contact_tick": null,
+                "stable_ticks": 0,
+                "completion_tick": null,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": false,
+                "failure": "F2"
+              },
+              "exits": [
+                940,
+                1760,
+                2380,
+                2680,
+                2860
+              ],
+              "entries": [
+                780,
+                1480,
+                2220,
+                2540,
+                2820
+              ],
+              "cutoff_eligible": false,
+              "raw_first": null,
+              "steps": 2880
+            },
+            "V": {
+              "method": "VV",
+              "latch": 2220,
+              "recovery": 2040,
+              "post_slot": 2240,
+              "post_actual": 2240,
+              "run_hash": "cea58eea9796e8641fc2d745b390aae2b9f815e0b4a1081b045dcf1e13ed566d",
+              "QR": 39,
+              "score": {
+                "success": true,
+                "contact_tick": 2637,
+                "stable_ticks": 207,
+                "completion_tick": 2793,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": true,
+                "failure": null
+              },
+              "exits": [
+                940,
+                1760
+              ],
+              "entries": [
+                780,
+                1480,
+                2220
+              ],
+              "cutoff_eligible": true,
+              "raw_first": 2637,
+              "steps": 2880
+            },
+            "observed": {
+              "prefix_SHA256": "579ae0ea2a47d82c7f44ff45ac202f1019318b8c5e7c8ddf047bf93b50143dcc",
+              "boundary": 2240,
+              "latch": 2220,
+              "post_slot": 2240,
+              "c_actual": 2240,
+              "v_actual": 2240,
+              "first_differing_preview": 2240,
+              "first_differing_applied_horizontal": 2240,
+              "common_end": 2637,
+              "C_exits": [
+                2380
+              ],
+              "V_exits": [],
+              "C_rise_ticks": 160,
+              "V_rise_ticks": 0,
+              "first_different_supervision": 2380,
+              "last_C_reference": 0.5958333333333331,
+              "last_V_reference": 0.2625,
+              "last_C_mode": 1,
+              "last_V_mode": 1,
+              "strict": [
+                {
+                  "t": 2380,
+                  "non_descent_difference_ticks": 160,
+                  "reference_difference_m": 0.33333333333333354,
+                  "C_guard": [
+                    0.009524937828036024,
+                    0.0,
+                    0.04985964231810654,
+                    0.30287762193290996
+                  ],
+                  "V_guard": [
+                    0.009524937828036024,
+                    0.0,
+                    0.07824615497731266,
+                    0.1528081533362673
+                  ],
+                  "C_z": 0.5359070770316362,
+                  "V_z": 0.5359747334110363
+                }
+              ]
+            }
+          },
+          {
+            "base": 816924142,
+            "contract": "EE",
+            "delta": 1,
+            "C": {
+              "method": "VC",
+              "latch": 1960,
+              "recovery": 1680,
+              "post_slot": 1980,
+              "post_actual": 1980,
+              "run_hash": "8cc3bcdf924ab769993c0434bdb32d84e2b4964e98d1034d8cf483a83e576c92",
+              "QR": 69,
+              "score": {
+                "success": false,
+                "contact_tick": null,
+                "stable_ticks": 0,
+                "completion_tick": null,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": false,
+                "failure": "F2"
+              },
+              "exits": [
+                1420,
+                2360
+              ],
+              "entries": [
+                1220,
+                1960
+              ],
+              "cutoff_eligible": false,
+              "raw_first": null,
+              "steps": 2880
+            },
+            "V": {
+              "method": "VV",
+              "latch": 1960,
+              "recovery": 1680,
+              "post_slot": 1980,
+              "post_actual": 1980,
+              "run_hash": "92ce07c7a834aa201c0a976536efff85f92c7bf06f1479137d1d17667c654027",
+              "QR": 51,
+              "score": {
+                "success": true,
+                "contact_tick": 2516,
+                "stable_ticks": 328,
+                "completion_tick": 2672,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": true,
+                "failure": null
+              },
+              "exits": [
+                1420
+              ],
+              "entries": [
+                1220,
+                1960
+              ],
+              "cutoff_eligible": true,
+              "raw_first": 2516,
+              "steps": 2880
+            },
+            "observed": {
+              "prefix_SHA256": "9671e1d6721c28a9ada65e034e7aa3a24c79eed12ca4024334c264094afeb9be",
+              "boundary": 1980,
+              "latch": 1960,
+              "post_slot": 1980,
+              "c_actual": 1980,
+              "v_actual": 1980,
+              "first_differing_preview": 1980,
+              "first_differing_applied_horizontal": 1980,
+              "common_end": 2516,
+              "C_exits": [
+                2360
+              ],
+              "V_exits": [],
+              "C_rise_ticks": 160,
+              "V_rise_ticks": 0,
+              "first_different_supervision": 2360,
+              "last_C_reference": 0.5916666666666661,
+              "last_V_reference": 0.2625,
+              "last_C_mode": 2,
+              "last_V_mode": 1,
+              "strict": [
+                {
+                  "t": 2360,
+                  "non_descent_difference_ticks": 160,
+                  "reference_difference_m": 0.3291666666666661,
+                  "C_guard": [
+                    0.008992574332614195,
+                    0.0,
+                    0.05425154358082128,
+                    0.34199017027605894
+                  ],
+                  "V_guard": [
+                    0.00899257433261421,
+                    0.0,
+                    0.05128663816745384,
+                    0.20398480184205628
+                  ],
+                  "C_z": 0.4259020190667398,
+                  "V_z": 0.4260788849430439
+                }
+              ]
+            }
+          },
+          {
+            "base": 1730616439,
+            "contract": "EE",
+            "delta": 1,
+            "C": {
+              "method": "VC",
+              "latch": 1760,
+              "recovery": 1680,
+              "post_slot": 1780,
+              "post_actual": 1780,
+              "run_hash": "bf0a1e85f285478d8f9b2e6995d8326616d0c96750fa9f7b55a2ca71493c7906",
+              "QR": 69,
+              "score": {
+                "success": false,
+                "contact_tick": null,
+                "stable_ticks": 0,
+                "completion_tick": null,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": false,
+                "failure": "F2"
+              },
+              "exits": [
+                1420,
+                2100
+              ],
+              "entries": [
+                1080,
+                1760
+              ],
+              "cutoff_eligible": false,
+              "raw_first": null,
+              "steps": 2880
+            },
+            "V": {
+              "method": "VV",
+              "latch": 1760,
+              "recovery": 1680,
+              "post_slot": 1780,
+              "post_actual": 1780,
+              "run_hash": "2b3e2464fdedb4b2e0642933cf590b7bb127b6fc76d8091a0fd15b75fd2db402",
+              "QR": 34,
+              "score": {
+                "success": true,
+                "contact_tick": 2176,
+                "stable_ticks": 668,
+                "completion_tick": 2332,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": true,
+                "failure": null
+              },
+              "exits": [
+                1420
+              ],
+              "entries": [
+                1080,
+                1760
+              ],
+              "cutoff_eligible": true,
+              "raw_first": 2176,
+              "steps": 2880
+            },
+            "observed": {
+              "prefix_SHA256": "db11c9c35f2a7c3ac881cecbc284aeab1d39a58ea772a49770de0ebde36902d3",
+              "boundary": 1780,
+              "latch": 1760,
+              "post_slot": 1780,
+              "c_actual": 1780,
+              "v_actual": 1780,
+              "first_differing_preview": 1780,
+              "first_differing_applied_horizontal": 1780,
+              "common_end": 2176,
+              "C_exits": [
+                2100
+              ],
+              "V_exits": [],
+              "C_rise_ticks": 80,
+              "V_rise_ticks": 0,
+              "first_different_supervision": 2100,
+              "last_C_reference": 0.42916666666666636,
+              "last_V_reference": 0.2625,
+              "last_C_mode": 2,
+              "last_V_mode": 1,
+              "strict": [
+                {
+                  "t": 2100,
+                  "non_descent_difference_ticks": 80,
+                  "reference_difference_m": 0.16666666666666635,
+                  "C_guard": [
+                    0.0092013094364882,
+                    0.0,
+                    0.0864376682317899,
+                    0.3199826293042148
+                  ],
+                  "V_guard": [
+                    0.009201309436488201,
+                    0.0,
+                    0.07167544161441311,
+                    0.18378192476073985
+                  ],
+                  "C_z": 0.3471369337414544,
+                  "V_z": 0.34708010206796264
+                }
+              ]
+            }
+          },
+          {
+            "base": 1730616439,
+            "contract": "LL",
+            "delta": 1,
+            "C": {
+              "method": "VC",
+              "latch": 2100,
+              "recovery": 2040,
+              "post_slot": 2120,
+              "post_actual": 2120,
+              "run_hash": "fea9a77cb48f3a7ab5a4521f726c92d528afa143d33f60b2e313ab145e96e19a",
+              "QR": 51,
+              "score": {
+                "success": false,
+                "contact_tick": null,
+                "stable_ticks": 0,
+                "completion_tick": null,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": false,
+                "failure": "F2"
+              },
+              "exits": [
+                820,
+                960,
+                1680,
+                2220
+              ],
+              "entries": [
+                780,
+                900,
+                1320,
+                2100,
+                2840
+              ],
+              "cutoff_eligible": false,
+              "raw_first": null,
+              "steps": 2880
+            },
+            "V": {
+              "method": "VV",
+              "latch": 2100,
+              "recovery": 2040,
+              "post_slot": 2120,
+              "post_actual": 2120,
+              "run_hash": "7b1ceaa4b348430cec510255c255161f4b9a0fe222dcff1851dc814b55b7d9cc",
+              "QR": 33,
+              "score": {
+                "success": true,
+                "contact_tick": 2519,
+                "stable_ticks": 325,
+                "completion_tick": 2675,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": true,
+                "failure": null
+              },
+              "exits": [
+                820,
+                960,
+                1680
+              ],
+              "entries": [
+                780,
+                900,
+                1320,
+                2100
+              ],
+              "cutoff_eligible": true,
+              "raw_first": 2519,
+              "steps": 2880
+            },
+            "observed": {
+              "prefix_SHA256": "8e6b7ba95fae5df3a2209d7f56e5c413a2926572067522f102df38aade7c1cb4",
+              "boundary": 2120,
+              "latch": 2100,
+              "post_slot": 2120,
+              "c_actual": 2120,
+              "v_actual": 2120,
+              "first_differing_preview": 2120,
+              "first_differing_applied_horizontal": 2120,
+              "common_end": 2519,
+              "C_exits": [
+                2220
+              ],
+              "V_exits": [],
+              "C_rise_ticks": 120,
+              "V_rise_ticks": 0,
+              "first_different_supervision": 2220,
+              "last_C_reference": 0.7,
+              "last_V_reference": 0.2625,
+              "last_C_mode": 2,
+              "last_V_mode": 1,
+              "strict": [
+                {
+                  "t": 2220,
+                  "non_descent_difference_ticks": 300,
+                  "reference_difference_m": 0.43749999999999994,
+                  "C_guard": [
+                    0.009289878037649985,
+                    0.0,
+                    0.1318579514681198,
+                    0.3266174990817885
+                  ],
+                  "V_guard": [
+                    0.009289878037649985,
+                    0.0,
+                    0.10414223494622621,
+                    0.17477603005677395
+                  ],
+                  "C_z": 0.5790642213120659,
+                  "V_z": 0.5791515486051785
+                }
+              ]
+            }
+          },
+          {
+            "base": 456450878,
+            "contract": "EE",
+            "delta": 1,
+            "C": {
+              "method": "VC",
+              "latch": 1800,
+              "recovery": 1680,
+              "post_slot": 1820,
+              "post_actual": 1820,
+              "run_hash": "51e2a97fec58bef1b0498c79bc549f5145dc07a823d4749bcfe3448f70d6f8ca",
+              "QR": 69,
+              "score": {
+                "success": false,
+                "contact_tick": null,
+                "stable_ticks": 0,
+                "completion_tick": null,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": false,
+                "failure": "F2"
+              },
+              "exits": [
+                1460,
+                1880,
+                2240
+              ],
+              "entries": [
+                1220,
+                1800,
+                2020
+              ],
+              "cutoff_eligible": false,
+              "raw_first": null,
+              "steps": 2880
+            },
+            "V": {
+              "method": "VV",
+              "latch": 1800,
+              "recovery": 1680,
+              "post_slot": 1820,
+              "post_actual": 1820,
+              "run_hash": "0e2d2de8dcb34781954e4cbd5677cb5acd407e310427fc474d4ba037925863c2",
+              "QR": 41,
+              "score": {
+                "success": true,
+                "contact_tick": 2314,
+                "stable_ticks": 530,
+                "completion_tick": 2470,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": true,
+                "failure": null
+              },
+              "exits": [
+                1460
+              ],
+              "entries": [
+                1220,
+                1800
+              ],
+              "cutoff_eligible": true,
+              "raw_first": 2314,
+              "steps": 2880
+            },
+            "observed": {
+              "prefix_SHA256": "bbf86f51dc2fdcfa5001b83cf0b8263616989f2703d986d667f72e9c84855a14",
+              "boundary": 1820,
+              "latch": 1800,
+              "post_slot": 1820,
+              "c_actual": 1820,
+              "v_actual": 1820,
+              "first_differing_preview": 1820,
+              "first_differing_applied_horizontal": 1820,
+              "common_end": 2314,
+              "C_exits": [
+                1880,
+                2240
+              ],
+              "V_exits": [],
+              "C_rise_ticks": 80,
+              "V_rise_ticks": 0,
+              "first_different_supervision": 1880,
+              "last_C_reference": 0.5708333333333327,
+              "last_V_reference": 0.2625,
+              "last_C_mode": 2,
+              "last_V_mode": 1,
+              "strict": [
+                {
+                  "t": 1880,
+                  "non_descent_difference_ticks": 220,
+                  "reference_difference_m": 0.30833333333333274,
+                  "C_guard": [
+                    0.008842033527236904,
+                    0.0,
+                    0.06596997829599925,
+                    0.3699629501742529
+                  ],
+                  "V_guard": [
+                    0.008842033527236904,
+                    0.0,
+                    0.07199271541157659,
+                    0.2961304661588536
+                  ],
+                  "C_z": 0.7224790704099464,
+                  "V_z": 0.7224648675835343
+                },
+                {
+                  "t": 2240,
+                  "non_descent_difference_ticks": 80,
+                  "reference_difference_m": 0.30833333333333274,
+                  "C_guard": [
+                    0.008556977522197275,
+                    0.0,
+                    0.0756719612935843,
+                    0.3422697154335539
+                  ],
+                  "V_guard": [
+                    0.008556977522197275,
+                    0.0,
+                    0.041279916814139964,
+                    0.16258870782283977
+                  ],
+                  "C_z": 0.4893276264649927,
+                  "V_z": 0.34272061206396864
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "nominal": {
+      "methods": {
+        "CC": {
+          "n": 16,
+          "success": 11,
+          "timely": 11,
+          "raw_no_contact": 3,
+          "late_qualifying": 2
+        },
+        "CV": {
+          "n": 16,
+          "success": 9,
+          "timely": 9,
+          "raw_no_contact": 4,
+          "late_qualifying": 3
+        },
+        "VV": {
+          "n": 16,
+          "success": 6,
+          "timely": 6,
+          "raw_no_contact": 6,
+          "late_qualifying": 4
+        },
+        "VC": {
+          "n": 16,
+          "success": 11,
+          "timely": 11,
+          "raw_no_contact": 1,
+          "late_qualifying": 4
+        }
+      },
+      "complete": 16,
+      "planned": 16,
+      "pre_C_post": 0,
+      "pre_V_post": -3,
+      "interaction": -3,
+      "P1": {
+        "n": 16,
+        "net": -2,
+        "gross_gain": 0,
+        "gross_loss": 2,
+        "both_success": 9,
+        "both_fail": 5,
+        "exposure": 16,
+        "exposure_ids": [
+          129853793,
+          173706716,
+          1091842617,
+          1140616832,
+          1418464436,
+          1467000220,
+          1926196056,
+          1965619539
+        ],
+        "different_command_ids": [
+          129853793,
+          173706716,
+          1091842617,
+          1140616832,
+          1418464436,
+          1467000220,
+          1926196056,
+          1965619539
+        ],
+        "gain_ids": [],
+        "loss_ids": [
+          173706716,
+          1140616832
+        ],
+        "fewer_exits": 0,
+        "more_exits": 5,
+        "fewer_exit_ids": [],
+        "strict_ids": [],
+        "exit_reduction": -5,
+        "discordant": [
+          {
+            "base": 1140616832,
+            "contract": "EE",
+            "delta": -1,
+            "C": {
+              "method": "CC",
+              "latch": 1800,
+              "recovery": 1680,
+              "post_slot": 1820,
+              "post_actual": 1820,
+              "run_hash": "90ab13f7ce703d57117951b997f2418391ad178f87712017d749ae47676ad1ba",
+              "QR": 53,
+              "score": {
+                "success": true,
+                "contact_tick": 2555,
+                "stable_ticks": 289,
+                "completion_tick": 2711,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": true,
+                "failure": null
+              },
+              "exits": [],
+              "entries": [
+                1800
+              ],
+              "cutoff_eligible": true,
+              "raw_first": 2555,
+              "steps": 2880
+            },
+            "V": {
+              "method": "CV",
+              "latch": 1800,
+              "recovery": 1680,
+              "post_slot": 1820,
+              "post_actual": 1820,
+              "run_hash": "6a2cb6264373258b8e91b959e9e368d0f4aa478c6d2241095665d82af8445e88",
+              "QR": 69,
+              "score": {
+                "success": false,
+                "contact_tick": null,
+                "stable_ticks": 0,
+                "completion_tick": null,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": false,
+                "failure": "F2"
+              },
+              "exits": [
+                2020
+              ],
+              "entries": [
+                1800,
+                2360
+              ],
+              "cutoff_eligible": false,
+              "raw_first": null,
+              "steps": 2880
+            },
+            "observed": {
+              "prefix_SHA256": "c0479104a1cab354ad51bd0c10fdb4a03a2c70e10d08fcfc0e2a937bf60bfd5b",
+              "boundary": 1820,
+              "latch": 1800,
+              "post_slot": 1820,
+              "c_actual": 1820,
+              "v_actual": 1820,
+              "first_differing_preview": 1820,
+              "first_differing_applied_horizontal": 1820,
+              "common_end": 2555,
+              "C_exits": [],
+              "V_exits": [
+                2020
+              ],
+              "C_rise_ticks": 0,
+              "V_rise_ticks": 0,
+              "first_different_supervision": 2020,
+              "last_C_reference": 0.2625,
+              "last_V_reference": 0.6124999999999995,
+              "last_C_mode": 1,
+              "last_V_mode": 1,
+              "strict": []
+            }
+          },
+          {
+            "base": 173706716,
+            "contract": "EE",
+            "delta": -1,
+            "C": {
+              "method": "CC",
+              "latch": 1780,
+              "recovery": 1680,
+              "post_slot": 1800,
+              "post_actual": 1800,
+              "run_hash": "e6e4f828cce3df60d56e1bef759202074cb18b9bbdca61dd0324183055e86b89",
+              "QR": 52,
+              "score": {
+                "success": true,
+                "contact_tick": 2534,
+                "stable_ticks": 310,
+                "completion_tick": 2690,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": true,
+                "failure": null
+              },
+              "exits": [],
+              "entries": [
+                1780
+              ],
+              "cutoff_eligible": true,
+              "raw_first": 2534,
+              "steps": 2880
+            },
+            "V": {
+              "method": "CV",
+              "latch": 1780,
+              "recovery": 1680,
+              "post_slot": 1800,
+              "post_actual": 1800,
+              "run_hash": "c6b8e24c3a01464a87ae521a1ebe7a3588084c142dcc7ff284663c15ebb6f86b",
+              "QR": 62,
+              "score": {
+                "success": false,
+                "contact_tick": 2737,
+                "stable_ticks": 107,
+                "completion_tick": null,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": true,
+                "failure": "F5"
+              },
+              "exits": [
+                2060
+              ],
+              "entries": [
+                1780,
+                2260
+              ],
+              "cutoff_eligible": false,
+              "raw_first": 2737,
+              "steps": 2880
+            },
+            "observed": {
+              "prefix_SHA256": "b2cf3ca87bf788c26b6760b3684181a8fd530522ff22e2d4a586078136d0984f",
+              "boundary": 1800,
+              "latch": 1780,
+              "post_slot": 1800,
+              "c_actual": 1800,
+              "v_actual": 1800,
+              "first_differing_preview": 1800,
+              "first_differing_applied_horizontal": 1800,
+              "common_end": 2534,
+              "C_exits": [],
+              "V_exits": [
+                2060
+              ],
+              "C_rise_ticks": 0,
+              "V_rise_ticks": 0,
+              "first_different_supervision": 2060,
+              "last_C_reference": 0.2625,
+              "last_V_reference": 0.466666666666666,
+              "last_C_mode": 1,
+              "last_V_mode": 1,
+              "strict": []
+            }
+          }
+        ]
+      },
+      "P2": {
+        "n": 16,
+        "net": -5,
+        "gross_gain": 0,
+        "gross_loss": 5,
+        "both_success": 6,
+        "both_fail": 5,
+        "exposure": 16,
+        "exposure_ids": [
+          129853793,
+          173706716,
+          1091842617,
+          1140616832,
+          1418464436,
+          1467000220,
+          1926196056,
+          1965619539
+        ],
+        "different_command_ids": [
+          129853793,
+          173706716,
+          1091842617,
+          1140616832,
+          1418464436,
+          1467000220,
+          1926196056,
+          1965619539
+        ],
+        "gain_ids": [],
+        "loss_ids": [
+          1140616832,
+          1418464436,
+          1467000220,
+          1965619539
+        ],
+        "fewer_exits": 0,
+        "more_exits": 8,
+        "fewer_exit_ids": [],
+        "strict_ids": [],
+        "exit_reduction": -8,
+        "discordant": [
+          {
+            "base": 1965619539,
+            "contract": "EE",
+            "delta": -1,
+            "C": {
+              "method": "VC",
+              "latch": 1840,
+              "recovery": 1680,
+              "post_slot": 1860,
+              "post_actual": 1860,
+              "run_hash": "cfd579a6a8358d37d623736b5245f8ab75803405c028143c18ae1d21ae685643",
+              "QR": 55,
+              "score": {
+                "success": true,
+                "contact_tick": 2596,
+                "stable_ticks": 248,
+                "completion_tick": 2752,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": true,
+                "failure": null
+              },
+              "exits": [],
+              "entries": [
+                1840
+              ],
+              "cutoff_eligible": true,
+              "raw_first": 2596,
+              "steps": 2880
+            },
+            "V": {
+              "method": "VV",
+              "latch": 1840,
+              "recovery": 1680,
+              "post_slot": 1860,
+              "post_actual": 1860,
+              "run_hash": "5f2433dad261326714e411ac50cb0b906e54e83e8a08f1618ff8101bb2157a57",
+              "QR": 63,
+              "score": {
+                "success": false,
+                "contact_tick": 2757,
+                "stable_ticks": 87,
+                "completion_tick": null,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": true,
+                "failure": "F5"
+              },
+              "exits": [
+                2120
+              ],
+              "entries": [
+                1840,
+                2280
+              ],
+              "cutoff_eligible": false,
+              "raw_first": 2757,
+              "steps": 2880
+            },
+            "observed": {
+              "prefix_SHA256": "6b9ebc048033440296f15e88cdc3c85cac6698322b01fcd74c8cae3cdb5c6fb9",
+              "boundary": 1860,
+              "latch": 1840,
+              "post_slot": 1860,
+              "c_actual": 1860,
+              "v_actual": 1860,
+              "first_differing_preview": 1860,
+              "first_differing_applied_horizontal": 1860,
+              "common_end": 2596,
+              "C_exits": [],
+              "V_exits": [
+                2120
+              ],
+              "C_rise_ticks": 0,
+              "V_rise_ticks": 0,
+              "first_different_supervision": 2120,
+              "last_C_reference": 0.2625,
+              "last_V_reference": 0.4249999999999994,
+              "last_C_mode": 1,
+              "last_V_mode": 1,
+              "strict": []
+            }
+          },
+          {
+            "base": 1467000220,
+            "contract": "LL",
+            "delta": -1,
+            "C": {
+              "method": "VC",
+              "latch": 2260,
+              "recovery": 2040,
+              "post_slot": 2280,
+              "post_actual": 2280,
+              "run_hash": "e8c00489bda3413bfdd7ec1cc5c0fbf4d71c2fb888e16eaf6b585fadabaae93d",
+              "QR": 41,
+              "score": {
+                "success": true,
+                "contact_tick": 2678,
+                "stable_ticks": 166,
+                "completion_tick": 2834,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": true,
+                "failure": null
+              },
+              "exits": [
+                960,
+                1740
+              ],
+              "entries": [
+                780,
+                1540,
+                2260
+              ],
+              "cutoff_eligible": true,
+              "raw_first": 2678,
+              "steps": 2880
+            },
+            "V": {
+              "method": "VV",
+              "latch": 2260,
+              "recovery": 2040,
+              "post_slot": 2280,
+              "post_actual": 2280,
+              "run_hash": "6af41db118726f35986942f260a0da594a75a23c06908056d38198e5d375bf4a",
+              "QR": 51,
+              "score": {
+                "success": false,
+                "contact_tick": null,
+                "stable_ticks": 0,
+                "completion_tick": null,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": false,
+                "failure": "F2"
+              },
+              "exits": [
+                960,
+                1740,
+                2480
+              ],
+              "entries": [
+                780,
+                1540,
+                2260,
+                2700
+              ],
+              "cutoff_eligible": false,
+              "raw_first": null,
+              "steps": 2880
+            },
+            "observed": {
+              "prefix_SHA256": "e428772b61fcff2dd606f96a1961bc4479e56d6c2aeaac474edfc664fa1c6899",
+              "boundary": 2280,
+              "latch": 2260,
+              "post_slot": 2280,
+              "c_actual": 2280,
+              "v_actual": 2280,
+              "first_differing_preview": 2280,
+              "first_differing_applied_horizontal": 2280,
+              "common_end": 2678,
+              "C_exits": [],
+              "V_exits": [
+                2480
+              ],
+              "C_rise_ticks": 0,
+              "V_rise_ticks": 200,
+              "first_different_supervision": 2480,
+              "last_C_reference": 0.2625,
+              "last_V_reference": 0.6791666666666666,
+              "last_C_mode": 1,
+              "last_V_mode": 2,
+              "strict": []
+            }
+          },
+          {
+            "base": 1418464436,
+            "contract": "EE",
+            "delta": -1,
+            "C": {
+              "method": "VC",
+              "latch": 2020,
+              "recovery": 1680,
+              "post_slot": 2040,
+              "post_actual": 2040,
+              "run_hash": "15fa5b8555ea65f06e7a5019cb1b4e627282dc4ad8362cf1011e6caef6c9db68",
+              "QR": 50,
+              "score": {
+                "success": true,
+                "contact_tick": 2495,
+                "stable_ticks": 349,
+                "completion_tick": 2651,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": true,
+                "failure": null
+              },
+              "exits": [
+                1400
+              ],
+              "entries": [
+                1120,
+                2020
+              ],
+              "cutoff_eligible": true,
+              "raw_first": 2495,
+              "steps": 2880
+            },
+            "V": {
+              "method": "VV",
+              "latch": 2020,
+              "recovery": 1680,
+              "post_slot": 2040,
+              "post_actual": 2040,
+              "run_hash": "ce1f653c02d311dcc1e93e3f4969e0364e7c2a502445cfccd462b9135953e605",
+              "QR": 69,
+              "score": {
+                "success": false,
+                "contact_tick": null,
+                "stable_ticks": 0,
+                "completion_tick": null,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": false,
+                "failure": "F2"
+              },
+              "exits": [
+                1400,
+                2480
+              ],
+              "entries": [
+                1120,
+                2020
+              ],
+              "cutoff_eligible": false,
+              "raw_first": null,
+              "steps": 2880
+            },
+            "observed": {
+              "prefix_SHA256": "b7953153feffacac700e49c069621724c9493e0d7064a3d2e5472d0002934faa",
+              "boundary": 2040,
+              "latch": 2020,
+              "post_slot": 2040,
+              "c_actual": 2040,
+              "v_actual": 2040,
+              "first_differing_preview": 2040,
+              "first_differing_applied_horizontal": 2040,
+              "common_end": 2495,
+              "C_exits": [],
+              "V_exits": [
+                2480
+              ],
+              "C_rise_ticks": 0,
+              "V_rise_ticks": 20,
+              "first_different_supervision": 2480,
+              "last_C_reference": 0.2625,
+              "last_V_reference": 0.2999999999999995,
+              "last_C_mode": 1,
+              "last_V_mode": 2,
+              "strict": []
+            }
+          },
+          {
+            "base": 1140616832,
+            "contract": "EE",
+            "delta": -1,
+            "C": {
+              "method": "VC",
+              "latch": 1780,
+              "recovery": 1680,
+              "post_slot": 1800,
+              "post_actual": 1800,
+              "run_hash": "744c209d69bacf8f7bfd03cf2b990d7b3b6fd3549646b844f0c1756f2287fb0f",
+              "QR": 52,
+              "score": {
+                "success": true,
+                "contact_tick": 2534,
+                "stable_ticks": 310,
+                "completion_tick": 2690,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": true,
+                "failure": null
+              },
+              "exits": [],
+              "entries": [
+                1780
+              ],
+              "cutoff_eligible": true,
+              "raw_first": 2534,
+              "steps": 2880
+            },
+            "V": {
+              "method": "VV",
+              "latch": 1780,
+              "recovery": 1680,
+              "post_slot": 1800,
+              "post_actual": 1800,
+              "run_hash": "e21d28ad3c2c7fc1d7222d1e072a0f45a3f66ca336b42d7dc25c947dba127cff",
+              "QR": 69,
+              "score": {
+                "success": false,
+                "contact_tick": null,
+                "stable_ticks": 0,
+                "completion_tick": null,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": false,
+                "failure": "F2"
+              },
+              "exits": [
+                2100
+              ],
+              "entries": [
+                1780,
+                2460
+              ],
+              "cutoff_eligible": false,
+              "raw_first": null,
+              "steps": 2880
+            },
+            "observed": {
+              "prefix_SHA256": "7dbc8e3179e5dfbbcaf6a698eeb8ffc4cba9bfc27c70d93a521e6068e6b8312f",
+              "boundary": 1800,
+              "latch": 1780,
+              "post_slot": 1800,
+              "c_actual": 1800,
+              "v_actual": 1800,
+              "first_differing_preview": 1800,
+              "first_differing_applied_horizontal": 1800,
+              "common_end": 2534,
+              "C_exits": [],
+              "V_exits": [
+                2100
+              ],
+              "C_rise_ticks": 0,
+              "V_rise_ticks": 0,
+              "first_different_supervision": 2100,
+              "last_C_reference": 0.2625,
+              "last_V_reference": 0.6333333333333329,
+              "last_C_mode": 1,
+              "last_V_mode": 1,
+              "strict": []
+            }
+          },
+          {
+            "base": 1140616832,
+            "contract": "LL",
+            "delta": -1,
+            "C": {
+              "method": "VC",
+              "latch": 2120,
+              "recovery": 2040,
+              "post_slot": 2140,
+              "post_actual": 2140,
+              "run_hash": "66eeebf515dc576e894f1ffb650e2a203c14ad9815ad0f1d0d6cc8303cab49a2",
+              "QR": 42,
+              "score": {
+                "success": true,
+                "contact_tick": 2695,
+                "stable_ticks": 149,
+                "completion_tick": 2851,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": true,
+                "failure": null
+              },
+              "exits": [
+                960
+              ],
+              "entries": [
+                780,
+                2120
+              ],
+              "cutoff_eligible": true,
+              "raw_first": 2695,
+              "steps": 2880
+            },
+            "V": {
+              "method": "VV",
+              "latch": 2120,
+              "recovery": 2040,
+              "post_slot": 2140,
+              "post_actual": 2140,
+              "run_hash": "7841af5b98d7904633549efb527e06107af4bcbd26d75eb02f8133de75489fab",
+              "QR": 48,
+              "score": {
+                "success": false,
+                "contact_tick": 2816,
+                "stable_ticks": 28,
+                "completion_tick": null,
+                "severe": {
+                  "ground": false,
+                  "impact": false,
+                  "tilt": false,
+                  "numerical": false
+                },
+                "qualifying_contact": true,
+                "failure": "F5"
+              },
+              "exits": [
+                960,
+                2200
+              ],
+              "entries": [
+                780,
+                2120,
+                2320
+              ],
+              "cutoff_eligible": false,
+              "raw_first": 2816,
+              "steps": 2880
+            },
+            "observed": {
+              "prefix_SHA256": "1a3e9baf6930d98675c52718bf0926f305d58b32ad99d912a20a1857822eead4",
+              "boundary": 2140,
+              "latch": 2120,
+              "post_slot": 2140,
+              "c_actual": 2140,
+              "v_actual": 2140,
+              "first_differing_preview": 2140,
+              "first_differing_applied_horizontal": 2140,
+              "common_end": 2695,
+              "C_exits": [],
+              "V_exits": [
+                2200
+              ],
+              "C_rise_ticks": 0,
+              "V_rise_ticks": 0,
+              "first_different_supervision": 2200,
+              "last_C_reference": 0.2625,
+              "last_V_reference": 0.38333333333333275,
+              "last_C_mode": 1,
+              "last_V_mode": 1,
+              "strict": []
+            }
+          }
+        ]
+      }
+    },
+    "high": {
+      "methods": {
+        "CC": {
+          "n": 8,
+          "success": 0,
+          "timely": 0,
+          "raw_no_contact": 8,
+          "late_qualifying": 0
+        },
+        "CV": {
+          "n": 8,
+          "success": 0,
+          "timely": 0,
+          "raw_no_contact": 8,
+          "late_qualifying": 0
+        },
+        "VV": {
+          "n": 8,
+          "success": 0,
+          "timely": 0,
+          "raw_no_contact": 8,
+          "late_qualifying": 0
+        },
+        "VC": {
+          "n": 8,
+          "success": 0,
+          "timely": 0,
+          "raw_no_contact": 8,
+          "late_qualifying": 0
+        }
+      },
+      "complete": 8,
+      "planned": 8,
+      "pre_C_post": 0,
+      "pre_V_post": 0,
+      "interaction": 0,
+      "P1": {
+        "n": 8,
+        "net": 0,
+        "gross_gain": 0,
+        "gross_loss": 0,
+        "both_success": 0,
+        "both_fail": 8,
+        "exposure": 8,
+        "exposure_ids": [
+          81101574,
+          579785347,
+          1110672127,
+          1279456197
+        ],
+        "different_command_ids": [
+          81101574,
+          579785347,
+          1110672127,
+          1279456197
+        ],
+        "gain_ids": [],
+        "loss_ids": [],
+        "fewer_exits": 0,
+        "more_exits": 3,
+        "fewer_exit_ids": [],
+        "strict_ids": [],
+        "exit_reduction": -3,
+        "discordant": []
+      },
+      "P2": {
+        "n": 8,
+        "net": 0,
+        "gross_gain": 0,
+        "gross_loss": 0,
+        "both_success": 0,
+        "both_fail": 8,
+        "exposure": 7,
+        "exposure_ids": [
+          81101574,
+          579785347,
+          1110672127,
+          1279456197
+        ],
+        "different_command_ids": [
+          81101574,
+          579785347,
+          1110672127,
+          1279456197
+        ],
+        "gain_ids": [],
+        "loss_ids": [],
+        "fewer_exits": 1,
+        "more_exits": 2,
+        "fewer_exit_ids": [
+          579785347
+        ],
+        "strict_ids": [],
+        "exit_reduction": -1,
+        "discordant": []
+      }
+    },
+    "constant": {
+      "methods": {
+        "CC": {
+          "n": 4,
+          "success": 4,
+          "timely": 4,
+          "raw_no_contact": 0,
+          "late_qualifying": 0
+        },
+        "CV": {
+          "n": 4,
+          "success": 4,
+          "timely": 4,
+          "raw_no_contact": 0,
+          "late_qualifying": 0
+        },
+        "VV": {
+          "n": 4,
+          "success": 4,
+          "timely": 4,
+          "raw_no_contact": 0,
+          "late_qualifying": 0
+        },
+        "VC": {
+          "n": 4,
+          "success": 4,
+          "timely": 4,
+          "raw_no_contact": 0,
+          "late_qualifying": 0
+        }
+      },
+      "complete": 4,
+      "planned": 4,
+      "pre_C_post": 0,
+      "pre_V_post": 0,
+      "interaction": 0,
+      "P1": {
+        "n": 4,
+        "net": 0,
+        "gross_gain": 0,
+        "gross_loss": 0,
+        "both_success": 4,
+        "both_fail": 0,
+        "exposure": 4,
+        "exposure_ids": [
+          147052817,
+          234822489
+        ],
+        "different_command_ids": [
+          147052817,
+          234822489
+        ],
+        "gain_ids": [],
+        "loss_ids": [],
+        "fewer_exits": 0,
+        "more_exits": 0,
+        "fewer_exit_ids": [],
+        "strict_ids": [],
+        "exit_reduction": 0,
+        "discordant": []
+      },
+      "P2": {
+        "n": 4,
+        "net": 0,
+        "gross_gain": 0,
+        "gross_loss": 0,
+        "both_success": 4,
+        "both_fail": 0,
+        "exposure": 4,
+        "exposure_ids": [
+          147052817,
+          234822489
+        ],
+        "different_command_ids": [
+          147052817,
+          234822489
+        ],
+        "gain_ids": [],
+        "loss_ids": [],
+        "fewer_exits": 0,
+        "more_exits": 0,
+        "fewer_exit_ids": [],
+        "strict_ids": [],
+        "exit_reduction": 0,
+        "discordant": []
+      }
+    }
+  },
+  "statistics": {
+    "n_independent": 16,
+    "identity_rows": [
+      {
+        "base": 727615711,
+        "identity": "LOW_1",
+        "P1": 0.5,
+        "P2": 0.0,
+        "interaction": -0.5,
+        "P1_exit_reduction": 0.5,
+        "P2_exit_reduction": 0.0
+      },
+      {
+        "base": 522203100,
+        "identity": "LOW_2",
+        "P1": 0.0,
+        "P2": 0.5,
+        "interaction": 0.5,
+        "P1_exit_reduction": 0.5,
+        "P2_exit_reduction": 1.0
+      },
+      {
+        "base": 1892175457,
+        "identity": "LOW_3",
+        "P1": 0.5,
+        "P2": 0.0,
+        "interaction": -0.5,
+        "P1_exit_reduction": 0.5,
+        "P2_exit_reduction": 0.0
+      },
+      {
+        "base": 1627131354,
+        "identity": "LOW_4",
+        "P1": 0.5,
+        "P2": 0.5,
+        "interaction": 0.0,
+        "P1_exit_reduction": 0.5,
+        "P2_exit_reduction": 0.5
+      },
+      {
+        "base": 1670311347,
+        "identity": "LOW_5",
+        "P1": 0.0,
+        "P2": 0.0,
+        "interaction": 0.0,
+        "P1_exit_reduction": 0.5,
+        "P2_exit_reduction": 0.5
+      },
+      {
+        "base": 1603423997,
+        "identity": "LOW_6",
+        "P1": 0.0,
+        "P2": 0.0,
+        "interaction": 0.0,
+        "P1_exit_reduction": 0.0,
+        "P2_exit_reduction": 0.0
+      },
+      {
+        "base": 25695627,
+        "identity": "LOW_7",
+        "P1": 0.5,
+        "P2": 1.0,
+        "interaction": 0.5,
+        "P1_exit_reduction": 0.5,
+        "P2_exit_reduction": 1.5
+      },
+      {
+        "base": 1287343856,
+        "identity": "LOW_8",
+        "P1": 0.5,
+        "P2": 0.0,
+        "interaction": -0.5,
+        "P1_exit_reduction": 0.5,
+        "P2_exit_reduction": 0.0
+      },
+      {
+        "base": 816924142,
+        "identity": "LOW_9",
+        "P1": 0.5,
+        "P2": 0.5,
+        "interaction": 0.0,
+        "P1_exit_reduction": 1.0,
+        "P2_exit_reduction": 0.5
+      },
+      {
+        "base": 1059055607,
+        "identity": "LOW_10",
+        "P1": 0.0,
+        "P2": 0.0,
+        "interaction": 0.0,
+        "P1_exit_reduction": 0.0,
+        "P2_exit_reduction": 0.0
+      },
+      {
+        "base": 2056351754,
+        "identity": "LOW_11",
+        "P1": 0.0,
+        "P2": 0.0,
+        "interaction": 0.0,
+        "P1_exit_reduction": 0.0,
+        "P2_exit_reduction": 1.0
+      },
+      {
+        "base": 1296247077,
+        "identity": "LOW_12",
+        "P1": 0.0,
+        "P2": 0.0,
+        "interaction": 0.0,
+        "P1_exit_reduction": 0.0,
+        "P2_exit_reduction": 0.0
+      },
+      {
+        "base": 365478307,
+        "identity": "LOW_13",
+        "P1": 0.0,
+        "P2": 0.0,
+        "interaction": 0.0,
+        "P1_exit_reduction": -0.5,
+        "P2_exit_reduction": -0.5
+      },
+      {
+        "base": 1730616439,
+        "identity": "LOW_14",
+        "P1": 1.0,
+        "P2": 1.0,
+        "interaction": 0.0,
+        "P1_exit_reduction": 0.5,
+        "P2_exit_reduction": 1.0
+      },
+      {
+        "base": 1042701957,
+        "identity": "LOW_15",
+        "P1": 0.0,
+        "P2": 0.0,
+        "interaction": 0.0,
+        "P1_exit_reduction": 1.0,
+        "P2_exit_reduction": 0.5
+      },
+      {
+        "base": 456450878,
+        "identity": "LOW_16",
+        "P1": 0.0,
+        "P2": 0.5,
+        "interaction": 0.5,
+        "P1_exit_reduction": 0.0,
+        "P2_exit_reduction": 1.0
+      }
+    ],
+    "mean": {
+      "P1": 0.25,
+      "P2": 0.25,
+      "interaction": 0.0,
+      "P1_exit_reduction": 0.34375,
+      "P2_exit_reduction": 0.4375
+    },
+    "direction_sign": {
+      "P1": {
+        "positive": 7,
+        "negative": 0,
+        "ties": 9,
+        "n": 7,
+        "p_one_sided": 0.0078125
+      },
+      "P2": {
+        "positive": 6,
+        "negative": 0,
+        "ties": 10,
+        "n": 6,
+        "p_one_sided": 0.015625
+      }
+    },
+    "bootstrap_seed": 109125,
+    "bootstrap_replicates": 20000,
+    "descriptive_intervals_95": {
+      "P1": [
+        0.09375,
+        0.40625
+      ],
+      "P2": [
+        0.09375,
+        0.4375
+      ],
+      "interaction": [
+        -0.15625,
+        0.15625
+      ],
+      "P1_exit_reduction": [
+        0.15625,
+        0.53125
+      ],
+      "P2_exit_reduction": [
+        0.1875,
+        0.6875
+      ]
+    },
+    "leave_one_identity": [
+      {
+        "omitted": "LOW_1",
+        "P1": 0.23333333333333334,
+        "P2": 0.26666666666666666,
+        "interaction": 0.03333333333333333,
+        "P1_exit_reduction": 0.3333333333333333,
+        "P2_exit_reduction": 0.4666666666666667
+      },
+      {
+        "omitted": "LOW_2",
+        "P1": 0.26666666666666666,
+        "P2": 0.23333333333333334,
+        "interaction": -0.03333333333333333,
+        "P1_exit_reduction": 0.3333333333333333,
+        "P2_exit_reduction": 0.4
+      },
+      {
+        "omitted": "LOW_3",
+        "P1": 0.23333333333333334,
+        "P2": 0.26666666666666666,
+        "interaction": 0.03333333333333333,
+        "P1_exit_reduction": 0.3333333333333333,
+        "P2_exit_reduction": 0.4666666666666667
+      },
+      {
+        "omitted": "LOW_4",
+        "P1": 0.23333333333333334,
+        "P2": 0.23333333333333334,
+        "interaction": 0.0,
+        "P1_exit_reduction": 0.3333333333333333,
+        "P2_exit_reduction": 0.43333333333333335
+      },
+      {
+        "omitted": "LOW_5",
+        "P1": 0.26666666666666666,
+        "P2": 0.26666666666666666,
+        "interaction": 0.0,
+        "P1_exit_reduction": 0.3333333333333333,
+        "P2_exit_reduction": 0.43333333333333335
+      },
+      {
+        "omitted": "LOW_6",
+        "P1": 0.26666666666666666,
+        "P2": 0.26666666666666666,
+        "interaction": 0.0,
+        "P1_exit_reduction": 0.36666666666666664,
+        "P2_exit_reduction": 0.4666666666666667
+      },
+      {
+        "omitted": "LOW_7",
+        "P1": 0.23333333333333334,
+        "P2": 0.2,
+        "interaction": -0.03333333333333333,
+        "P1_exit_reduction": 0.3333333333333333,
+        "P2_exit_reduction": 0.36666666666666664
+      },
+      {
+        "omitted": "LOW_8",
+        "P1": 0.23333333333333334,
+        "P2": 0.26666666666666666,
+        "interaction": 0.03333333333333333,
+        "P1_exit_reduction": 0.3333333333333333,
+        "P2_exit_reduction": 0.4666666666666667
+      },
+      {
+        "omitted": "LOW_9",
+        "P1": 0.23333333333333334,
+        "P2": 0.23333333333333334,
+        "interaction": 0.0,
+        "P1_exit_reduction": 0.3,
+        "P2_exit_reduction": 0.43333333333333335
+      },
+      {
+        "omitted": "LOW_10",
+        "P1": 0.26666666666666666,
+        "P2": 0.26666666666666666,
+        "interaction": 0.0,
+        "P1_exit_reduction": 0.36666666666666664,
+        "P2_exit_reduction": 0.4666666666666667
+      },
+      {
+        "omitted": "LOW_11",
+        "P1": 0.26666666666666666,
+        "P2": 0.26666666666666666,
+        "interaction": 0.0,
+        "P1_exit_reduction": 0.36666666666666664,
+        "P2_exit_reduction": 0.4
+      },
+      {
+        "omitted": "LOW_12",
+        "P1": 0.26666666666666666,
+        "P2": 0.26666666666666666,
+        "interaction": 0.0,
+        "P1_exit_reduction": 0.36666666666666664,
+        "P2_exit_reduction": 0.4666666666666667
+      },
+      {
+        "omitted": "LOW_13",
+        "P1": 0.26666666666666666,
+        "P2": 0.26666666666666666,
+        "interaction": 0.0,
+        "P1_exit_reduction": 0.4,
+        "P2_exit_reduction": 0.5
+      },
+      {
+        "omitted": "LOW_14",
+        "P1": 0.2,
+        "P2": 0.2,
+        "interaction": 0.0,
+        "P1_exit_reduction": 0.3333333333333333,
+        "P2_exit_reduction": 0.4
+      },
+      {
+        "omitted": "LOW_15",
+        "P1": 0.26666666666666666,
+        "P2": 0.26666666666666666,
+        "interaction": 0.0,
+        "P1_exit_reduction": 0.3,
+        "P2_exit_reduction": 0.43333333333333335
+      },
+      {
+        "omitted": "LOW_16",
+        "P1": 0.26666666666666666,
+        "P2": 0.23333333333333334,
+        "interaction": -0.03333333333333333,
+        "P1_exit_reduction": 0.36666666666666664,
+        "P2_exit_reduction": 0.4
+      }
+    ]
+  },
+  "severe": [],
+  "errors": [],
+  "operations": {
+    "episodes": 240,
+    "mpc_episodes": 240,
+    "world": 240,
+    "measurement": 69120,
+    "outer": 32605,
+    "solves": 32605,
+    "bottom_start": 32605,
+    "bottom_iter": 240762,
+    "bottom_returns": 32605,
+    "inner": 130390,
+    "phys": 691200,
+    "fits": 12445
+  },
+  "independent_QR": 12445,
+  "audit_CPU_s": 2.421875,
+  "audit_wall_s": 2.4283212999871466,
+  "training": 0
+}

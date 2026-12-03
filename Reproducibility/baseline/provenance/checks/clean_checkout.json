@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-29T10:16:04.328027+00:00",
+  "source_commit": "7562f7f25b2960283e96552c4eb1035791173096",
+  "clean_checkout_without_original_science_archive": true,
+  "checkout_autocrlf_requested": true,
+  "python": "3.11.18",
+  "checked_raw_examples": 10,
+  "archive_metrics_sha256": "c6239f711ee943b515f44846fabff0c0f5beae32beb01d1870e0a14211b302d4",
+  "archive_metrics_matches_delivered_output_byte_for_byte": true,
+  "native_runtime_binary_sha256": {
+    "pybullet.cp311-win_amd64.pyd": "053fe8e6631a81d7c0962ce3bcc6f3556203dab072a0337d28c3c301528f509e",
+    "zlib.dll": "a07d9dddd22e608b61d9cf45fdea7fb2be6652b6f7da700c38e3dcb6120242b8"
+  },
+  "rendered_figures": 6,
+  "PNG_matches_first_render": {
+    "figure1_task_design.png": true,
+    "figure2_motion_interaction.png": true,
+    "figure3_repair_persistence.png": true
+  },
+  "scientific_worlds": 0,
+  "solvers": 0,
+  "optimizer_updates": 0
+}

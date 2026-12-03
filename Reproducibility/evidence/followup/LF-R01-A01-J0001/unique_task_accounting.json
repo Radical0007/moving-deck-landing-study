@@ -1,0 +1,10 @@
+{
+  "historical_unique": 1144,
+  "historical_ids": 118,
+  "extension_unique": 1280,
+  "extension_ids": 40,
+  "total_unique": 2424,
+  "distinct_base_ids": 158,
+  "reference_C3_all": 320,
+  "shared_reference_160_counted_once": true
+}

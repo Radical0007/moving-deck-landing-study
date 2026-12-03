@@ -1,0 +1,126 @@
+{
+  "DOI": "10.3390/aerospace9010034",
+  "title": [
+    "Autonomous Landing of a Quadrotor on a Moving Platform via Model Predictive Control"
+  ],
+  "author": [
+    {
+      "given": "Kaiyang",
+      "family": "Guo",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "School of Aerospace Engineering, Beijing Institute of Technology, Beijing 100081, China"
+        },
+        {
+          "name": "Beijing Key Laboratory of UAV Autonomous Control, Beijing Institute of Technology, Beijing 100081, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Pan",
+      "family": "Tang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Beijing Institute of Aerospace Systems Engineering, Beijing 100076, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-1121-8710",
+      "authenticated-orcid": false,
+      "given": "Hui",
+      "family": "Wang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "School of Aerospace Engineering, Beijing Institute of Technology, Beijing 100081, China"
+        },
+        {
+          "name": "Beijing Key Laboratory of UAV Autonomous Control, Beijing Institute of Technology, Beijing 100081, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Defu",
+      "family": "Lin",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "School of Aerospace Engineering, Beijing Institute of Technology, Beijing 100081, China"
+        },
+        {
+          "name": "Beijing Key Laboratory of UAV Autonomous Control, Beijing Institute of Technology, Beijing 100081, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Xiaoxi",
+      "family": "Cui",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Norinco Group Institute of Navigation and Control Technology, Beijing 100089, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2022,
+        1,
+        11
+      ]
+    ]
+  },
+  "published": {
+    "date-parts": [
+      [
+        2022,
+        1,
+        11
+      ]
+    ]
+  },
+  "container-title": [
+    "Aerospace"
+  ],
+  "volume": "9",
+  "issue": "1",
+  "page": "34",
+  "article-number": null,
+  "publisher": "MDPI AG",
+  "URL": "https://doi.org/10.3390/aerospace9010034"
+}

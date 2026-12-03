@@ -1,0 +1,107 @@
+{
+  "DOI": "10.1109/iros51168.2021.9635857",
+  "title": [
+    "Learning to Fly—a Gym Environment with PyBullet Physics for Reinforcement Learning of Multi-agent Quadcopter Control"
+  ],
+  "author": [
+    {
+      "given": "Jacopo",
+      "family": "Panerati",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Hehui",
+      "family": "Zheng",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "SiQi",
+      "family": "Zhou",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "James",
+      "family": "Xu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Amanda",
+      "family": "Prorok",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Angela P.",
+      "family": "Schoellig",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2021,
+        9,
+        27
+      ]
+    ]
+  },
+  "published": {
+    "date-parts": [
+      [
+        2021,
+        9,
+        27
+      ]
+    ]
+  },
+  "container-title": [
+    "2021 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)"
+  ],
+  "volume": null,
+  "issue": null,
+  "page": "7512-7519",
+  "article-number": null,
+  "publisher": "IEEE",
+  "URL": "https://doi.org/10.1109/iros51168.2021.9635857"
+}

@@ -1,0 +1,85 @@
+{
+  "DOI": "10.1016/j.oceaneng.2026.128335",
+  "title": [
+    "Adaptive VTOL landing scheduling on moving marine platforms using predictive planning and Tau-based descent refinement"
+  ],
+  "author": [
+    {
+      "given": "Hazem",
+      "family": "Kholosi",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-6118-7241",
+      "authenticated-orcid": false,
+      "given": "Metehan",
+      "family": "Yayla",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-4796-8188",
+      "authenticated-orcid": false,
+      "given": "Halil Ersin",
+      "family": "Söken",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Aykut",
+      "family": "Kutlu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        11
+      ]
+    ]
+  },
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        11
+      ]
+    ]
+  },
+  "container-title": [
+    "Ocean Engineering"
+  ],
+  "volume": "368",
+  "issue": null,
+  "page": "128335",
+  "article-number": "128335",
+  "publisher": "Elsevier BV",
+  "URL": "https://doi.org/10.1016/j.oceaneng.2026.128335"
+}

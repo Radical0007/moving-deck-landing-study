@@ -1,0 +1,16 @@
+{
+  "job": "LF-R01-A01-J0001",
+  "utc": "2026-11-30T04:51:51.561258+00:00",
+  "program_sha256": {
+    "archive_inputs.py": "b03cb04f6cb455ddabe0e9a7d390271419ff026156498145369a4b52b21ccd05",
+    "run_audit.py": "96ae81d6b365861a59d07539ea3cbdfc8e885466f87f930c7fce4167f8812070",
+    "event_clock.py": "8d24b599d032f8eadc70a8cce1ed1f572ae67d6987dae096dc7993d207d93056",
+    "prefix_comparison.py": "3cbab4ebc7c86d3c69d2d8a12caf3a9f4089bedb24f68237d743d1b055d65a68",
+    "decompose.py": "71ce55c43f74a2247dae9db5b7adfec6f88f5be16ebd30973c5b008724c825b3",
+    "fixtures.py": "47c0bdacf7e4652beefb9fa08532fd66e4c12030d2c07040a37f1ed2d63b2fc1",
+    "protocol.json": "8ec0dc2aa804537ba462175a57d7aaa9e9c06461c1dcddfd5efaaa112d4425cf",
+    "source_admission.md": "7f28a8937b2d76c20df5fb7525caba7caab52be5788ba5f1f5caa273a7fc277c",
+    "web/LF_DECISION_001.txt": "077428506e507e68fa7924624cce7b40074482ff45b8fd072219ee324d44d4cf"
+  },
+  "earliest_window_origin": "2026-11-30T04:45:24+00:00"
+}

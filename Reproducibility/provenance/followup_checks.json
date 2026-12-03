@@ -1,0 +1,67 @@
+{
+  "r01": {
+    "native": 480,
+    "exact_pairs": 480,
+    "triangular_scores": 960,
+    "tick_by_flight_scores": 76960,
+    "recorded_groups": [
+      "input.platform_command",
+      "input.drive_phase",
+      "input.potential_noise",
+      "input.measurements_release_index",
+      "estimate.kalman_moments",
+      "estimate.mode_bank",
+      "estimate.admitted_fit",
+      "estimate.operator_history",
+      "estimate.base_and_applied_preview",
+      "control.outer_target_solver",
+      "control.inner_requested_applied",
+      "control.applied_rpm",
+      "physical.aircraft_6dof",
+      "physical.platform_pose_velocity",
+      "supervision.gate_before_after",
+      "supervision.contact_flags_state",
+      "supervision.contact_geometry",
+      "supervision.native_contact_events",
+      "supervision.latch_tick",
+      "supervision.motion_started",
+      "supervision.contact_trigger_tick"
+    ]
+  },
+  "r02": {
+    "blocks": 40,
+    "native_agreement": 320,
+    "severe": 0,
+    "gates": {
+      "G0": true,
+      "G1": true,
+      "G2": true,
+      "G3": true,
+      "G4": false,
+      "G5": false,
+      "G6": false,
+      "G7": true
+    },
+    "max_replay_errors": {
+      "max_bank_abs": 0.0,
+      "max_accel_or_flag_abs": 0.0,
+      "max_rpm_abs": 0.0
+    }
+  },
+  "r03": {
+    "flights": 480,
+    "other": 0,
+    "pairs": 16,
+    "eligible_edges": 61,
+    "certificate_size": 16,
+    "maximum_distance_ticks": 60,
+    "selection": {
+      "C3_no_edge": 12,
+      "C3_matched": 16,
+      "C3_unmatched_with_edge": 12,
+      "R02_matched": 16,
+      "R02_no_edge": 2,
+      "R02_unmatched_with_edge": 2
+    }
+  }
+}

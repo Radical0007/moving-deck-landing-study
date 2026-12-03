@@ -1,0 +1,1479 @@
+{
+  "denominators": {
+    "R88": 144,
+    "R91": 480,
+    "R108": 80,
+    "R109": 240,
+    "R110": 80,
+    "R111": 120
+  },
+  "provenance": "saved registered trial scores",
+  "original_intervals_reused": true,
+  "clinical_or_hardware_data": false,
+  "R88": {
+    "panels": {
+      "NOMINAL": {
+        "full_minus_fixed_drop": {
+          "n": 48,
+          "bases": 12,
+          "success_candidate": 31,
+          "success_reference": 31,
+          "gross_gain": 0,
+          "gross_loss": 0,
+          "net": 0,
+          "same_success": 31,
+          "same_failure": 17,
+          "gain_identities": 0,
+          "loss_identities": 0,
+          "mean": 0.0,
+          "positive_identities": 0,
+          "negative_identities": 0,
+          "tied_identities": 12,
+          "identity_values": {
+            "880201": 0.0,
+            "880202": 0.0,
+            "880203": 0.0,
+            "880204": 0.0,
+            "880205": 0.0,
+            "880206": 0.0,
+            "880207": 0.0,
+            "880208": 0.0,
+            "880209": 0.0,
+            "880210": 0.0,
+            "880211": 0.0,
+            "880212": 0.0
+          }
+        }
+      },
+      "CONSTANT": {
+        "full_minus_fixed_drop": {
+          "n": 24,
+          "bases": 6,
+          "success_candidate": 24,
+          "success_reference": 24,
+          "gross_gain": 0,
+          "gross_loss": 0,
+          "net": 0,
+          "same_success": 24,
+          "same_failure": 0,
+          "gain_identities": 0,
+          "loss_identities": 0,
+          "mean": 0.0,
+          "positive_identities": 0,
+          "negative_identities": 0,
+          "tied_identities": 6,
+          "identity_values": {
+            "880101": 0.0,
+            "880102": 0.0,
+            "880103": 0.0,
+            "880104": 0.0,
+            "880105": 0.0,
+            "880106": 0.0
+          }
+        }
+      }
+    },
+    "original_gates": {
+      "G0": true,
+      "G1": true,
+      "G2": true,
+      "G3": true,
+      "G4": false,
+      "G5": false,
+      "G6": true,
+      "G7": true
+    },
+    "prediction": {
+      "loss": {
+        "A": 0.008300624426123728,
+        "B": 0.012060812729020999
+      },
+      "endpoints": 432,
+      "relative_loss_reduction": 0.3117690646045288,
+      "horizon_ticks": 180,
+      "provenance": "saved common endpoint losses, no new fits"
+    }
+  },
+  "R91": {
+    "panels": {
+      "NOMINAL": {
+        "H_minus_C": {
+          "n": 96,
+          "bases": 24,
+          "success_candidate": 57,
+          "success_reference": 55,
+          "gross_gain": 2,
+          "gross_loss": 0,
+          "net": 2,
+          "same_success": 55,
+          "same_failure": 39,
+          "gain_identities": 2,
+          "loss_identities": 0,
+          "mean": 0.020833333333333332,
+          "positive_identities": 2,
+          "negative_identities": 0,
+          "tied_identities": 22,
+          "identity_values": {
+            "910201": 0.0,
+            "910202": 0.0,
+            "910203": 0.25,
+            "910204": 0.0,
+            "910205": 0.0,
+            "910206": 0.0,
+            "910207": 0.0,
+            "910208": 0.0,
+            "910209": 0.0,
+            "910210": 0.0,
+            "910211": 0.0,
+            "910212": 0.0,
+            "910213": 0.0,
+            "910214": 0.0,
+            "910215": 0.0,
+            "910216": 0.0,
+            "910217": 0.0,
+            "910218": 0.0,
+            "910219": 0.0,
+            "910220": 0.25,
+            "910221": 0.0,
+            "910222": 0.0,
+            "910223": 0.0,
+            "910224": 0.0
+          }
+        },
+        "H_minus_V": {
+          "n": 96,
+          "bases": 24,
+          "success_candidate": 57,
+          "success_reference": 33,
+          "gross_gain": 24,
+          "gross_loss": 0,
+          "net": 24,
+          "same_success": 33,
+          "same_failure": 39,
+          "gain_identities": 19,
+          "loss_identities": 0,
+          "mean": 0.25,
+          "positive_identities": 19,
+          "negative_identities": 0,
+          "tied_identities": 5,
+          "identity_values": {
+            "910201": 0.0,
+            "910202": 0.0,
+            "910203": 0.25,
+            "910204": 0.5,
+            "910205": 0.25,
+            "910206": 0.0,
+            "910207": 0.25,
+            "910208": 0.25,
+            "910209": 0.25,
+            "910210": 0.25,
+            "910211": 0.25,
+            "910212": 0.25,
+            "910213": 0.25,
+            "910214": 0.25,
+            "910215": 0.25,
+            "910216": 0.75,
+            "910217": 0.0,
+            "910218": 0.25,
+            "910219": 0.25,
+            "910220": 0.5,
+            "910221": 0.25,
+            "910222": 0.25,
+            "910223": 0.5,
+            "910224": 0.0
+          }
+        },
+        "C_minus_V": {
+          "n": 96,
+          "bases": 24,
+          "success_candidate": 55,
+          "success_reference": 33,
+          "gross_gain": 23,
+          "gross_loss": 1,
+          "net": 22,
+          "same_success": 32,
+          "same_failure": 40,
+          "gain_identities": 18,
+          "loss_identities": 1,
+          "mean": 0.22916666666666666,
+          "positive_identities": 18,
+          "negative_identities": 0,
+          "tied_identities": 6,
+          "identity_values": {
+            "910201": 0.0,
+            "910202": 0.0,
+            "910203": 0.0,
+            "910204": 0.5,
+            "910205": 0.25,
+            "910206": 0.0,
+            "910207": 0.25,
+            "910208": 0.25,
+            "910209": 0.25,
+            "910210": 0.25,
+            "910211": 0.25,
+            "910212": 0.25,
+            "910213": 0.25,
+            "910214": 0.25,
+            "910215": 0.25,
+            "910216": 0.75,
+            "910217": 0.0,
+            "910218": 0.25,
+            "910219": 0.25,
+            "910220": 0.25,
+            "910221": 0.25,
+            "910222": 0.25,
+            "910223": 0.5,
+            "910224": 0.0
+          }
+        }
+      },
+      "LOW": {
+        "H_minus_C": {
+          "n": 16,
+          "bases": 4,
+          "success_candidate": 2,
+          "success_reference": 1,
+          "gross_gain": 2,
+          "gross_loss": 1,
+          "net": 1,
+          "same_success": 0,
+          "same_failure": 13,
+          "gain_identities": 1,
+          "loss_identities": 1,
+          "mean": 0.0625,
+          "positive_identities": 1,
+          "negative_identities": 1,
+          "tied_identities": 2,
+          "identity_values": {
+            "910301": 0.0,
+            "910302": 0.0,
+            "910303": 0.5,
+            "910304": -0.25
+          }
+        },
+        "H_minus_V": {
+          "n": 16,
+          "bases": 4,
+          "success_candidate": 2,
+          "success_reference": 8,
+          "gross_gain": 0,
+          "gross_loss": 6,
+          "net": -6,
+          "same_success": 2,
+          "same_failure": 8,
+          "gain_identities": 0,
+          "loss_identities": 3,
+          "mean": -0.375,
+          "positive_identities": 0,
+          "negative_identities": 3,
+          "tied_identities": 1,
+          "identity_values": {
+            "910301": 0.0,
+            "910302": -0.25,
+            "910303": -0.5,
+            "910304": -0.75
+          }
+        },
+        "C_minus_V": {
+          "n": 16,
+          "bases": 4,
+          "success_candidate": 1,
+          "success_reference": 8,
+          "gross_gain": 0,
+          "gross_loss": 7,
+          "net": -7,
+          "same_success": 1,
+          "same_failure": 8,
+          "gain_identities": 0,
+          "loss_identities": 3,
+          "mean": -0.4375,
+          "positive_identities": 0,
+          "negative_identities": 3,
+          "tied_identities": 1,
+          "identity_values": {
+            "910301": 0.0,
+            "910302": -0.25,
+            "910303": -1.0,
+            "910304": -0.5
+          }
+        }
+      },
+      "CONSTANT": {
+        "H_minus_C": {
+          "n": 32,
+          "bases": 8,
+          "success_candidate": 32,
+          "success_reference": 32,
+          "gross_gain": 0,
+          "gross_loss": 0,
+          "net": 0,
+          "same_success": 32,
+          "same_failure": 0,
+          "gain_identities": 0,
+          "loss_identities": 0,
+          "mean": 0.0,
+          "positive_identities": 0,
+          "negative_identities": 0,
+          "tied_identities": 8,
+          "identity_values": {
+            "910101": 0.0,
+            "910102": 0.0,
+            "910103": 0.0,
+            "910104": 0.0,
+            "910105": 0.0,
+            "910106": 0.0,
+            "910107": 0.0,
+            "910108": 0.0
+          }
+        },
+        "H_minus_V": {
+          "n": 32,
+          "bases": 8,
+          "success_candidate": 32,
+          "success_reference": 32,
+          "gross_gain": 0,
+          "gross_loss": 0,
+          "net": 0,
+          "same_success": 32,
+          "same_failure": 0,
+          "gain_identities": 0,
+          "loss_identities": 0,
+          "mean": 0.0,
+          "positive_identities": 0,
+          "negative_identities": 0,
+          "tied_identities": 8,
+          "identity_values": {
+            "910101": 0.0,
+            "910102": 0.0,
+            "910103": 0.0,
+            "910104": 0.0,
+            "910105": 0.0,
+            "910106": 0.0,
+            "910107": 0.0,
+            "910108": 0.0
+          }
+        },
+        "C_minus_V": {
+          "n": 32,
+          "bases": 8,
+          "success_candidate": 32,
+          "success_reference": 32,
+          "gross_gain": 0,
+          "gross_loss": 0,
+          "net": 0,
+          "same_success": 32,
+          "same_failure": 0,
+          "gain_identities": 0,
+          "loss_identities": 0,
+          "mean": 0.0,
+          "positive_identities": 0,
+          "negative_identities": 0,
+          "tied_identities": 8,
+          "identity_values": {
+            "910101": 0.0,
+            "910102": 0.0,
+            "910103": 0.0,
+            "910104": 0.0,
+            "910105": 0.0,
+            "910106": 0.0,
+            "910107": 0.0,
+            "910108": 0.0
+          }
+        }
+      },
+      "HIGH": {
+        "H_minus_C": {
+          "n": 16,
+          "bases": 4,
+          "success_candidate": 1,
+          "success_reference": 1,
+          "gross_gain": 1,
+          "gross_loss": 1,
+          "net": 0,
+          "same_success": 0,
+          "same_failure": 14,
+          "gain_identities": 1,
+          "loss_identities": 1,
+          "mean": 0.0,
+          "positive_identities": 0,
+          "negative_identities": 0,
+          "tied_identities": 4,
+          "identity_values": {
+            "910311": 0.0,
+            "910312": 0.0,
+            "910313": 0.0,
+            "910314": 0.0
+          }
+        },
+        "H_minus_V": {
+          "n": 16,
+          "bases": 4,
+          "success_candidate": 1,
+          "success_reference": 0,
+          "gross_gain": 1,
+          "gross_loss": 0,
+          "net": 1,
+          "same_success": 0,
+          "same_failure": 15,
+          "gain_identities": 1,
+          "loss_identities": 0,
+          "mean": 0.0625,
+          "positive_identities": 1,
+          "negative_identities": 0,
+          "tied_identities": 3,
+          "identity_values": {
+            "910311": 0.0,
+            "910312": 0.0,
+            "910313": 0.25,
+            "910314": 0.0
+          }
+        },
+        "C_minus_V": {
+          "n": 16,
+          "bases": 4,
+          "success_candidate": 1,
+          "success_reference": 0,
+          "gross_gain": 1,
+          "gross_loss": 0,
+          "net": 1,
+          "same_success": 0,
+          "same_failure": 15,
+          "gain_identities": 1,
+          "loss_identities": 0,
+          "mean": 0.0625,
+          "positive_identities": 1,
+          "negative_identities": 0,
+          "tied_identities": 3,
+          "identity_values": {
+            "910311": 0.0,
+            "910312": 0.0,
+            "910313": 0.25,
+            "910314": 0.0
+          }
+        }
+      }
+    },
+    "original_gates": {
+      "F0": true,
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": false,
+      "F5": false,
+      "F6": false,
+      "F7": true,
+      "F8": false,
+      "F9": true
+    },
+    "prediction": {
+      "loss": {
+        "HARMONIC_PREVIEW": 0.009685461508148231,
+        "MATCHED_STATE_CA_PREVIEW": 0.31017686447469417,
+        "MATCHED_STATE_CV_PREVIEW": 0.750402186029027
+      },
+      "bases": 24,
+      "horizon_ticks": 180,
+      "relative_loss_reduction": 0.968774390944498,
+      "provenance": "saved identity losses in the R92 read-only result, no new fits"
+    }
+  },
+  "R108": {
+    "panels": {
+      "LOW": {
+        "C_pre": {
+          "n": 10,
+          "bases": 5,
+          "success_candidate": 3,
+          "success_reference": 0,
+          "gross_gain": 3,
+          "gross_loss": 0,
+          "net": 3,
+          "same_success": 0,
+          "same_failure": 7,
+          "gain_identities": 3,
+          "loss_identities": 0,
+          "mean": 0.3,
+          "positive_identities": 3,
+          "negative_identities": 0,
+          "tied_identities": 2,
+          "identity_values": {
+            "108301": 0.5,
+            "108302": 0.0,
+            "108303": 0.0,
+            "108304": 0.5,
+            "108305": 0.5
+          }
+        },
+        "V_pre": {
+          "n": 10,
+          "bases": 5,
+          "success_candidate": 5,
+          "success_reference": 1,
+          "gross_gain": 4,
+          "gross_loss": 0,
+          "net": 4,
+          "same_success": 1,
+          "same_failure": 5,
+          "gain_identities": 4,
+          "loss_identities": 0,
+          "mean": 0.4,
+          "positive_identities": 4,
+          "negative_identities": 0,
+          "tied_identities": 1,
+          "identity_values": {
+            "108301": 0.5,
+            "108302": 0.5,
+            "108303": 0.5,
+            "108304": 0.5,
+            "108305": 0.0
+          }
+        }
+      },
+      "NOMINAL": {
+        "C_pre": {
+          "n": 4,
+          "bases": 2,
+          "success_candidate": 3,
+          "success_reference": 2,
+          "gross_gain": 1,
+          "gross_loss": 0,
+          "net": 1,
+          "same_success": 2,
+          "same_failure": 1,
+          "gain_identities": 1,
+          "loss_identities": 0,
+          "mean": 0.25,
+          "positive_identities": 1,
+          "negative_identities": 0,
+          "tied_identities": 1,
+          "identity_values": {
+            "108201": 0.5,
+            "108202": 0.0
+          }
+        },
+        "V_pre": {
+          "n": 4,
+          "bases": 2,
+          "success_candidate": 1,
+          "success_reference": 3,
+          "gross_gain": 0,
+          "gross_loss": 2,
+          "net": -2,
+          "same_success": 1,
+          "same_failure": 1,
+          "gain_identities": 0,
+          "loss_identities": 1,
+          "mean": -0.5,
+          "positive_identities": 0,
+          "negative_identities": 1,
+          "tied_identities": 1,
+          "identity_values": {
+            "108201": -1.0,
+            "108202": 0.0
+          }
+        }
+      },
+      "HIGH": {
+        "C_pre": {
+          "n": 4,
+          "bases": 2,
+          "success_candidate": 0,
+          "success_reference": 0,
+          "gross_gain": 0,
+          "gross_loss": 0,
+          "net": 0,
+          "same_success": 0,
+          "same_failure": 4,
+          "gain_identities": 0,
+          "loss_identities": 0,
+          "mean": 0.0,
+          "positive_identities": 0,
+          "negative_identities": 0,
+          "tied_identities": 2,
+          "identity_values": {
+            "108311": 0.0,
+            "108312": 0.0
+          }
+        },
+        "V_pre": {
+          "n": 4,
+          "bases": 2,
+          "success_candidate": 0,
+          "success_reference": 0,
+          "gross_gain": 0,
+          "gross_loss": 0,
+          "net": 0,
+          "same_success": 0,
+          "same_failure": 4,
+          "gain_identities": 0,
+          "loss_identities": 0,
+          "mean": 0.0,
+          "positive_identities": 0,
+          "negative_identities": 0,
+          "tied_identities": 2,
+          "identity_values": {
+            "108311": 0.0,
+            "108312": 0.0
+          }
+        }
+      },
+      "CONSTANT": {
+        "C_pre": {
+          "n": 2,
+          "bases": 1,
+          "success_candidate": 2,
+          "success_reference": 2,
+          "gross_gain": 0,
+          "gross_loss": 0,
+          "net": 0,
+          "same_success": 2,
+          "same_failure": 0,
+          "gain_identities": 0,
+          "loss_identities": 0,
+          "mean": 0.0,
+          "positive_identities": 0,
+          "negative_identities": 0,
+          "tied_identities": 1,
+          "identity_values": {
+            "108101": 0.0
+          }
+        },
+        "V_pre": {
+          "n": 2,
+          "bases": 1,
+          "success_candidate": 2,
+          "success_reference": 2,
+          "gross_gain": 0,
+          "gross_loss": 0,
+          "net": 0,
+          "same_success": 2,
+          "same_failure": 0,
+          "gain_identities": 0,
+          "loss_identities": 0,
+          "mean": 0.0,
+          "positive_identities": 0,
+          "negative_identities": 0,
+          "tied_identities": 1,
+          "identity_values": {
+            "108101": 0.0
+          }
+        }
+      }
+    },
+    "original_gates": {
+      "G0": true,
+      "G1": true,
+      "G2": true,
+      "G3": true,
+      "G4": true,
+      "G5": true,
+      "G6": true,
+      "G7": true
+    }
+  },
+  "R109": {
+    "panels": {
+      "LOW": {
+        "C_pre": {
+          "n": 32,
+          "bases": 16,
+          "success_candidate": 10,
+          "success_reference": 2,
+          "gross_gain": 8,
+          "gross_loss": 0,
+          "net": 8,
+          "same_success": 2,
+          "same_failure": 22,
+          "gain_identities": 7,
+          "loss_identities": 0,
+          "mean": 0.25,
+          "positive_identities": 7,
+          "negative_identities": 0,
+          "tied_identities": 9,
+          "identity_values": {
+            "727615711": 0.5,
+            "522203100": 0.0,
+            "1892175457": 0.5,
+            "1627131354": 0.5,
+            "1670311347": 0.0,
+            "1603423997": 0.0,
+            "25695627": 0.5,
+            "1287343856": 0.5,
+            "816924142": 0.5,
+            "1059055607": 0.0,
+            "2056351754": 0.0,
+            "1296247077": 0.0,
+            "365478307": 0.0,
+            "1730616439": 1.0,
+            "1042701957": 0.0,
+            "456450878": 0.0
+          },
+          "frozen_sign_arithmetic_p_one_sided": 0.0078125
+        },
+        "V_pre": {
+          "n": 32,
+          "bases": 16,
+          "success_candidate": 13,
+          "success_reference": 5,
+          "gross_gain": 8,
+          "gross_loss": 0,
+          "net": 8,
+          "same_success": 5,
+          "same_failure": 19,
+          "gain_identities": 6,
+          "loss_identities": 0,
+          "mean": 0.25,
+          "positive_identities": 6,
+          "negative_identities": 0,
+          "tied_identities": 10,
+          "identity_values": {
+            "727615711": 0.0,
+            "522203100": 0.5,
+            "1892175457": 0.0,
+            "1627131354": 0.5,
+            "1670311347": 0.0,
+            "1603423997": 0.0,
+            "25695627": 1.0,
+            "1287343856": 0.0,
+            "816924142": 0.5,
+            "1059055607": 0.0,
+            "2056351754": 0.0,
+            "1296247077": 0.0,
+            "365478307": 0.0,
+            "1730616439": 1.0,
+            "1042701957": 0.0,
+            "456450878": 0.5
+          },
+          "frozen_sign_arithmetic_p_one_sided": 0.015625
+        }
+      },
+      "NOMINAL": {
+        "C_pre": {
+          "n": 16,
+          "bases": 8,
+          "success_candidate": 9,
+          "success_reference": 11,
+          "gross_gain": 0,
+          "gross_loss": 2,
+          "net": -2,
+          "same_success": 9,
+          "same_failure": 5,
+          "gain_identities": 0,
+          "loss_identities": 2,
+          "mean": -0.125,
+          "positive_identities": 0,
+          "negative_identities": 2,
+          "tied_identities": 6,
+          "identity_values": {
+            "1965619539": 0.0,
+            "1926196056": 0.0,
+            "129853793": 0.0,
+            "1091842617": 0.0,
+            "1467000220": 0.0,
+            "1418464436": 0.0,
+            "1140616832": -0.5,
+            "173706716": -0.5
+          }
+        },
+        "V_pre": {
+          "n": 16,
+          "bases": 8,
+          "success_candidate": 6,
+          "success_reference": 11,
+          "gross_gain": 0,
+          "gross_loss": 5,
+          "net": -5,
+          "same_success": 6,
+          "same_failure": 5,
+          "gain_identities": 0,
+          "loss_identities": 4,
+          "mean": -0.3125,
+          "positive_identities": 0,
+          "negative_identities": 4,
+          "tied_identities": 4,
+          "identity_values": {
+            "1965619539": -0.5,
+            "1926196056": 0.0,
+            "129853793": 0.0,
+            "1091842617": 0.0,
+            "1467000220": -0.5,
+            "1418464436": -0.5,
+            "1140616832": -1.0,
+            "173706716": 0.0
+          }
+        }
+      },
+      "HIGH": {
+        "C_pre": {
+          "n": 8,
+          "bases": 4,
+          "success_candidate": 0,
+          "success_reference": 0,
+          "gross_gain": 0,
+          "gross_loss": 0,
+          "net": 0,
+          "same_success": 0,
+          "same_failure": 8,
+          "gain_identities": 0,
+          "loss_identities": 0,
+          "mean": 0.0,
+          "positive_identities": 0,
+          "negative_identities": 0,
+          "tied_identities": 4,
+          "identity_values": {
+            "579785347": 0.0,
+            "1110672127": 0.0,
+            "81101574": 0.0,
+            "1279456197": 0.0
+          }
+        },
+        "V_pre": {
+          "n": 8,
+          "bases": 4,
+          "success_candidate": 0,
+          "success_reference": 0,
+          "gross_gain": 0,
+          "gross_loss": 0,
+          "net": 0,
+          "same_success": 0,
+          "same_failure": 8,
+          "gain_identities": 0,
+          "loss_identities": 0,
+          "mean": 0.0,
+          "positive_identities": 0,
+          "negative_identities": 0,
+          "tied_identities": 4,
+          "identity_values": {
+            "579785347": 0.0,
+            "1110672127": 0.0,
+            "81101574": 0.0,
+            "1279456197": 0.0
+          }
+        }
+      },
+      "CONSTANT": {
+        "C_pre": {
+          "n": 4,
+          "bases": 2,
+          "success_candidate": 4,
+          "success_reference": 4,
+          "gross_gain": 0,
+          "gross_loss": 0,
+          "net": 0,
+          "same_success": 4,
+          "same_failure": 0,
+          "gain_identities": 0,
+          "loss_identities": 0,
+          "mean": 0.0,
+          "positive_identities": 0,
+          "negative_identities": 0,
+          "tied_identities": 2,
+          "identity_values": {
+            "147052817": 0.0,
+            "234822489": 0.0
+          }
+        },
+        "V_pre": {
+          "n": 4,
+          "bases": 2,
+          "success_candidate": 4,
+          "success_reference": 4,
+          "gross_gain": 0,
+          "gross_loss": 0,
+          "net": 0,
+          "same_success": 4,
+          "same_failure": 0,
+          "gain_identities": 0,
+          "loss_identities": 0,
+          "mean": 0.0,
+          "positive_identities": 0,
+          "negative_identities": 0,
+          "tied_identities": 2,
+          "identity_values": {
+            "147052817": 0.0,
+            "234822489": 0.0
+          }
+        }
+      }
+    },
+    "original_gates": {
+      "F0": true,
+      "F1": true,
+      "F2": true,
+      "F3": true,
+      "F4": false,
+      "F5": false,
+      "F6": true,
+      "F7": true,
+      "F8": true,
+      "U": false
+    }
+  },
+  "R110": {
+    "methods": {
+      "NC": {
+        "success": 16,
+        "n": 20
+      },
+      "NV": {
+        "success": 9,
+        "n": 20
+      },
+      "LC": {
+        "success": 13,
+        "n": 20
+      },
+      "LV": {
+        "success": 15,
+        "n": 20
+      }
+    },
+    "statistics": {
+      "identities": [
+        {
+          "base": 110201,
+          "delta_N": 0.0,
+          "delta_L": 0.5,
+          "Delta": 0.5
+        },
+        {
+          "base": 110202,
+          "delta_N": -0.5,
+          "delta_L": 0.0,
+          "Delta": 0.5
+        },
+        {
+          "base": 110203,
+          "delta_N": -0.5,
+          "delta_L": 0.5,
+          "Delta": 1.0
+        },
+        {
+          "base": 110204,
+          "delta_N": 0.0,
+          "delta_L": 0.0,
+          "Delta": 0.0
+        },
+        {
+          "base": 110205,
+          "delta_N": -0.5,
+          "delta_L": 0.0,
+          "Delta": 0.5
+        },
+        {
+          "base": 110206,
+          "delta_N": 0.0,
+          "delta_L": 0.0,
+          "Delta": 0.0
+        },
+        {
+          "base": 110207,
+          "delta_N": -0.5,
+          "delta_L": 0.5,
+          "Delta": 1.0
+        },
+        {
+          "base": 110208,
+          "delta_N": -0.5,
+          "delta_L": -0.5,
+          "Delta": 0.0
+        },
+        {
+          "base": 110209,
+          "delta_N": -0.5,
+          "delta_L": 0.0,
+          "Delta": 0.5
+        },
+        {
+          "base": 110210,
+          "delta_N": -0.5,
+          "delta_L": 0.0,
+          "Delta": 0.5
+        }
+      ],
+      "mean": {
+        "delta_N": -0.35,
+        "delta_L": 0.1,
+        "Delta": 0.45
+      },
+      "descriptive_intervals_95": {
+        "Delta": [
+          0.25,
+          0.65
+        ]
+      }
+    },
+    "nominal": {
+      "n": 20,
+      "bases": 10,
+      "success_candidate": 9,
+      "success_reference": 16,
+      "gross_gain": 0,
+      "gross_loss": 7,
+      "net": -7,
+      "same_success": 9,
+      "same_failure": 4,
+      "gain_identities": 0,
+      "loss_identities": 7,
+      "mean": -0.35,
+      "positive_identities": 0,
+      "negative_identities": 7,
+      "tied_identities": 3,
+      "identity_values": {
+        "110201": 0.0,
+        "110202": -0.5,
+        "110203": -0.5,
+        "110204": 0.0,
+        "110205": -0.5,
+        "110206": 0.0,
+        "110207": -0.5,
+        "110208": -0.5,
+        "110209": -0.5,
+        "110210": -0.5
+      }
+    },
+    "transition": {
+      "n": 20,
+      "bases": 10,
+      "success_candidate": 15,
+      "success_reference": 13,
+      "gross_gain": 3,
+      "gross_loss": 1,
+      "net": 2,
+      "same_success": 12,
+      "same_failure": 4,
+      "gain_identities": 3,
+      "loss_identities": 1,
+      "mean": 0.1,
+      "positive_identities": 3,
+      "negative_identities": 1,
+      "tied_identities": 6,
+      "identity_values": {
+        "110201": 0.5,
+        "110202": 0.0,
+        "110203": 0.5,
+        "110204": 0.0,
+        "110205": 0.0,
+        "110206": 0.0,
+        "110207": 0.5,
+        "110208": -0.5,
+        "110209": 0.0,
+        "110210": 0.0
+      }
+    },
+    "original_gates": {
+      "G0": true,
+      "G1": true,
+      "G2": true,
+      "G3": true,
+      "G4": false,
+      "G5": false,
+      "G6": true,
+      "G7": true
+    }
+  },
+  "R111": {
+    "methods": {
+      "NC": {
+        "success": 15,
+        "n": 20
+      },
+      "NV": {
+        "success": 10,
+        "n": 20
+      },
+      "NK": {
+        "success": 15,
+        "n": 20
+      },
+      "LC": {
+        "success": 10,
+        "n": 20
+      },
+      "LV": {
+        "success": 12,
+        "n": 20
+      },
+      "LK": {
+        "success": 13,
+        "n": 20
+      }
+    },
+    "statistics": {
+      "rows": [
+        {
+          "base": 111201,
+          "delta_N": -0.5,
+          "delta_L": -0.5,
+          "legal_interaction": 0.0
+        },
+        {
+          "base": 111202,
+          "delta_N": 0.0,
+          "delta_L": 0.0,
+          "legal_interaction": 0.0
+        },
+        {
+          "base": 111203,
+          "delta_N": 0.0,
+          "delta_L": 0.5,
+          "legal_interaction": 0.5
+        },
+        {
+          "base": 111204,
+          "delta_N": -0.5,
+          "delta_L": 1.0,
+          "legal_interaction": 1.5
+        },
+        {
+          "base": 111205,
+          "delta_N": 0.0,
+          "delta_L": 0.0,
+          "legal_interaction": 0.0
+        },
+        {
+          "base": 111206,
+          "delta_N": 0.0,
+          "delta_L": 0.5,
+          "legal_interaction": 0.5
+        },
+        {
+          "base": 111207,
+          "delta_N": -0.5,
+          "delta_L": -0.5,
+          "legal_interaction": 0.0
+        },
+        {
+          "base": 111208,
+          "delta_N": -0.5,
+          "delta_L": -0.5,
+          "legal_interaction": 0.0
+        },
+        {
+          "base": 111209,
+          "delta_N": -0.5,
+          "delta_L": 0.5,
+          "legal_interaction": 1.0
+        },
+        {
+          "base": 111210,
+          "delta_N": 0.0,
+          "delta_L": 0.0,
+          "legal_interaction": 0.0
+        }
+      ],
+      "mean": {
+        "delta_N": -0.25,
+        "delta_L": 0.1,
+        "legal_interaction": 0.35
+      },
+      "descriptive_intervals_95": {
+        "legal_interaction": [
+          0.1,
+          0.7
+        ]
+      }
+    },
+    "nominal": {
+      "n": 20,
+      "bases": 10,
+      "success_candidate": 10,
+      "success_reference": 15,
+      "gross_gain": 0,
+      "gross_loss": 5,
+      "net": -5,
+      "same_success": 10,
+      "same_failure": 5,
+      "gain_identities": 0,
+      "loss_identities": 5,
+      "mean": -0.25,
+      "positive_identities": 0,
+      "negative_identities": 5,
+      "tied_identities": 5,
+      "identity_values": {
+        "111201": -0.5,
+        "111202": 0.0,
+        "111203": 0.0,
+        "111204": -0.5,
+        "111205": 0.0,
+        "111206": 0.0,
+        "111207": -0.5,
+        "111208": -0.5,
+        "111209": -0.5,
+        "111210": 0.0
+      }
+    },
+    "transition": {
+      "n": 20,
+      "bases": 10,
+      "success_candidate": 12,
+      "success_reference": 10,
+      "gross_gain": 5,
+      "gross_loss": 3,
+      "net": 2,
+      "same_success": 7,
+      "same_failure": 5,
+      "gain_identities": 4,
+      "loss_identities": 3,
+      "mean": 0.1,
+      "positive_identities": 4,
+      "negative_identities": 3,
+      "tied_identities": 3,
+      "identity_values": {
+        "111201": -0.5,
+        "111202": 0.0,
+        "111203": 0.5,
+        "111204": 1.0,
+        "111205": 0.0,
+        "111206": 0.5,
+        "111207": -0.5,
+        "111208": -0.5,
+        "111209": 0.5,
+        "111210": 0.0
+      }
+    },
+    "original_gates": {
+      "G0": true,
+      "G1": true,
+      "G2": true,
+      "G3": true,
+      "G4": true,
+      "G5": true,
+      "G6": false,
+      "G7": true,
+      "P": false
+    },
+    "K_minus_C": {
+      "N": {
+        "n": 20,
+        "bases": 10,
+        "success_candidate": 15,
+        "success_reference": 15,
+        "gross_gain": 0,
+        "gross_loss": 0,
+        "net": 0,
+        "same_success": 15,
+        "same_failure": 5,
+        "gain_identities": 0,
+        "loss_identities": 0,
+        "mean": 0.0,
+        "positive_identities": 0,
+        "negative_identities": 0,
+        "tied_identities": 10,
+        "identity_values": {
+          "111201": 0.0,
+          "111202": 0.0,
+          "111203": 0.0,
+          "111204": 0.0,
+          "111205": 0.0,
+          "111206": 0.0,
+          "111207": 0.0,
+          "111208": 0.0,
+          "111209": 0.0,
+          "111210": 0.0
+        }
+      },
+      "L": {
+        "n": 20,
+        "bases": 10,
+        "success_candidate": 13,
+        "success_reference": 10,
+        "gross_gain": 3,
+        "gross_loss": 0,
+        "net": 3,
+        "same_success": 10,
+        "same_failure": 7,
+        "gain_identities": 3,
+        "loss_identities": 0,
+        "mean": 0.15,
+        "positive_identities": 3,
+        "negative_identities": 0,
+        "tied_identities": 7,
+        "identity_values": {
+          "111201": 0.0,
+          "111202": 0.0,
+          "111203": 0.5,
+          "111204": 0.5,
+          "111205": 0.0,
+          "111206": 0.5,
+          "111207": 0.0,
+          "111208": 0.0,
+          "111209": 0.0,
+          "111210": 0.0
+        }
+      }
+    },
+    "K_minus_V": {
+      "N": {
+        "n": 20,
+        "bases": 10,
+        "success_candidate": 15,
+        "success_reference": 10,
+        "gross_gain": 5,
+        "gross_loss": 0,
+        "net": 5,
+        "same_success": 10,
+        "same_failure": 5,
+        "gain_identities": 5,
+        "loss_identities": 0,
+        "mean": 0.25,
+        "positive_identities": 5,
+        "negative_identities": 0,
+        "tied_identities": 5,
+        "identity_values": {
+          "111201": 0.5,
+          "111202": 0.0,
+          "111203": 0.0,
+          "111204": 0.5,
+          "111205": 0.0,
+          "111206": 0.0,
+          "111207": 0.5,
+          "111208": 0.5,
+          "111209": 0.5,
+          "111210": 0.0
+        }
+      },
+      "L": {
+        "n": 20,
+        "bases": 10,
+        "success_candidate": 13,
+        "success_reference": 12,
+        "gross_gain": 3,
+        "gross_loss": 2,
+        "net": 1,
+        "same_success": 10,
+        "same_failure": 5,
+        "gain_identities": 3,
+        "loss_identities": 2,
+        "mean": 0.05,
+        "positive_identities": 3,
+        "negative_identities": 2,
+        "tied_identities": 5,
+        "identity_values": {
+          "111201": 0.5,
+          "111202": 0.0,
+          "111203": 0.0,
+          "111204": -0.5,
+          "111205": 0.0,
+          "111206": 0.0,
+          "111207": 0.5,
+          "111208": 0.5,
+          "111209": -0.5,
+          "111210": 0.0
+        }
+      }
+    },
+    "prediction": {
+      "LC": {
+        "120": {
+          "landmarks": 115,
+          "missing_landmarks": 5,
+          "blocks": 20,
+          "identities": 10,
+          "model_metrics": {
+            "C": {
+              "normalized": 0.04231477905141578
+            },
+            "V": {
+              "normalized": 0.13970589457850086
+            },
+            "K": {
+              "normalized": 0.002853084637577501
+            }
+          },
+          "absolute_improvement": 0.039461694413838275,
+          "relative_improvement": 0.9325747480777158
+        }
+      },
+      "LK": {
+        "120": {
+          "landmarks": 115,
+          "missing_landmarks": 5,
+          "blocks": 20,
+          "identities": 10,
+          "model_metrics": {
+            "C": {
+              "normalized": 0.04231477905141578
+            },
+            "V": {
+              "normalized": 0.13970589457850086
+            },
+            "K": {
+              "normalized": 0.002853084637577501
+            }
+          },
+          "absolute_improvement": 0.039461694413838275,
+          "relative_improvement": 0.9325747480777158
+        }
+      },
+      "NC": {
+        "120": {
+          "landmarks": 115,
+          "missing_landmarks": 5,
+          "blocks": 20,
+          "identities": 10,
+          "model_metrics": {
+            "C": {
+              "normalized": 0.022995829597651275
+            },
+            "V": {
+              "normalized": 0.18520791738561856
+            },
+            "K": {
+              "normalized": 0.0016011221349910472
+            }
+          },
+          "absolute_improvement": 0.02139470746266023,
+          "relative_improvement": 0.9303733693019459
+        }
+      },
+      "NK": {
+        "120": {
+          "landmarks": 115,
+          "missing_landmarks": 5,
+          "blocks": 20,
+          "identities": 10,
+          "model_metrics": {
+            "C": {
+              "normalized": 0.022995829597651275
+            },
+            "V": {
+              "normalized": 0.18520791738561856
+            },
+            "K": {
+              "normalized": 0.0016011221349910474
+            }
+          },
+          "absolute_improvement": 0.02139470746266023,
+          "relative_improvement": 0.9303733693019459
+        }
+      }
+    },
+    "opportunities": {
+      "keys": [
+        [
+          111203,
+          "EE"
+        ],
+        [
+          111204,
+          "EE"
+        ],
+        [
+          111204,
+          "LL"
+        ],
+        [
+          111206,
+          "EE"
+        ],
+        [
+          111209,
+          "EE"
+        ]
+      ],
+      "repaired": 3,
+      "persistent": 2
+    }
+  }
+}

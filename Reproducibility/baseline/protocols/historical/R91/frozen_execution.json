@@ -1,0 +1,36 @@
+{
+  "protocol_id": "M04-R91-FROZEN-STRATIFIED-INDEPENDENT-HIGHER-ORDER-PREVIEW-TASK-FALSIFICATION-v1",
+  "local_code": {
+    "scripts/audit83.py": "34e516096634eb85ae09295949f8f779e9f6b39b86efa62bcf82fde0bd28bc8d",
+    "scripts/clock_audit91.py": "6d858634180409dde678ad886b8a86a000b707e7a7d7588f5721d690069e7744",
+    "scripts/common83.py": "bbaa4bc9ec088a60d01af46397be30c5e7930be574517a9bf460c53cd1c89919",
+    "scripts/dispatch.ps1": "3ef0d5605042e6f8f9dc5663f640f8eb6371036ed4e02e6c6e73435e05f0bf7c",
+    "scripts/fixtures89.py": "409fa1bec27646ce356c2e0321a99dd705f94d7ecf707391f287f1a50de79648",
+    "scripts/mechanism91.py": "34d780376b452f22a8728603019de83f43b61681025e4a7a9a696c743a059d50",
+    "scripts/native_run.py": "6154d8875bc3be26f9e76914425d7cf9f5a7a4254edc9703f40638ab5f96fc16",
+    "scripts/physical91.py": "f3c29d56badabf335a28bdb5cb2e9ec492a4b69c0cbd4b8b2dc8c32a8ae875d3",
+    "scripts/prepare91.py": "de766512a7c364abdce0ed23debed3750feabb948c8b505a79555e7073166285",
+    "scripts/recapture_logging.py": "3d091222ae1033f61553e68c82145aa981aaa889b2259efc085deb0f9229e416",
+    "scripts/registered_child.py": "600d9818f9c142e5285d02e98edd0eff114d3a8395bb826fa44c151e57abd244",
+    "scripts/registered_job.py": "4fceaf3fc62ece2c922629b0eb29c0e6356fee3d966e8ff053957f02cf35bd5b",
+    "scripts/run_recap.py": "fbe573f9ec77cb79dd19add9c8cb637f393063f965cfda09ec42850c3f789436",
+    "scripts/score91.py": "74f79f27118a73168b9b0e4c82d15b65378bfa0c8661feb253876c88e296c2df",
+    "scripts/stats91.py": "737d1e14d83cf9f2e0d9ec747b47499f80dc39f7c1bec590ac13f491f02db89b",
+    "scripts/work91.py": "25263feba0bf914bb458ca7e31d927d63b8d26b507bac5ae6a4f093c9f949f44"
+  },
+  "inherited": {
+    "native_run": "0d22280165c60c8926cd45b9e84d68c481124f4d4dfa1599ca1071006d07b851",
+    "audit": "84ef9be6c5426e013f65b855128d7f38da6c752b44c6fda71d35ecc36b5ac709"
+  },
+  "source_sha256": "be1f72598b92409db4a46f61aadf9e85713a8c4a13816c4d9008681fe158ac30",
+  "roster_sha256": "8e6a0dbeb42a1f275b6781b33723621592b2e03947e5b6fa58934e7b28ba1dc0",
+  "physical_manifest_sha256": "70fdae05ddd903db9f0c5898d98111dd99bcd71b124cb303ce425e83292d70a1",
+  "scientific_freeze_sha256": "e3fb7812f9355b04093190590e4452a82eb70a34a1d47d8c58e3d210f9cd6f3b",
+  "specs": {
+    "J0001": "899b3f916c9649e762226d42b478980455ecadfc49434273a03aaf36a616a3e7",
+    "J0002": "c2c757e0b25a3d8f23f84ef48b31b96fd994b6480c05e236ade5f7e770f4f7e4"
+  },
+  "actual_NN09_sha256": "9942dce9a8b554076debcb62ebf4ddf5044e1fed9cfa313814979583ac2909d5",
+  "hard_utc": "2026-11-28T18:06:30.513000+00:00",
+  "native_reply_id": "6390269f-dc39-4857-afe1-95b6a5056fed"
+}

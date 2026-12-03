@@ -1,0 +1,45 @@
+{
+  "DOI": "10.1109/taes.1970.310128",
+  "title": [
+    "Estimating Optimal Tracking Filter Performance for Manned Maneuvering Targets"
+  ],
+  "author": [
+    {
+      "given": "Robert",
+      "family": "Singer",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        1970,
+        7
+      ]
+    ]
+  },
+  "published": {
+    "date-parts": [
+      [
+        1970,
+        7
+      ]
+    ]
+  },
+  "container-title": [
+    "IEEE Transactions on Aerospace and Electronic Systems"
+  ],
+  "volume": "AES-6",
+  "issue": "4",
+  "page": "473-483",
+  "article-number": null,
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "URL": "https://doi.org/10.1109/taes.1970.310128"
+}

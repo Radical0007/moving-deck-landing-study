@@ -1,0 +1,4082 @@
+[
+  {
+    "base": 730000001,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000001,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000001,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000001,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000001,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000001,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000001,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000001,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000001,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000001,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000001,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000001,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000002,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000002,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      1
+    ],
+    "new": [
+      0,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000002,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000002,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000002,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000002,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      1
+    ],
+    "new": [
+      0,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000002,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000002,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000002,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000002,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      1
+    ],
+    "new": [
+      0,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000002,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000002,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000003,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000003,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000003,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000003,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000003,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      1,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "C_ADVANTAGE_DISAPPEARS",
+    "signed_units": -1
+  },
+  {
+    "base": 730000003,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000003,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      1,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "C_ADVANTAGE_DISAPPEARS",
+    "signed_units": -1
+  },
+  {
+    "base": 730000003,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000003,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000003,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000003,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000003,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000004,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000004,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000004,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000004,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000004,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000004,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": -1
+  },
+  {
+    "base": 730000004,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000004,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000004,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000004,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": -1
+  },
+  {
+    "base": 730000004,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000004,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000005,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000005,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000005,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000005,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000005,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000005,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000005,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000005,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000005,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000005,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000005,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000005,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000006,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000006,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": -1
+  },
+  {
+    "base": 730000006,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000006,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": -1
+  },
+  {
+    "base": 730000006,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      1,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000006,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      1,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "C_ADVANTAGE_DISAPPEARS",
+    "signed_units": 1
+  },
+  {
+    "base": 730000006,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      1,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000006,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      1,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000006,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000006,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000006,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000006,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": -1
+  },
+  {
+    "base": 730000007,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000007,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000007,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000007,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000007,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      1,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "C_ADVANTAGE_DISAPPEARS",
+    "signed_units": -1
+  },
+  {
+    "base": 730000007,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000007,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000007,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      1
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_V_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000007,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000007,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000007,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000007,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      1
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_V_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000008,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      0,
+      1
+    ],
+    "new": [
+      0,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000008,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "V_ADVANTAGE_DISAPPEARS",
+    "signed_units": -1
+  },
+  {
+    "base": 730000008,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000008,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000008,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "V_ADVANTAGE_DISAPPEARS",
+    "signed_units": 1
+  },
+  {
+    "base": 730000008,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000008,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000008,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000008,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "V_ADVANTAGE_DISAPPEARS",
+    "signed_units": 1
+  },
+  {
+    "base": 730000008,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "V_ADVANTAGE_DISAPPEARS",
+    "signed_units": -1
+  },
+  {
+    "base": 730000008,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000008,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000009,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000009,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000009,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000009,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000009,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      1,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000009,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000009,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      1,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000009,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000009,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000009,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000009,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000009,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000010,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000010,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000010,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000010,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000010,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000010,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000010,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      1,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000010,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000010,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000010,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000010,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000010,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000011,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000011,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": -1
+  },
+  {
+    "base": 730000011,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000011,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000011,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      1,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000011,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      1,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "C_ADVANTAGE_DISAPPEARS",
+    "signed_units": 1
+  },
+  {
+    "base": 730000011,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      1,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "C_ADVANTAGE_DISAPPEARS",
+    "signed_units": -1
+  },
+  {
+    "base": 730000011,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000011,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000011,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000011,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000011,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000012,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      1
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_V_ADVANTAGE",
+    "signed_units": -1
+  },
+  {
+    "base": 730000012,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      1
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_V_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000012,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000012,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000012,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      1
+    ],
+    "new": [
+      0,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000012,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      1
+    ],
+    "new": [
+      0,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000012,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000012,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000012,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      1
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_V_ADVANTAGE",
+    "signed_units": -1
+  },
+  {
+    "base": 730000012,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      1
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_V_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000012,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000012,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000013,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000013,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      1
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_V_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000013,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000013,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000013,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      1,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000013,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "V_ADVANTAGE_DISAPPEARS",
+    "signed_units": -1
+  },
+  {
+    "base": 730000013,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000013,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": -1
+  },
+  {
+    "base": 730000013,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000013,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000013,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000013,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": -1
+  },
+  {
+    "base": 730000014,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000014,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000014,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000014,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000014,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000014,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000014,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      1,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000014,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000014,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000014,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000014,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000014,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000015,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000015,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      1
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_V_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000015,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000015,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000015,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000015,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      1
+    ],
+    "new": [
+      0,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000015,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000015,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000015,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000015,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      1
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_V_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000015,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000015,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000016,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000016,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000016,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000016,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000016,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000016,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000016,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000016,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000016,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000016,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000016,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000016,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000017,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000017,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000017,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000017,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000017,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      1,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "C_ADVANTAGE_DISAPPEARS",
+    "signed_units": -1
+  },
+  {
+    "base": 730000017,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000017,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000017,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000017,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000017,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000017,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000017,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000018,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000018,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      1
+    ],
+    "new": [
+      0,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000018,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000018,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000018,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000018,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "V_ADVANTAGE_DISAPPEARS",
+    "signed_units": -1
+  },
+  {
+    "base": 730000018,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000018,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": -1
+  },
+  {
+    "base": 730000018,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000018,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "V_ADVANTAGE_DISAPPEARS",
+    "signed_units": -1
+  },
+  {
+    "base": 730000018,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000018,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": -1
+  },
+  {
+    "base": 730000019,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000019,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000019,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000019,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000019,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000019,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      1
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_V_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000019,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000019,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      1
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_V_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000019,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "NEW_COMPLETIONS_CANCEL_WITHIN_INTERACTION",
+    "signed_units": 0
+  },
+  {
+    "base": 730000019,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      1
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_V_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000019,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      1,
+      0
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_C_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000019,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      1
+    ],
+    "classification": "ORIGINAL_TIE_BECOMES_V_ADVANTAGE",
+    "signed_units": 1
+  },
+  {
+    "base": 730000020,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000020,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000020,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000020,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 12,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000020,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000020,
+    "schedule": "EE",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000020,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000020,
+    "schedule": "LL",
+    "lo": 12,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000020,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000020,
+    "schedule": "EE",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      1,
+      1
+    ],
+    "new": [
+      1,
+      1
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000020,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "N",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  },
+  {
+    "base": 730000020,
+    "schedule": "LL",
+    "lo": 11,
+    "hi": 13,
+    "regime": "L",
+    "old": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      0
+    ],
+    "classification": "PAIR_EFFECT_PERSISTS",
+    "signed_units": 0
+  }
+]

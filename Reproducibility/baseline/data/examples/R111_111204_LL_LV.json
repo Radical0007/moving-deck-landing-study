@@ -1,0 +1,211 @@
+{
+  "episode": "R111_111204_LL_LV",
+  "id": "R111-111204",
+  "role": "privileged_mechanism_development",
+  "motion": "NONUNIFORM",
+  "condition": "LL",
+  "method": "MMAE-PERIODIC-MPC",
+  "privileged": false,
+  "periodic_shadow": false,
+  "replay": false,
+  "initial_y": 0.1095538789391663,
+  "phase": 2.3844586087031368,
+  "physical": {
+    "vehicle": 1,
+    "ground": 0,
+    "deck": 2,
+    "deck_link": 0,
+    "drone_mass": 0.027,
+    "g": 9.8,
+    "kf": 3.16e-10,
+    "km": 7.94e-12,
+    "max_rpm": 21702.64377525105,
+    "collision": [
+      [
+        1,
+        -1,
+        5,
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "unknown_file",
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    ],
+    "drone_dynamics": [
+      0.027,
+      0.5,
+      [
+        1.4e-05,
+        1.4e-05,
+        2.17e-05
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      0.0,
+      0.0,
+      0.0,
+      -1.0,
+      -1.0,
+      2,
+      0.001
+    ],
+    "deck_dynamics": [
+      2.0,
+      0.8,
+      [
+        0.042083333333333334,
+        0.042083333333333334,
+        0.08333333333333333
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      0.0,
+      0.0,
+      0.0,
+      -1.0,
+      -1.0,
+      2,
+      0.001
+    ],
+    "prismatic_axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "controller_hz": 48,
+    "physical_hz": 240,
+    "deck_AABB": [
+      [
+        -0.25,
+        -0.25,
+        0.2
+      ],
+      [
+        0.25,
+        0.25,
+        0.25
+      ]
+    ]
+  },
+  "steps": 2880,
+  "outer": 135,
+  "motion_motor_force_limit_N": 50,
+  "contact_trigger_tick": 2696,
+  "numerical_termination": false,
+  "obs_count": 216,
+  "raw_sha256": "a109be93f70f91956f215a54e6911a421e808bab0ed695e51436d157825264d5",
+  "original_score": {
+    "success": true,
+    "first_touch": {
+      "tick": 2696,
+      "t_s": 11.233333333333333,
+      "top": true,
+      "v_xy": 0.11726067629512829,
+      "vz_abs": 0.20986800105334008,
+      "distance": 0.10190340260037925,
+      "tilt_degrees": 1.380467993896682
+    },
+    "touchdown_valid": true,
+    "severe": {
+      "ground": false,
+      "impact": false,
+      "tilt": false,
+      "numerical": false
+    },
+    "longest_stable_s": 0.6166666666666667,
+    "stable_ticks": 148,
+    "failure": null,
+    "ever_descended": true,
+    "interruption_count": 2,
+    "uncertainty_or_distance_loss_transitions": 2,
+    "final_xy_distance": 0.1032708396203716,
+    "side_steps": 0,
+    "ground_steps": 0,
+    "force_rectified_sum": 46.64692974539636,
+    "noise_release": 216,
+    "state_outer_seconds": {
+      "0": 3.4166666666666665,
+      "1": 3.1666666666666665,
+      "2": 4.666666666666667
+    },
+    "states_physics_seconds": {
+      "0": 3.4166666666666665,
+      "1": 3.15,
+      "2": 4.666666666666667,
+      "3": 0.15,
+      "4": 0.6166666666666667
+    },
+    "max_age": 1.4583333333333333,
+    "pos_est_RMSE": 0.06684979872171733,
+    "vel_est_RMSE": 0.15403414951842195,
+    "max_position_sigma": 0.4398785243250035,
+    "position_uncertainty_contract": "iso independent axes; sigma=sqrt(P00)",
+    "dropout_recovery_tick_s": [
+      5.0,
+      8.5
+    ],
+    "after_reacquisition_to_descent_s": [
+      2.0833333333333335,
+      0.25
+    ],
+    "max_applied_rpm": 18386.53142045482,
+    "rotor_clipped_counts": 0,
+    "deck_velocity_tracking_RMSE": 6.189587599692556e-08,
+    "solves": 135,
+    "fallbacks": 0,
+    "actual_solver_wall_s": 0.13696480004000477,
+    "max_proposed_constraint_violation": 0.0,
+    "CPU_seconds": 0.453125,
+    "wall_seconds": 0.465995100006694
+  },
+  "latch_tick": 2100,
+  "factorial": "LV",
+  "motion_started": 2120,
+  "K_authority": false,
+  "operations": {
+    "episodes": 1,
+    "mpc_episodes": 1,
+    "world": 1,
+    "measurement": 288,
+    "outer": 135,
+    "solves": 135,
+    "bottom_start": 135,
+    "bottom_iter": 997,
+    "bottom_returns": 135,
+    "inner": 540,
+    "platform_drive": 2880,
+    "phys": 2880,
+    "fits": 42
+  }
+}

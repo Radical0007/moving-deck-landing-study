@@ -1,0 +1,7 @@
+{
+  "original_single_horizon_cells": 3746,
+  "one_horizon_max_abs_error": 1.6653345369377348e-16,
+  "complete_window_operator_rows": 3736,
+  "pooled_cells_checked": 8,
+  "node_aggregate_max_abs_error": 2.7755575615628914e-17
+}

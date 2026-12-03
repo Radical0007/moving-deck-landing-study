@@ -1,0 +1,29 @@
+{
+  "job": "LF-R03-A01-J0001",
+  "pid": 37392,
+  "started": "2026-11-30T05:46:38.066850+00:00",
+  "finished": "2026-11-30T05:46:40.379130+00:00",
+  "status": "DEADLINE_CONTACT_ATTRIBUTION_NOT_SUFFICIENT",
+  "prefix_records": 480,
+  "endpoints": 480,
+  "outer_rows": 64306,
+  "physics_records_seen": 1382400,
+  "first16": {
+    "prefix_first16_cpu": 0.125,
+    "prefix_first16_wall": 0.030999999988125637,
+    "endpoint_first16_cpu": 0.0625,
+    "endpoint_first16_wall": 0.062000000005355105
+  },
+  "process_cpu": 2.40625,
+  "rounded_proxy": 3,
+  "wall": 2.312000000005355,
+  "peak_RSS": 47468544,
+  "physical_starts": 0,
+  "optimizer": 0,
+  "fits": 0,
+  "new_bootstrap": 0,
+  "training": 0,
+  "gpu": 0,
+  "admin_cpu": null,
+  "sampled_storage": 643171
+}

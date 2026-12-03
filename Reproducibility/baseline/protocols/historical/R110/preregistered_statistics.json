@@ -1,0 +1,179 @@
+{
+  "estimands": {
+    "outcome": "原12秒完整降落成功Y，取0或1。",
+    "nominal_post_effect": {
+      "symbol": "delta_N",
+      "formula": "Y_NV-Y_NC"
+    },
+    "transition_post_effect": {
+      "symbol": "delta_L",
+      "formula": "Y_LV-Y_LC"
+    },
+    "primary_factorial_interaction": {
+      "symbol": "Delta",
+      "formula": "(Y_LV-Y_LC)-(Y_NV-Y_NC)",
+      "interpretation": "外生后段运动干预对省略加速度前视之任务效果的实际修饰。"
+    },
+    "identity_aggregation": "先对每个基础身份的EE与LL等权平均，再对10个基础身份等权平均。",
+    "primary_denominator": "全部20个固定四元组。无触发或未充分过渡的区块不能删除。",
+    "predeclared_direction": {
+      "delta_L": "正向",
+      "delta_N": "负向",
+      "Delta": "正向"
+    },
+    "important_boundary": "交互项可以辨别指定联合干预下的因果效果修饰，但不是原真实频率标签的单独因果系数，也不是预测误差的中介效应。"
+  },
+  "statistical_policy": {
+    "independent_unit": "基础身份。",
+    "primary_independent_groups": 10,
+    "required_outputs": [
+      "全部20个四元组逐项完整任务结果。",
+      "四臂完整成功、及时合格接触、迟接触、无接触及其他失败。",
+      "delta_N、delta_L和Delta的身份级实际数值。",
+      "同运动配对的毛恢复、毛损失和净差。",
+      "四臂共同窗口及同运动共同窗口的实际退出交互。",
+      "全部正负向严格事件链。",
+      "EE与LL分合同描述结果。",
+      "实际运动过渡完成及真实驱动差异。"
+    ],
+    "bootstrap_replicates": 10000,
+    "analysis_seed": 110126,
+    "resampling": "按完整基础身份重采样，保留该身份两个合同的全部四臂。",
+    "required_descriptive_intervals": [
+      "delta_N",
+      "delta_L",
+      "Delta",
+      "共同窗口退出差交互"
+    ],
+    "leave_one_identity_checks": 10,
+    "inferential_boundary": "本轮为新人工运动干预下的机制开发反证。区间和留一结果只作描述，不宣称重新确认R109或获得跨频率总体显著性结论。",
+    "no_model_fitting": true,
+    "no_parameter_search": true
+  },
+  "scientific_gates": {
+    "G0_SOURCE_AND_INTERVENTION_ADMISSION": {
+      "conditions": [
+        "实际原科学实现与R109绑定。",
+        "真实平台驱动支持唯一冻结相位过渡。",
+        "名义分支逐项保持原外生驱动。",
+        "过渡边界、链式法则及真实命令时钟固定夹具通过。",
+        "真实正式入口、80条路线及全部新身份准入。",
+        "控制器无法读取后段运动标签或未来过渡。"
+      ],
+      "failure_status": "BLOCKED_R110_EXOGENOUS_MOTION_INTERVENTION_ADMISSION"
+    },
+    "G1_COMPLETE_POPULATION": {
+      "condition": "80/80原生任务、20/20完整四元组及全部独立评分。"
+    },
+    "G2_FOUR_ARM_CAUSAL_INTEGRITY": {
+      "conditions": [
+        "全部四元组共同tD和tB前缀一致。",
+        "两个干预均只从冻结tB开始。",
+        "没有直接物理状态重置或额外控制变化。",
+        "同运动C/V分支的外生驱动时钟及参数完全相同。",
+        "原估计、观测、物理、守卫及完整评分保持。"
+      ]
+    },
+    "G3_ACTUAL_MOTION_AND_PREVIEW_EXPOSURE": {
+      "conditions": [
+        "至少16/20个四元组实际触发后段干预，覆盖至少8个独立身份。",
+        "至少12个四元组在四臂共同观察窗口内完整完成120tick外生过渡，覆盖至少7个独立身份。",
+        "至少8个不同身份存在真实可核验的N/L平台运动差异。",
+        "至少7个不同身份在两种运动条件下均产生实际不同C/V应用水平命令。",
+        "全部未触发、过渡不完整及退化病例进入原任务分母。"
+      ],
+      "motion_difference_materiality": "在共同观察窗口内，N/L实际平台中心位置差至少0.01米，或实际速度差至少0.02米每秒，并至少连续两个原外环可核验。",
+      "boundary": "这是干预真实作用支持门，不是物理安全阈值。"
+    },
+    "G4_MATERIAL_DIRECTION_REVERSAL": {
+      "transition_effect": [
+        "LV相对LC净增至少4/20完整成功，即20个百分点。",
+        "毛恢复覆盖至少3个不同独立身份。",
+        "毛损失不超过2例。"
+      ],
+      "nominal_effect": [
+        "NV相对NC净损失至少2/20，即10个百分点。",
+        "NC独占成功覆盖至少2个不同独立身份。"
+      ],
+      "interaction": [
+        "Delta至少为6/20，即30个百分点。",
+        "至少5个不同独立身份具有严格正向身份平均交互。",
+        "负向身份平均交互不超过2个。",
+        "逐次删除一个完整身份后，平均交互方向仍为正。"
+      ],
+      "joint_requirement": "低频过渡正向、名义保持负向及交互条件必须全部满足。",
+      "important_boundary": "本门检验新人工共同前态干预中的反号机制，并未修改R109原F4/F5或对原低频正式确认降低门槛。"
+    },
+    "G5_REPEATED_SUPERVISOR_EVENT_CHAIN": {
+      "conditions": [
+        "LV相对LC的共同窗口退出减少至少4个区块，覆盖至少3个独立身份。",
+        "NV相对NC的共同窗口退出增加至少2个区块，覆盖至少2个独立身份。",
+        "至少2个不同身份具有完整strict_positive_transition_witness。",
+        "至少2个不同身份具有完整strict_reverse_nominal_witness。",
+        "至少一个独立身份在不同运动条件下分别提供方向相反的完整任务或材料性监督响应。",
+        "全部任务收益、任务损失及其他竞争机制完成独立核验。"
+      ],
+      "failure_boundary": "若任务反号成立但G5失败，只能认定后段运动条件修饰预测算子的真实任务总效应，不能归因于重复安全恢复机制。"
+    },
+    "G6_SAFETY_AND_SCOPE": {
+      "conditions": [
+        "全部80条任务保持原安全资格及物理合同。",
+        "无新增严重安全事件。",
+        "没有改变原接触资格、停桨及连续稳定支撑定义。",
+        "运动过渡幅值、驱动上限及边界均与冻结合同相符。",
+        "所有反向效果及完整任务失败保留。"
+      ]
+    },
+    "G7_INDEPENDENT_EVIDENCE_AND_EXPORT": {
+      "condition": "真实运动干预、共同前缀、预测算子、全部独立评分、任务交互、机制见证和资源完整，标准JSON实际写盘回读通过。"
+    },
+    "threshold_disclosure": "0.5秒过渡、10个基础身份、20%过渡任务效应、10%名义反向效应及30%交互均为本次新机制反证设计。它们不是对R109正式门的修订，也不是经过可靠先验功效计算的确认标准。"
+  },
+  "motion": {
+    "N_condition": {
+      "definition": "平台在全任务内保持原名义0.25Hz运动，原外生驱动源码及参数完全不变。"
+    },
+    "L_condition": {
+      "definition": "从共同tB起，在固定0.5秒内将原周期运动相位速率从0.25Hz平滑降低到0.225Hz，并在之后保持该速率。",
+      "transition_duration_ticks": 120,
+      "transition_duration_seconds": 0.5,
+      "phase_rate_ratio_before": 1,
+      "phase_rate_ratio_after": 0.9
+    },
+    "frozen_transition_formula": {
+      "u": "物理绝对时间减去tB/240，单位秒。",
+      "T": 0.5,
+      "r": "u/T。",
+      "S_r": "10*r^3-15*r^4+6*r^5。",
+      "I_r": "2.5*r^4-3*r^5+r^6。",
+      "warped_time_s": [
+        "u<=0时，s=t。",
+        "0<u<T时，s=tB/240+u-0.1*T*I_r。",
+        "u>=T时，s=tB/240+u-0.1*(u-T/2)。"
+      ],
+      "phase_rate": "过渡中ds/dt=1-0.1*S_r。",
+      "phase_mapping": "将原周期部分的相位函数中的时间替换为s，不改变原冻结初始相位及周期位移幅值。",
+      "derivative_contract": "若原电机输入为周期位移轨迹的一阶导数，则使用链式法则，v_periodic_L(t)=x_periodic_nom_prime(s)*ds/dt。原非周期漂移分量继续使用绝对时钟t。",
+      "continuity_claim": "该时间重参数化使相位及其一阶、二阶导数在过渡边界连续。因此对于可核验的光滑原周期位移函数，目标位移、速度和加速度在两侧连续。"
+    },
+    "source_admission_guard": [
+      "正式运行前核实原平台电机实际消费的是位移、速度还是其他驱动变量。",
+      "必须能从真实原周期运动生成函数获得上述时间重参数化的确定性实现。",
+      "若原源码只提供速度波形，必须明确核对其周期位移原函数，并按链式法则实现固定幅值的相位减速。",
+      "非周期漂移、运动轴、平台质量、几何、电机力及原反馈物理保持。",
+      "N分支必须与原名义运动逐项一致。",
+      "L分支在tB之前必须与N完全一致。",
+      "冻结全部外生驱动函数及边界夹具，不根据任务结果调整过渡。"
+    ],
+    "important_failure_condition": "如果原平台驱动接口无法实现上述唯一冻结的相位重参数化，或者需要直接重设刚体位置、速度、关节状态、物理参数才能完成，不准入World，不临时更换运动干预。",
+    "physical_execution_guard": [
+      "继续使用真实原平台电机和原物理推进。",
+      "不使用resetBasePositionAndOrientation或同类直接状态重置制造后段轨迹。",
+      "不施加额外脉冲力或突然改变电机限制。",
+      "记录实际电机命令及平台真实位置速度。",
+      "指令连续性不等于已证明真实离散物理加速度连续，二者必须分别报告。"
+    ],
+    "information_boundary": "外生生成器可使用自身固定真实运动参数和共同触发时钟。在线估计器及控制器只接收原合法实际测量，继续采用公开0.25Hz先验。",
+    "interpretation_boundary": "L是名义前段、平滑转低频的人工运动干预，并不是R109全程0.225Hz条件的直接复制。"
+  }
+}

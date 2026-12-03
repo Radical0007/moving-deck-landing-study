@@ -1,0 +1,962 @@
+[
+  {
+    "base": 727615711,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 727615711,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 727615711,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": false,
+    "both_applied": false
+  },
+  {
+    "base": 727615711,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": false,
+    "both_applied": false
+  },
+  {
+    "base": 522203100,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 522203100,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 522203100,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 522203100,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1965619539,
+    "schedule": "EE",
+    "stratum": "nominal",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1965619539,
+    "schedule": "EE",
+    "stratum": "nominal",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1965619539,
+    "schedule": "LL",
+    "stratum": "nominal",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1965619539,
+    "schedule": "LL",
+    "stratum": "nominal",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1892175457,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1892175457,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1892175457,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1892175457,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1627131354,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1627131354,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1627131354,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": false,
+    "both_applied": false
+  },
+  {
+    "base": 1627131354,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": false,
+    "both_applied": false
+  },
+  {
+    "base": 1926196056,
+    "schedule": "EE",
+    "stratum": "nominal",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1926196056,
+    "schedule": "EE",
+    "stratum": "nominal",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1926196056,
+    "schedule": "LL",
+    "stratum": "nominal",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1926196056,
+    "schedule": "LL",
+    "stratum": "nominal",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 579785347,
+    "schedule": "EE",
+    "stratum": "high",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 579785347,
+    "schedule": "EE",
+    "stratum": "high",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 579785347,
+    "schedule": "LL",
+    "stratum": "high",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 579785347,
+    "schedule": "LL",
+    "stratum": "high",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1670311347,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1670311347,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1670311347,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1670311347,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1603423997,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1603423997,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1603423997,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1603423997,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 129853793,
+    "schedule": "EE",
+    "stratum": "nominal",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 129853793,
+    "schedule": "EE",
+    "stratum": "nominal",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 129853793,
+    "schedule": "LL",
+    "stratum": "nominal",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 129853793,
+    "schedule": "LL",
+    "stratum": "nominal",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 25695627,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 25695627,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 25695627,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 25695627,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1287343856,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1287343856,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1287343856,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": false,
+    "both_applied": false
+  },
+  {
+    "base": 1287343856,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": false,
+    "both_applied": false
+  },
+  {
+    "base": 1091842617,
+    "schedule": "EE",
+    "stratum": "nominal",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1091842617,
+    "schedule": "EE",
+    "stratum": "nominal",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1091842617,
+    "schedule": "LL",
+    "stratum": "nominal",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1091842617,
+    "schedule": "LL",
+    "stratum": "nominal",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1110672127,
+    "schedule": "EE",
+    "stratum": "high",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1110672127,
+    "schedule": "EE",
+    "stratum": "high",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1110672127,
+    "schedule": "LL",
+    "stratum": "high",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1110672127,
+    "schedule": "LL",
+    "stratum": "high",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 147052817,
+    "schedule": "EE",
+    "stratum": "constant",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 147052817,
+    "schedule": "EE",
+    "stratum": "constant",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 147052817,
+    "schedule": "LL",
+    "stratum": "constant",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 147052817,
+    "schedule": "LL",
+    "stratum": "constant",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 816924142,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 816924142,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 816924142,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 816924142,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1059055607,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1059055607,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1059055607,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1059055607,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1467000220,
+    "schedule": "EE",
+    "stratum": "nominal",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1467000220,
+    "schedule": "EE",
+    "stratum": "nominal",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1467000220,
+    "schedule": "LL",
+    "stratum": "nominal",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1467000220,
+    "schedule": "LL",
+    "stratum": "nominal",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 2056351754,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 2056351754,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 2056351754,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 2056351754,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1296247077,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1296247077,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1296247077,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": false,
+    "both_applied": false
+  },
+  {
+    "base": 1296247077,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1418464436,
+    "schedule": "EE",
+    "stratum": "nominal",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1418464436,
+    "schedule": "EE",
+    "stratum": "nominal",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1418464436,
+    "schedule": "LL",
+    "stratum": "nominal",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1418464436,
+    "schedule": "LL",
+    "stratum": "nominal",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 81101574,
+    "schedule": "EE",
+    "stratum": "high",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 81101574,
+    "schedule": "EE",
+    "stratum": "high",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 81101574,
+    "schedule": "LL",
+    "stratum": "high",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 81101574,
+    "schedule": "LL",
+    "stratum": "high",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 365478307,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 365478307,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 365478307,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 365478307,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1730616439,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1730616439,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1730616439,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1730616439,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1140616832,
+    "schedule": "EE",
+    "stratum": "nominal",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1140616832,
+    "schedule": "EE",
+    "stratum": "nominal",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1140616832,
+    "schedule": "LL",
+    "stratum": "nominal",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1140616832,
+    "schedule": "LL",
+    "stratum": "nominal",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1042701957,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1042701957,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1042701957,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1042701957,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 456450878,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 456450878,
+    "schedule": "EE",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 456450878,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "C_pre",
+    "scheduled": false,
+    "both_applied": false
+  },
+  {
+    "base": 456450878,
+    "schedule": "LL",
+    "stratum": "low",
+    "contrast": "V_pre",
+    "scheduled": false,
+    "both_applied": false
+  },
+  {
+    "base": 173706716,
+    "schedule": "EE",
+    "stratum": "nominal",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 173706716,
+    "schedule": "EE",
+    "stratum": "nominal",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 173706716,
+    "schedule": "LL",
+    "stratum": "nominal",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 173706716,
+    "schedule": "LL",
+    "stratum": "nominal",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1279456197,
+    "schedule": "EE",
+    "stratum": "high",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1279456197,
+    "schedule": "EE",
+    "stratum": "high",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1279456197,
+    "schedule": "LL",
+    "stratum": "high",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 1279456197,
+    "schedule": "LL",
+    "stratum": "high",
+    "contrast": "V_pre",
+    "scheduled": false,
+    "both_applied": false
+  },
+  {
+    "base": 234822489,
+    "schedule": "EE",
+    "stratum": "constant",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 234822489,
+    "schedule": "EE",
+    "stratum": "constant",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 234822489,
+    "schedule": "LL",
+    "stratum": "constant",
+    "contrast": "C_pre",
+    "scheduled": true,
+    "both_applied": true
+  },
+  {
+    "base": 234822489,
+    "schedule": "LL",
+    "stratum": "constant",
+    "contrast": "V_pre",
+    "scheduled": true,
+    "both_applied": true
+  }
+]

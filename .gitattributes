@@ -1,0 +1,13 @@
+# Preserve the bytes of registered source files, protocols, CSVs and evidence logs.
+* -text
+*.pdf binary
+*.png binary
+*.zip binary
+*.npz binary
+*.pyd binary
+*.dll binary
+
+# Matplotlib writes multiline SVG paths with trailing spaces.
+figures/*.svg linguist-generated -whitespace
+Supplement/figures/*.svg linguist-generated -whitespace
+

@@ -1,0 +1,10 @@
+{
+  "fixedTimeStep": 0.004166666666666667,
+  "numSubSteps": 0,
+  "numSolverIterations": 50,
+  "useRealTimeSimulation": 0,
+  "gravityAccelerationX": 0.0,
+  "gravityAccelerationY": 0.0,
+  "gravityAccelerationZ": -9.8,
+  "numNonContactInnerIterations": 1
+}

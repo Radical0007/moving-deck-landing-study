@@ -1,0 +1,65 @@
+[
+  {
+    "original_receipt": "D:\\M01R35\\runs\\r35_native_quadrotor_safety_v1\\pybullet_install_receipt.json",
+    "original_receipt_sha256": "cf2a648b16363ebec4de2daaafed3e6e61dce964bd4118820b2e114957624b26",
+    "name": "pybullet",
+    "kind": "conda",
+    "filename": "pybullet-3.25-py311h3e17986_5.conda",
+    "url": "https://conda.anaconda.org/conda-forge/win-64/pybullet-3.25-py311h3e17986_5.conda",
+    "bytes": 61982944,
+    "sha256": "26e79de544949a40cc461ccdad6a5aa6b528929a5178dc5b4315aafdb9fda052",
+    "attrs": {
+      "operatingsystem": "win32",
+      "machine": "x86_64",
+      "target-triplet": "x86_64-any-win32",
+      "has_prefix": false,
+      "subdir": "win-64",
+      "arch": "x86_64",
+      "build": "py311h3e17986_5",
+      "build_number": 5,
+      "depends": [
+        "bullet-cpp 3.25 h11fd7f3_5",
+        "libzlib >=1.3.1,<2.0a0",
+        "numpy >=1.23,<3",
+        "python >=3.11,<3.12.0a0",
+        "python_abi 3.11.* *_cp311",
+        "ucrt >=10.0.20348.0",
+        "vc >=14.3,<15",
+        "vc14_runtime >=14.44.35208"
+      ],
+      "license": "Zlib",
+      "platform": "win",
+      "timestamp": 1761047364594
+    },
+    "version": "3.25"
+  },
+  {
+    "original_receipt": "D:\\M01R35\\runs\\r35_native_quadrotor_safety_v1\\libzlib_install_receipt.json",
+    "original_receipt_sha256": "d9de8ffaf5d880ea7e8ece1f81eff531d6ac3deb41a5845991f66d8973733b26",
+    "name": "libzlib",
+    "kind": "conda",
+    "filename": "libzlib-1.3.1-hfb9b0fc_ng_233_1.conda",
+    "url": "https://conda.anaconda.org/conda-forge/label/zlib-ng-compat-test/win-64/libzlib-1.3.1-hfb9b0fc_ng_233_1.conda",
+    "bytes": 92385,
+    "sha256": "34f5182a7320f2661e89f9eecfed69ea6208dc345041264d5e66cea451b22518",
+    "attrs": {
+      "operatingsystem": "win32",
+      "machine": "x86_64",
+      "target-triplet": "x86_64-any-win32",
+      "has_prefix": false,
+      "subdir": "win-64",
+      "arch": "x86_64",
+      "build": "hfb9b0fc_ng_233_1",
+      "build_number": 1,
+      "depends": [
+        "zlib-ng-compat"
+      ],
+      "license": "Zlib",
+      "license_family": "Other",
+      "platform": "win",
+      "timestamp": 1770168067367,
+      "track_features": "zlib-ng-compat"
+    },
+    "version": "1.3.1"
+  }
+]

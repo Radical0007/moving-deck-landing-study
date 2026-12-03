@@ -1,0 +1,195 @@
+{
+  "DOI": "10.1002/rob.21858",
+  "title": [
+    "Autonomous landing on a moving vehicle with an unmanned aerial vehicle"
+  ],
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0001-9649-8277",
+      "authenticated-orcid": false,
+      "given": "Tomas",
+      "family": "Baca",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Department of Cybernetics Faculty of Electrical Engineering, Czech Technical University in Prague Prague Czech Republic"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-7444-3264",
+      "authenticated-orcid": false,
+      "given": "Petr",
+      "family": "Stepan",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Cybernetics Faculty of Electrical Engineering, Czech Technical University in Prague Prague Czech Republic"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-9019-1634",
+      "authenticated-orcid": false,
+      "given": "Vojtech",
+      "family": "Spurny",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Cybernetics Faculty of Electrical Engineering, Czech Technical University in Prague Prague Czech Republic"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-1637-6806",
+      "authenticated-orcid": false,
+      "given": "Daniel",
+      "family": "Hert",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Cybernetics Faculty of Electrical Engineering, Czech Technical University in Prague Prague Czech Republic"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-8549-4932",
+      "authenticated-orcid": false,
+      "given": "Robert",
+      "family": "Penicka",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Cybernetics Faculty of Electrical Engineering, Czech Technical University in Prague Prague Czech Republic"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-7106-3816",
+      "authenticated-orcid": false,
+      "given": "Martin",
+      "family": "Saska",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Cybernetics Faculty of Electrical Engineering, Czech Technical University in Prague Prague Czech Republic"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-4253-417X",
+      "authenticated-orcid": false,
+      "given": "Justin",
+      "family": "Thomas",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "GRASP Laboratory University of Pennsylvania Philadelphia Pennsylvania"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-3263-5401",
+      "authenticated-orcid": false,
+      "given": "Giuseppe",
+      "family": "Loianno",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of ECE and MAE Tandon School of Engineering, New York University New York City, New York"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Vijay",
+      "family": "Kumar",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "GRASP Laboratory University of Pennsylvania Philadelphia Pennsylvania"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2019,
+        1,
+        4
+      ]
+    ]
+  },
+  "published": {
+    "date-parts": [
+      [
+        2019,
+        1,
+        4
+      ]
+    ]
+  },
+  "container-title": [
+    "Journal of Field Robotics"
+  ],
+  "volume": "36",
+  "issue": "5",
+  "page": "874-891",
+  "article-number": null,
+  "publisher": "Wiley",
+  "URL": "https://doi.org/10.1002/rob.21858"
+}

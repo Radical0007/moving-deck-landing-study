@@ -1,0 +1,22 @@
+[
+  {
+    "name": "A_telemetry.zip",
+    "bytes": 198045946,
+    "sha256": "664fe111e5a6257140b0b832c2db3f362a764e2f828140f259f873768241975b"
+  },
+  {
+    "name": "Historical_Raw.zip",
+    "bytes": 979020436,
+    "sha256": "68ad8e0d83fbb3b929011adaba24fcf993291d3f59fb67c18f3d90b43281986f"
+  },
+  {
+    "name": "New_Experiment_Raw.zip",
+    "bytes": 969417652,
+    "sha256": "0fc01e31408f73e491e75ee7a8ba7eae029a114d9517e3b15de267b227c15076"
+  },
+  {
+    "name": "R02_Native_Flights.zip",
+    "bytes": 245567789,
+    "sha256": "ece0bd5b9659a635d239f4916594ee53a557a436afa09d09e3a72dba9197a2e4"
+  }
+]

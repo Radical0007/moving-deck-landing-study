@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Use the final author list and publication identifier once assigned. This metadata is a review draft."
+title: "Forecast Accuracy and Landing Completion on a Moving Deck under Intermittent Observations"
+type: software
+version: "revision-2026-11-30"
+authors:
+  - name: "[Author list to be confirmed before release]"
+abstract: "Simulation code, flight records, paired analyses and figures for moving-deck landing with intermittent observations."

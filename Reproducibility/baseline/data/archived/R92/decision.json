@@ -1,0 +1,2265 @@
+{
+  "status": "FAIL_INDEPENDENT_MATERIAL_HIGHER_ORDER_PREVIEW_TASK_INCREMENT",
+  "g": {
+    "F0": true,
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": false,
+    "F5": false,
+    "F6": false,
+    "F7": true,
+    "F8": false,
+    "F9": true
+  },
+  "actual": 480,
+  "planned": 480,
+  "triplets": 160,
+  "actual_groups": 40,
+  "unscored": [],
+  "group_panels": {
+    "NOMINAL": {
+      "groups": 24,
+      "triplets": 96,
+      "strongest": "MATCHED_STATE_CA_PREVIEW",
+      "by_identity": [
+        {
+          "seed": 910201,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 1,
+            "MATCHED_STATE_CV_PREVIEW": 1,
+            "MATCHED_STATE_CA_PREVIEW": 1
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 11351,
+            "MATCHED_STATE_CV_PREVIEW": 11351,
+            "MATCHED_STATE_CA_PREVIEW": 11350
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.0
+        },
+        {
+          "seed": 910202,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 3,
+            "MATCHED_STATE_CV_PREVIEW": 3,
+            "MATCHED_STATE_CA_PREVIEW": 3
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 10616,
+            "MATCHED_STATE_CV_PREVIEW": 10615,
+            "MATCHED_STATE_CA_PREVIEW": 10617
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.0
+        },
+        {
+          "seed": 910203,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 2,
+            "MATCHED_STATE_CV_PREVIEW": 1,
+            "MATCHED_STATE_CA_PREVIEW": 1
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 11301,
+            "MATCHED_STATE_CV_PREVIEW": 11393,
+            "MATCHED_STATE_CA_PREVIEW": 11412
+          },
+          "d_HC": 0.25,
+          "d_HV": 0.25
+        },
+        {
+          "seed": 910204,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 4,
+            "MATCHED_STATE_CV_PREVIEW": 2,
+            "MATCHED_STATE_CA_PREVIEW": 4
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 10888,
+            "MATCHED_STATE_CV_PREVIEW": 10981,
+            "MATCHED_STATE_CA_PREVIEW": 10889
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.5
+        },
+        {
+          "seed": 910205,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 3,
+            "MATCHED_STATE_CV_PREVIEW": 2,
+            "MATCHED_STATE_CA_PREVIEW": 3
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 10602,
+            "MATCHED_STATE_CV_PREVIEW": 10706,
+            "MATCHED_STATE_CA_PREVIEW": 10600
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.25
+        },
+        {
+          "seed": 910206,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 0,
+            "MATCHED_STATE_CV_PREVIEW": 0,
+            "MATCHED_STATE_CA_PREVIEW": 0
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 11520,
+            "MATCHED_STATE_CV_PREVIEW": 11520,
+            "MATCHED_STATE_CA_PREVIEW": 11520
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.0
+        },
+        {
+          "seed": 910207,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 2,
+            "MATCHED_STATE_CV_PREVIEW": 1,
+            "MATCHED_STATE_CA_PREVIEW": 2
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 10947,
+            "MATCHED_STATE_CV_PREVIEW": 11333,
+            "MATCHED_STATE_CA_PREVIEW": 10945
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.25
+        },
+        {
+          "seed": 910208,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 1,
+            "MATCHED_STATE_CV_PREVIEW": 0,
+            "MATCHED_STATE_CA_PREVIEW": 1
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 11472,
+            "MATCHED_STATE_CV_PREVIEW": 11520,
+            "MATCHED_STATE_CA_PREVIEW": 11472
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.25
+        },
+        {
+          "seed": 910209,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 2,
+            "MATCHED_STATE_CV_PREVIEW": 1,
+            "MATCHED_STATE_CA_PREVIEW": 2
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 11344,
+            "MATCHED_STATE_CV_PREVIEW": 11350,
+            "MATCHED_STATE_CA_PREVIEW": 11343
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.25
+        },
+        {
+          "seed": 910210,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 1,
+            "MATCHED_STATE_CV_PREVIEW": 0,
+            "MATCHED_STATE_CA_PREVIEW": 1
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 11513,
+            "MATCHED_STATE_CV_PREVIEW": 11520,
+            "MATCHED_STATE_CA_PREVIEW": 11513
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.25
+        },
+        {
+          "seed": 910211,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 3,
+            "MATCHED_STATE_CV_PREVIEW": 2,
+            "MATCHED_STATE_CA_PREVIEW": 3
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 10739,
+            "MATCHED_STATE_CV_PREVIEW": 10946,
+            "MATCHED_STATE_CA_PREVIEW": 10740
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.25
+        },
+        {
+          "seed": 910212,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 2,
+            "MATCHED_STATE_CV_PREVIEW": 1,
+            "MATCHED_STATE_CA_PREVIEW": 2
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 11109,
+            "MATCHED_STATE_CV_PREVIEW": 11174,
+            "MATCHED_STATE_CA_PREVIEW": 11008
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.25
+        },
+        {
+          "seed": 910213,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 2,
+            "MATCHED_STATE_CV_PREVIEW": 1,
+            "MATCHED_STATE_CA_PREVIEW": 2
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 10708,
+            "MATCHED_STATE_CV_PREVIEW": 11269,
+            "MATCHED_STATE_CA_PREVIEW": 10707
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.25
+        },
+        {
+          "seed": 910214,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 1,
+            "MATCHED_STATE_CV_PREVIEW": 0,
+            "MATCHED_STATE_CA_PREVIEW": 1
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 11474,
+            "MATCHED_STATE_CV_PREVIEW": 11520,
+            "MATCHED_STATE_CA_PREVIEW": 11413
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.25
+        },
+        {
+          "seed": 910215,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 4,
+            "MATCHED_STATE_CV_PREVIEW": 3,
+            "MATCHED_STATE_CA_PREVIEW": 4
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 10391,
+            "MATCHED_STATE_CV_PREVIEW": 10557,
+            "MATCHED_STATE_CA_PREVIEW": 10389
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.25
+        },
+        {
+          "seed": 910216,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 3,
+            "MATCHED_STATE_CV_PREVIEW": 0,
+            "MATCHED_STATE_CA_PREVIEW": 3
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 10779,
+            "MATCHED_STATE_CV_PREVIEW": 11520,
+            "MATCHED_STATE_CA_PREVIEW": 10778
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.75
+        },
+        {
+          "seed": 910217,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 2,
+            "MATCHED_STATE_CV_PREVIEW": 2,
+            "MATCHED_STATE_CA_PREVIEW": 2
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 11125,
+            "MATCHED_STATE_CV_PREVIEW": 11182,
+            "MATCHED_STATE_CA_PREVIEW": 11102
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.0
+        },
+        {
+          "seed": 910218,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 4,
+            "MATCHED_STATE_CV_PREVIEW": 3,
+            "MATCHED_STATE_CA_PREVIEW": 4
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 10609,
+            "MATCHED_STATE_CV_PREVIEW": 10979,
+            "MATCHED_STATE_CA_PREVIEW": 10608
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.25
+        },
+        {
+          "seed": 910219,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 2,
+            "MATCHED_STATE_CV_PREVIEW": 1,
+            "MATCHED_STATE_CA_PREVIEW": 2
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 11141,
+            "MATCHED_STATE_CV_PREVIEW": 11370,
+            "MATCHED_STATE_CA_PREVIEW": 11142
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.25
+        },
+        {
+          "seed": 910220,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 3,
+            "MATCHED_STATE_CV_PREVIEW": 1,
+            "MATCHED_STATE_CA_PREVIEW": 2
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 10738,
+            "MATCHED_STATE_CV_PREVIEW": 11113,
+            "MATCHED_STATE_CA_PREVIEW": 11125
+          },
+          "d_HC": 0.25,
+          "d_HV": 0.5
+        },
+        {
+          "seed": 910221,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 4,
+            "MATCHED_STATE_CV_PREVIEW": 3,
+            "MATCHED_STATE_CA_PREVIEW": 4
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 11052,
+            "MATCHED_STATE_CV_PREVIEW": 11297,
+            "MATCHED_STATE_CA_PREVIEW": 11032
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.25
+        },
+        {
+          "seed": 910222,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 4,
+            "MATCHED_STATE_CV_PREVIEW": 3,
+            "MATCHED_STATE_CA_PREVIEW": 4
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 10795,
+            "MATCHED_STATE_CV_PREVIEW": 11038,
+            "MATCHED_STATE_CA_PREVIEW": 10792
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.25
+        },
+        {
+          "seed": 910223,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 2,
+            "MATCHED_STATE_CV_PREVIEW": 0,
+            "MATCHED_STATE_CA_PREVIEW": 2
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 11268,
+            "MATCHED_STATE_CV_PREVIEW": 11520,
+            "MATCHED_STATE_CA_PREVIEW": 11248
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.5
+        },
+        {
+          "seed": 910224,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 2,
+            "MATCHED_STATE_CV_PREVIEW": 2,
+            "MATCHED_STATE_CA_PREVIEW": 2
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 10864,
+            "MATCHED_STATE_CV_PREVIEW": 10881,
+            "MATCHED_STATE_CA_PREVIEW": 10863
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.0
+        }
+      ],
+      "successes": {
+        "HARMONIC_PREVIEW": 57,
+        "MATCHED_STATE_CV_PREVIEW": 33,
+        "MATCHED_STATE_CA_PREVIEW": 55
+      },
+      "truncated_ticks": {
+        "HARMONIC_PREVIEW": 264346,
+        "MATCHED_STATE_CV_PREVIEW": 268655,
+        "MATCHED_STATE_CA_PREVIEW": 264608
+      },
+      "H_C": {
+        "gain": 2,
+        "loss": 0,
+        "net": 2,
+        "gain_identities": [
+          910203,
+          910220
+        ],
+        "gains": [
+          [
+            910203,
+            "LE"
+          ],
+          [
+            910220,
+            "EE"
+          ]
+        ],
+        "losses": []
+      },
+      "H_V": {
+        "gain": 24,
+        "loss": 0,
+        "net": 24,
+        "gain_identities": [
+          910203,
+          910204,
+          910205,
+          910207,
+          910208,
+          910209,
+          910210,
+          910211,
+          910212,
+          910213,
+          910214,
+          910215,
+          910216,
+          910218,
+          910219,
+          910220,
+          910221,
+          910222,
+          910223
+        ],
+        "gains": [
+          [
+            910203,
+            "LE"
+          ],
+          [
+            910204,
+            "EL"
+          ],
+          [
+            910204,
+            "LL"
+          ],
+          [
+            910205,
+            "EL"
+          ],
+          [
+            910207,
+            "EE"
+          ],
+          [
+            910208,
+            "EE"
+          ],
+          [
+            910209,
+            "LE"
+          ],
+          [
+            910210,
+            "LL"
+          ],
+          [
+            910211,
+            "EE"
+          ],
+          [
+            910212,
+            "EL"
+          ],
+          [
+            910213,
+            "EE"
+          ],
+          [
+            910214,
+            "EE"
+          ],
+          [
+            910215,
+            "LL"
+          ],
+          [
+            910216,
+            "EE"
+          ],
+          [
+            910216,
+            "LE"
+          ],
+          [
+            910216,
+            "LL"
+          ],
+          [
+            910218,
+            "LE"
+          ],
+          [
+            910219,
+            "LE"
+          ],
+          [
+            910220,
+            "EL"
+          ],
+          [
+            910220,
+            "LE"
+          ],
+          [
+            910221,
+            "LL"
+          ],
+          [
+            910222,
+            "EE"
+          ],
+          [
+            910223,
+            "EE"
+          ],
+          [
+            910223,
+            "EL"
+          ]
+        ],
+        "losses": []
+      },
+      "CA_V": {
+        "gain": 23,
+        "loss": 1,
+        "net": 22,
+        "gain_identities": [
+          910204,
+          910205,
+          910207,
+          910208,
+          910209,
+          910210,
+          910211,
+          910212,
+          910213,
+          910214,
+          910215,
+          910216,
+          910218,
+          910219,
+          910220,
+          910221,
+          910222,
+          910223
+        ],
+        "gains": [
+          [
+            910204,
+            "EL"
+          ],
+          [
+            910204,
+            "LL"
+          ],
+          [
+            910205,
+            "EL"
+          ],
+          [
+            910207,
+            "EE"
+          ],
+          [
+            910208,
+            "EE"
+          ],
+          [
+            910209,
+            "LE"
+          ],
+          [
+            910210,
+            "LL"
+          ],
+          [
+            910211,
+            "EE"
+          ],
+          [
+            910212,
+            "EL"
+          ],
+          [
+            910213,
+            "EE"
+          ],
+          [
+            910214,
+            "EE"
+          ],
+          [
+            910215,
+            "LL"
+          ],
+          [
+            910216,
+            "EE"
+          ],
+          [
+            910216,
+            "LE"
+          ],
+          [
+            910216,
+            "LL"
+          ],
+          [
+            910218,
+            "LE"
+          ],
+          [
+            910219,
+            "LE"
+          ],
+          [
+            910220,
+            "EL"
+          ],
+          [
+            910220,
+            "LE"
+          ],
+          [
+            910221,
+            "LL"
+          ],
+          [
+            910222,
+            "EE"
+          ],
+          [
+            910223,
+            "EE"
+          ],
+          [
+            910223,
+            "EL"
+          ]
+        ],
+        "losses": [
+          [
+            910220,
+            "EE"
+          ]
+        ]
+      },
+      "primary": {
+        "gain": 2,
+        "loss": 0,
+        "net": 2,
+        "gain_identities": [
+          910203,
+          910220
+        ],
+        "gains": [
+          [
+            910203,
+            "LE"
+          ],
+          [
+            910220,
+            "EE"
+          ]
+        ],
+        "losses": []
+      },
+      "by_contract": {
+        "EE": {
+          "HARMONIC_PREVIEW": 22,
+          "MATCHED_STATE_CV_PREVIEW": 14,
+          "MATCHED_STATE_CA_PREVIEW": 21
+        },
+        "EL": {
+          "HARMONIC_PREVIEW": 11,
+          "MATCHED_STATE_CV_PREVIEW": 6,
+          "MATCHED_STATE_CA_PREVIEW": 11
+        },
+        "LE": {
+          "HARMONIC_PREVIEW": 16,
+          "MATCHED_STATE_CV_PREVIEW": 10,
+          "MATCHED_STATE_CA_PREVIEW": 15
+        },
+        "LL": {
+          "HARMONIC_PREVIEW": 8,
+          "MATCHED_STATE_CV_PREVIEW": 3,
+          "MATCHED_STATE_CA_PREVIEW": 8
+        }
+      },
+      "methods_pattern_HVC": {
+        "111": 32,
+        "000": 39,
+        "100": 1,
+        "101": 23,
+        "110": 1
+      },
+      "local_union": 56,
+      "H_only": [
+        [
+          910203,
+          "LE"
+        ]
+      ],
+      "local_union_lost_by_H": []
+    },
+    "LOWER": {
+      "groups": 4,
+      "triplets": 16,
+      "strongest": "MATCHED_STATE_CV_PREVIEW",
+      "by_identity": [
+        {
+          "seed": 910301,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 0,
+            "MATCHED_STATE_CV_PREVIEW": 0,
+            "MATCHED_STATE_CA_PREVIEW": 0
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 11520,
+            "MATCHED_STATE_CV_PREVIEW": 11520,
+            "MATCHED_STATE_CA_PREVIEW": 11520
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.0
+        },
+        {
+          "seed": 910302,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 0,
+            "MATCHED_STATE_CV_PREVIEW": 1,
+            "MATCHED_STATE_CA_PREVIEW": 0
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 11520,
+            "MATCHED_STATE_CV_PREVIEW": 11313,
+            "MATCHED_STATE_CA_PREVIEW": 11520
+          },
+          "d_HC": 0.0,
+          "d_HV": -0.25
+        },
+        {
+          "seed": 910303,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 2,
+            "MATCHED_STATE_CV_PREVIEW": 4,
+            "MATCHED_STATE_CA_PREVIEW": 0
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 11441,
+            "MATCHED_STATE_CV_PREVIEW": 11167,
+            "MATCHED_STATE_CA_PREVIEW": 11520
+          },
+          "d_HC": 0.5,
+          "d_HV": -0.5
+        },
+        {
+          "seed": 910304,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 0,
+            "MATCHED_STATE_CV_PREVIEW": 3,
+            "MATCHED_STATE_CA_PREVIEW": 1
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 11520,
+            "MATCHED_STATE_CV_PREVIEW": 10956,
+            "MATCHED_STATE_CA_PREVIEW": 11413
+          },
+          "d_HC": -0.25,
+          "d_HV": -0.75
+        }
+      ],
+      "successes": {
+        "HARMONIC_PREVIEW": 2,
+        "MATCHED_STATE_CV_PREVIEW": 8,
+        "MATCHED_STATE_CA_PREVIEW": 1
+      },
+      "truncated_ticks": {
+        "HARMONIC_PREVIEW": 46001,
+        "MATCHED_STATE_CV_PREVIEW": 44956,
+        "MATCHED_STATE_CA_PREVIEW": 45973
+      },
+      "H_C": {
+        "gain": 2,
+        "loss": 1,
+        "net": 1,
+        "gain_identities": [
+          910303
+        ],
+        "gains": [
+          [
+            910303,
+            "LE"
+          ],
+          [
+            910303,
+            "LL"
+          ]
+        ],
+        "losses": [
+          [
+            910304,
+            "LE"
+          ]
+        ]
+      },
+      "H_V": {
+        "gain": 0,
+        "loss": 6,
+        "net": -6,
+        "gain_identities": [],
+        "gains": [],
+        "losses": [
+          [
+            910302,
+            "LE"
+          ],
+          [
+            910303,
+            "EE"
+          ],
+          [
+            910303,
+            "EL"
+          ],
+          [
+            910304,
+            "EE"
+          ],
+          [
+            910304,
+            "LE"
+          ],
+          [
+            910304,
+            "LL"
+          ]
+        ]
+      },
+      "CA_V": {
+        "gain": 0,
+        "loss": 7,
+        "net": -7,
+        "gain_identities": [],
+        "gains": [],
+        "losses": [
+          [
+            910302,
+            "LE"
+          ],
+          [
+            910303,
+            "EE"
+          ],
+          [
+            910303,
+            "EL"
+          ],
+          [
+            910303,
+            "LE"
+          ],
+          [
+            910303,
+            "LL"
+          ],
+          [
+            910304,
+            "EE"
+          ],
+          [
+            910304,
+            "LL"
+          ]
+        ]
+      },
+      "primary": {
+        "gain": 0,
+        "loss": 6,
+        "net": -6,
+        "gain_identities": [],
+        "gains": [],
+        "losses": [
+          [
+            910302,
+            "LE"
+          ],
+          [
+            910303,
+            "EE"
+          ],
+          [
+            910303,
+            "EL"
+          ],
+          [
+            910304,
+            "EE"
+          ],
+          [
+            910304,
+            "LE"
+          ],
+          [
+            910304,
+            "LL"
+          ]
+        ]
+      },
+      "by_contract": {
+        "EE": {
+          "HARMONIC_PREVIEW": 0,
+          "MATCHED_STATE_CV_PREVIEW": 2,
+          "MATCHED_STATE_CA_PREVIEW": 0
+        },
+        "EL": {
+          "HARMONIC_PREVIEW": 0,
+          "MATCHED_STATE_CV_PREVIEW": 1,
+          "MATCHED_STATE_CA_PREVIEW": 0
+        },
+        "LE": {
+          "HARMONIC_PREVIEW": 1,
+          "MATCHED_STATE_CV_PREVIEW": 3,
+          "MATCHED_STATE_CA_PREVIEW": 1
+        },
+        "LL": {
+          "HARMONIC_PREVIEW": 1,
+          "MATCHED_STATE_CV_PREVIEW": 2,
+          "MATCHED_STATE_CA_PREVIEW": 0
+        }
+      },
+      "methods_pattern_HVC": {
+        "000": 8,
+        "010": 5,
+        "110": 2,
+        "011": 1
+      },
+      "local_union": 8,
+      "H_only": [],
+      "local_union_lost_by_H": [
+        [
+          910302,
+          "LE"
+        ],
+        [
+          910303,
+          "EE"
+        ],
+        [
+          910303,
+          "EL"
+        ],
+        [
+          910304,
+          "EE"
+        ],
+        [
+          910304,
+          "LE"
+        ],
+        [
+          910304,
+          "LL"
+        ]
+      ]
+    },
+    "HIGHER": {
+      "groups": 4,
+      "triplets": 16,
+      "strongest": "MATCHED_STATE_CA_PREVIEW",
+      "by_identity": [
+        {
+          "seed": 910311,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 0,
+            "MATCHED_STATE_CV_PREVIEW": 0,
+            "MATCHED_STATE_CA_PREVIEW": 0
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 11520,
+            "MATCHED_STATE_CV_PREVIEW": 11520,
+            "MATCHED_STATE_CA_PREVIEW": 11520
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.0
+        },
+        {
+          "seed": 910312,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 0,
+            "MATCHED_STATE_CV_PREVIEW": 0,
+            "MATCHED_STATE_CA_PREVIEW": 0
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 11520,
+            "MATCHED_STATE_CV_PREVIEW": 11520,
+            "MATCHED_STATE_CA_PREVIEW": 11520
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.0
+        },
+        {
+          "seed": 910313,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 1,
+            "MATCHED_STATE_CV_PREVIEW": 0,
+            "MATCHED_STATE_CA_PREVIEW": 1
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 11472,
+            "MATCHED_STATE_CV_PREVIEW": 11520,
+            "MATCHED_STATE_CA_PREVIEW": 11510
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.25
+        },
+        {
+          "seed": 910314,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 0,
+            "MATCHED_STATE_CV_PREVIEW": 0,
+            "MATCHED_STATE_CA_PREVIEW": 0
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 11520,
+            "MATCHED_STATE_CV_PREVIEW": 11520,
+            "MATCHED_STATE_CA_PREVIEW": 11520
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.0
+        }
+      ],
+      "successes": {
+        "HARMONIC_PREVIEW": 1,
+        "MATCHED_STATE_CV_PREVIEW": 0,
+        "MATCHED_STATE_CA_PREVIEW": 1
+      },
+      "truncated_ticks": {
+        "HARMONIC_PREVIEW": 46032,
+        "MATCHED_STATE_CV_PREVIEW": 46080,
+        "MATCHED_STATE_CA_PREVIEW": 46070
+      },
+      "H_C": {
+        "gain": 1,
+        "loss": 1,
+        "net": 0,
+        "gain_identities": [
+          910313
+        ],
+        "gains": [
+          [
+            910313,
+            "EL"
+          ]
+        ],
+        "losses": [
+          [
+            910313,
+            "LE"
+          ]
+        ]
+      },
+      "H_V": {
+        "gain": 1,
+        "loss": 0,
+        "net": 1,
+        "gain_identities": [
+          910313
+        ],
+        "gains": [
+          [
+            910313,
+            "EL"
+          ]
+        ],
+        "losses": []
+      },
+      "CA_V": {
+        "gain": 1,
+        "loss": 0,
+        "net": 1,
+        "gain_identities": [
+          910313
+        ],
+        "gains": [
+          [
+            910313,
+            "LE"
+          ]
+        ],
+        "losses": []
+      },
+      "primary": {
+        "gain": 1,
+        "loss": 1,
+        "net": 0,
+        "gain_identities": [
+          910313
+        ],
+        "gains": [
+          [
+            910313,
+            "EL"
+          ]
+        ],
+        "losses": [
+          [
+            910313,
+            "LE"
+          ]
+        ]
+      },
+      "by_contract": {
+        "EE": {
+          "HARMONIC_PREVIEW": 0,
+          "MATCHED_STATE_CV_PREVIEW": 0,
+          "MATCHED_STATE_CA_PREVIEW": 0
+        },
+        "EL": {
+          "HARMONIC_PREVIEW": 1,
+          "MATCHED_STATE_CV_PREVIEW": 0,
+          "MATCHED_STATE_CA_PREVIEW": 0
+        },
+        "LE": {
+          "HARMONIC_PREVIEW": 0,
+          "MATCHED_STATE_CV_PREVIEW": 0,
+          "MATCHED_STATE_CA_PREVIEW": 1
+        },
+        "LL": {
+          "HARMONIC_PREVIEW": 0,
+          "MATCHED_STATE_CV_PREVIEW": 0,
+          "MATCHED_STATE_CA_PREVIEW": 0
+        }
+      },
+      "methods_pattern_HVC": {
+        "000": 14,
+        "100": 1,
+        "001": 1
+      },
+      "local_union": 1,
+      "H_only": [
+        [
+          910313,
+          "EL"
+        ]
+      ],
+      "local_union_lost_by_H": [
+        [
+          910313,
+          "LE"
+        ]
+      ]
+    },
+    "CONSTANT": {
+      "groups": 8,
+      "triplets": 32,
+      "strongest": "MATCHED_STATE_CA_PREVIEW",
+      "by_identity": [
+        {
+          "seed": 910101,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 4,
+            "MATCHED_STATE_CV_PREVIEW": 4,
+            "MATCHED_STATE_CA_PREVIEW": 4
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 10758,
+            "MATCHED_STATE_CV_PREVIEW": 10760,
+            "MATCHED_STATE_CA_PREVIEW": 10757
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.0
+        },
+        {
+          "seed": 910102,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 4,
+            "MATCHED_STATE_CV_PREVIEW": 4,
+            "MATCHED_STATE_CA_PREVIEW": 4
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 10242,
+            "MATCHED_STATE_CV_PREVIEW": 10240,
+            "MATCHED_STATE_CA_PREVIEW": 10240
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.0
+        },
+        {
+          "seed": 910103,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 4,
+            "MATCHED_STATE_CV_PREVIEW": 4,
+            "MATCHED_STATE_CA_PREVIEW": 4
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 9393,
+            "MATCHED_STATE_CV_PREVIEW": 9393,
+            "MATCHED_STATE_CA_PREVIEW": 9395
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.0
+        },
+        {
+          "seed": 910104,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 4,
+            "MATCHED_STATE_CV_PREVIEW": 4,
+            "MATCHED_STATE_CA_PREVIEW": 4
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 10416,
+            "MATCHED_STATE_CV_PREVIEW": 10419,
+            "MATCHED_STATE_CA_PREVIEW": 10419
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.0
+        },
+        {
+          "seed": 910105,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 4,
+            "MATCHED_STATE_CV_PREVIEW": 4,
+            "MATCHED_STATE_CA_PREVIEW": 4
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 10578,
+            "MATCHED_STATE_CV_PREVIEW": 10578,
+            "MATCHED_STATE_CA_PREVIEW": 10579
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.0
+        },
+        {
+          "seed": 910106,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 4,
+            "MATCHED_STATE_CV_PREVIEW": 4,
+            "MATCHED_STATE_CA_PREVIEW": 4
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 9355,
+            "MATCHED_STATE_CV_PREVIEW": 9355,
+            "MATCHED_STATE_CA_PREVIEW": 9354
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.0
+        },
+        {
+          "seed": 910107,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 4,
+            "MATCHED_STATE_CV_PREVIEW": 4,
+            "MATCHED_STATE_CA_PREVIEW": 4
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 10198,
+            "MATCHED_STATE_CV_PREVIEW": 10198,
+            "MATCHED_STATE_CA_PREVIEW": 10196
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.0
+        },
+        {
+          "seed": 910108,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 4,
+            "MATCHED_STATE_CV_PREVIEW": 4,
+            "MATCHED_STATE_CA_PREVIEW": 4
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 10181,
+            "MATCHED_STATE_CV_PREVIEW": 10181,
+            "MATCHED_STATE_CA_PREVIEW": 10182
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.0
+        }
+      ],
+      "successes": {
+        "HARMONIC_PREVIEW": 32,
+        "MATCHED_STATE_CV_PREVIEW": 32,
+        "MATCHED_STATE_CA_PREVIEW": 32
+      },
+      "truncated_ticks": {
+        "HARMONIC_PREVIEW": 81121,
+        "MATCHED_STATE_CV_PREVIEW": 81124,
+        "MATCHED_STATE_CA_PREVIEW": 81122
+      },
+      "H_C": {
+        "gain": 0,
+        "loss": 0,
+        "net": 0,
+        "gain_identities": [],
+        "gains": [],
+        "losses": []
+      },
+      "H_V": {
+        "gain": 0,
+        "loss": 0,
+        "net": 0,
+        "gain_identities": [],
+        "gains": [],
+        "losses": []
+      },
+      "CA_V": {
+        "gain": 0,
+        "loss": 0,
+        "net": 0,
+        "gain_identities": [],
+        "gains": [],
+        "losses": []
+      },
+      "primary": {
+        "gain": 0,
+        "loss": 0,
+        "net": 0,
+        "gain_identities": [],
+        "gains": [],
+        "losses": []
+      },
+      "by_contract": {
+        "EE": {
+          "HARMONIC_PREVIEW": 8,
+          "MATCHED_STATE_CV_PREVIEW": 8,
+          "MATCHED_STATE_CA_PREVIEW": 8
+        },
+        "EL": {
+          "HARMONIC_PREVIEW": 8,
+          "MATCHED_STATE_CV_PREVIEW": 8,
+          "MATCHED_STATE_CA_PREVIEW": 8
+        },
+        "LE": {
+          "HARMONIC_PREVIEW": 8,
+          "MATCHED_STATE_CV_PREVIEW": 8,
+          "MATCHED_STATE_CA_PREVIEW": 8
+        },
+        "LL": {
+          "HARMONIC_PREVIEW": 8,
+          "MATCHED_STATE_CV_PREVIEW": 8,
+          "MATCHED_STATE_CA_PREVIEW": 8
+        }
+      },
+      "methods_pattern_HVC": {
+        "111": 32
+      },
+      "local_union": 32,
+      "H_only": [],
+      "local_union_lost_by_H": []
+    },
+    "MISMATCH": {
+      "groups": 8,
+      "triplets": 32,
+      "strongest": "MATCHED_STATE_CV_PREVIEW",
+      "by_identity": [
+        {
+          "seed": 910301,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 0,
+            "MATCHED_STATE_CV_PREVIEW": 0,
+            "MATCHED_STATE_CA_PREVIEW": 0
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 11520,
+            "MATCHED_STATE_CV_PREVIEW": 11520,
+            "MATCHED_STATE_CA_PREVIEW": 11520
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.0
+        },
+        {
+          "seed": 910311,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 0,
+            "MATCHED_STATE_CV_PREVIEW": 0,
+            "MATCHED_STATE_CA_PREVIEW": 0
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 11520,
+            "MATCHED_STATE_CV_PREVIEW": 11520,
+            "MATCHED_STATE_CA_PREVIEW": 11520
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.0
+        },
+        {
+          "seed": 910302,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 0,
+            "MATCHED_STATE_CV_PREVIEW": 1,
+            "MATCHED_STATE_CA_PREVIEW": 0
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 11520,
+            "MATCHED_STATE_CV_PREVIEW": 11313,
+            "MATCHED_STATE_CA_PREVIEW": 11520
+          },
+          "d_HC": 0.0,
+          "d_HV": -0.25
+        },
+        {
+          "seed": 910312,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 0,
+            "MATCHED_STATE_CV_PREVIEW": 0,
+            "MATCHED_STATE_CA_PREVIEW": 0
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 11520,
+            "MATCHED_STATE_CV_PREVIEW": 11520,
+            "MATCHED_STATE_CA_PREVIEW": 11520
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.0
+        },
+        {
+          "seed": 910303,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 2,
+            "MATCHED_STATE_CV_PREVIEW": 4,
+            "MATCHED_STATE_CA_PREVIEW": 0
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 11441,
+            "MATCHED_STATE_CV_PREVIEW": 11167,
+            "MATCHED_STATE_CA_PREVIEW": 11520
+          },
+          "d_HC": 0.5,
+          "d_HV": -0.5
+        },
+        {
+          "seed": 910313,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 1,
+            "MATCHED_STATE_CV_PREVIEW": 0,
+            "MATCHED_STATE_CA_PREVIEW": 1
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 11472,
+            "MATCHED_STATE_CV_PREVIEW": 11520,
+            "MATCHED_STATE_CA_PREVIEW": 11510
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.25
+        },
+        {
+          "seed": 910304,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 0,
+            "MATCHED_STATE_CV_PREVIEW": 3,
+            "MATCHED_STATE_CA_PREVIEW": 1
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 11520,
+            "MATCHED_STATE_CV_PREVIEW": 10956,
+            "MATCHED_STATE_CA_PREVIEW": 11413
+          },
+          "d_HC": -0.25,
+          "d_HV": -0.75
+        },
+        {
+          "seed": 910314,
+          "contracts": 4,
+          "successes": {
+            "HARMONIC_PREVIEW": 0,
+            "MATCHED_STATE_CV_PREVIEW": 0,
+            "MATCHED_STATE_CA_PREVIEW": 0
+          },
+          "truncated_ticks": {
+            "HARMONIC_PREVIEW": 11520,
+            "MATCHED_STATE_CV_PREVIEW": 11520,
+            "MATCHED_STATE_CA_PREVIEW": 11520
+          },
+          "d_HC": 0.0,
+          "d_HV": 0.0
+        }
+      ],
+      "successes": {
+        "HARMONIC_PREVIEW": 3,
+        "MATCHED_STATE_CV_PREVIEW": 8,
+        "MATCHED_STATE_CA_PREVIEW": 2
+      },
+      "truncated_ticks": {
+        "HARMONIC_PREVIEW": 92033,
+        "MATCHED_STATE_CV_PREVIEW": 91036,
+        "MATCHED_STATE_CA_PREVIEW": 92043
+      },
+      "H_C": {
+        "gain": 3,
+        "loss": 2,
+        "net": 1,
+        "gain_identities": [
+          910303,
+          910313
+        ],
+        "gains": [
+          [
+            910303,
+            "LE"
+          ],
+          [
+            910303,
+            "LL"
+          ],
+          [
+            910313,
+            "EL"
+          ]
+        ],
+        "losses": [
+          [
+            910313,
+            "LE"
+          ],
+          [
+            910304,
+            "LE"
+          ]
+        ]
+      },
+      "H_V": {
+        "gain": 1,
+        "loss": 6,
+        "net": -5,
+        "gain_identities": [
+          910313
+        ],
+        "gains": [
+          [
+            910313,
+            "EL"
+          ]
+        ],
+        "losses": [
+          [
+            910302,
+            "LE"
+          ],
+          [
+            910303,
+            "EE"
+          ],
+          [
+            910303,
+            "EL"
+          ],
+          [
+            910304,
+            "EE"
+          ],
+          [
+            910304,
+            "LE"
+          ],
+          [
+            910304,
+            "LL"
+          ]
+        ]
+      },
+      "CA_V": {
+        "gain": 1,
+        "loss": 7,
+        "net": -6,
+        "gain_identities": [
+          910313
+        ],
+        "gains": [
+          [
+            910313,
+            "LE"
+          ]
+        ],
+        "losses": [
+          [
+            910302,
+            "LE"
+          ],
+          [
+            910303,
+            "EE"
+          ],
+          [
+            910303,
+            "EL"
+          ],
+          [
+            910303,
+            "LE"
+          ],
+          [
+            910303,
+            "LL"
+          ],
+          [
+            910304,
+            "EE"
+          ],
+          [
+            910304,
+            "LL"
+          ]
+        ]
+      },
+      "primary": {
+        "gain": 1,
+        "loss": 6,
+        "net": -5,
+        "gain_identities": [
+          910313
+        ],
+        "gains": [
+          [
+            910313,
+            "EL"
+          ]
+        ],
+        "losses": [
+          [
+            910302,
+            "LE"
+          ],
+          [
+            910303,
+            "EE"
+          ],
+          [
+            910303,
+            "EL"
+          ],
+          [
+            910304,
+            "EE"
+          ],
+          [
+            910304,
+            "LE"
+          ],
+          [
+            910304,
+            "LL"
+          ]
+        ]
+      },
+      "by_contract": {
+        "EE": {
+          "HARMONIC_PREVIEW": 0,
+          "MATCHED_STATE_CV_PREVIEW": 2,
+          "MATCHED_STATE_CA_PREVIEW": 0
+        },
+        "EL": {
+          "HARMONIC_PREVIEW": 1,
+          "MATCHED_STATE_CV_PREVIEW": 1,
+          "MATCHED_STATE_CA_PREVIEW": 0
+        },
+        "LE": {
+          "HARMONIC_PREVIEW": 1,
+          "MATCHED_STATE_CV_PREVIEW": 3,
+          "MATCHED_STATE_CA_PREVIEW": 2
+        },
+        "LL": {
+          "HARMONIC_PREVIEW": 1,
+          "MATCHED_STATE_CV_PREVIEW": 2,
+          "MATCHED_STATE_CA_PREVIEW": 0
+        }
+      },
+      "methods_pattern_HVC": {
+        "000": 22,
+        "010": 5,
+        "110": 2,
+        "100": 1,
+        "001": 1,
+        "011": 1
+      },
+      "local_union": 9,
+      "H_only": [
+        [
+          910313,
+          "EL"
+        ]
+      ],
+      "local_union_lost_by_H": [
+        [
+          910302,
+          "LE"
+        ],
+        [
+          910303,
+          "EE"
+        ],
+        [
+          910303,
+          "EL"
+        ],
+        [
+          910313,
+          "LE"
+        ],
+        [
+          910304,
+          "EE"
+        ],
+        [
+          910304,
+          "LE"
+        ],
+        [
+          910304,
+          "LL"
+        ]
+      ]
+    }
+  },
+  "nominal_inference": {
+    "seed": 91010209,
+    "replicates": 20000,
+    "reference_CA_count": 20000,
+    "effect_pp": {
+      "H_CA": 2.083333333333333,
+      "H_CV": 25.0,
+      "Delta_min": 2.083333333333333
+    },
+    "intervals_95_pp": {
+      "H_CA": [
+        0.0,
+        5.208333333333334
+      ],
+      "H_CV": [
+        17.708333333333336,
+        32.29166666666667
+      ],
+      "Delta_min": [
+        0.0,
+        5.208333333333334
+      ]
+    },
+    "simultaneous_approx_lower_pp": {
+      "H_CA": 0.0,
+      "H_CV": 17.708333333333336
+    },
+    "exact_sign_tests": {
+      "H_CA": {
+        "positive": 2,
+        "negative": 0,
+        "zero": 22,
+        "one_sided_p": 0.25
+      },
+      "H_CV": {
+        "positive": 19,
+        "negative": 0,
+        "zero": 5,
+        "one_sided_p": 1.9073486328125e-06
+      }
+    }
+  },
+  "CV_CA_nominal_prediction": {
+    "triplets": 96,
+    "identities": 24,
+    "well_supported": 96,
+    "well_identities": 24,
+    "reference": "MATCHED_STATE_CA_PREVIEW",
+    "contrasts": {
+      "all_common": {
+        "identity": {
+          "910201": {
+            "HARMONIC_PREVIEW": 0.00779462832500628,
+            "MATCHED_STATE_CV_PREVIEW": 0.4257238013374494,
+            "MATCHED_STATE_CA_PREVIEW": 0.3582914039454541
+          },
+          "910202": {
+            "HARMONIC_PREVIEW": 0.017411024407951593,
+            "MATCHED_STATE_CV_PREVIEW": 1.2415619348130975,
+            "MATCHED_STATE_CA_PREVIEW": 0.20805870020253503
+          },
+          "910203": {
+            "HARMONIC_PREVIEW": 0.009507805066267885,
+            "MATCHED_STATE_CV_PREVIEW": 1.182815731472513,
+            "MATCHED_STATE_CA_PREVIEW": 0.13118355123690495
+          },
+          "910204": {
+            "HARMONIC_PREVIEW": 0.011157803027590115,
+            "MATCHED_STATE_CV_PREVIEW": 0.5928003221507208,
+            "MATCHED_STATE_CA_PREVIEW": 0.3174180989946343
+          },
+          "910205": {
+            "HARMONIC_PREVIEW": 0.012738328923762518,
+            "MATCHED_STATE_CV_PREVIEW": 0.4798092098668197,
+            "MATCHED_STATE_CA_PREVIEW": 0.3905483290642934
+          },
+          "910206": {
+            "HARMONIC_PREVIEW": 0.00992781468533518,
+            "MATCHED_STATE_CV_PREVIEW": 0.47463717473372513,
+            "MATCHED_STATE_CA_PREVIEW": 0.4225411971668668
+          },
+          "910207": {
+            "HARMONIC_PREVIEW": 0.00594600007237534,
+            "MATCHED_STATE_CV_PREVIEW": 0.4485655096207175,
+            "MATCHED_STATE_CA_PREVIEW": 0.4291818643061529
+          },
+          "910208": {
+            "HARMONIC_PREVIEW": 0.008030531990872614,
+            "MATCHED_STATE_CV_PREVIEW": 0.4103768976720219,
+            "MATCHED_STATE_CA_PREVIEW": 0.4544933561686291
+          },
+          "910209": {
+            "HARMONIC_PREVIEW": 0.008537855692524798,
+            "MATCHED_STATE_CV_PREVIEW": 0.6431594236067647,
+            "MATCHED_STATE_CA_PREVIEW": 0.41146006373257704
+          },
+          "910210": {
+            "HARMONIC_PREVIEW": 0.008459881444948622,
+            "MATCHED_STATE_CV_PREVIEW": 0.38506792795140565,
+            "MATCHED_STATE_CA_PREVIEW": 0.3622366713380706
+          },
+          "910211": {
+            "HARMONIC_PREVIEW": 0.009964128658165695,
+            "MATCHED_STATE_CV_PREVIEW": 0.9918200137052092,
+            "MATCHED_STATE_CA_PREVIEW": 0.17617472780474308
+          },
+          "910212": {
+            "HARMONIC_PREVIEW": 0.0065543316642556635,
+            "MATCHED_STATE_CV_PREVIEW": 0.46483077215971214,
+            "MATCHED_STATE_CA_PREVIEW": 0.41429151174027185
+          },
+          "910213": {
+            "HARMONIC_PREVIEW": 0.006304289630069924,
+            "MATCHED_STATE_CV_PREVIEW": 0.9091045775000469,
+            "MATCHED_STATE_CA_PREVIEW": 0.3105684053035289
+          },
+          "910214": {
+            "HARMONIC_PREVIEW": 0.009755161738929641,
+            "MATCHED_STATE_CV_PREVIEW": 0.4744636203780524,
+            "MATCHED_STATE_CA_PREVIEW": 0.36267315130100514
+          },
+          "910215": {
+            "HARMONIC_PREVIEW": 0.007407279297180639,
+            "MATCHED_STATE_CV_PREVIEW": 0.9075780325837348,
+            "MATCHED_STATE_CA_PREVIEW": 0.1775559681264031
+          },
+          "910216": {
+            "HARMONIC_PREVIEW": 0.007227935121818924,
+            "MATCHED_STATE_CV_PREVIEW": 1.1328321602780913,
+            "MATCHED_STATE_CA_PREVIEW": 0.14842957868960113
+          },
+          "910217": {
+            "HARMONIC_PREVIEW": 0.009461279058587136,
+            "MATCHED_STATE_CV_PREVIEW": 1.1333870646727597,
+            "MATCHED_STATE_CA_PREVIEW": 0.14707280842613538
+          },
+          "910218": {
+            "HARMONIC_PREVIEW": 0.0074309503881836705,
+            "MATCHED_STATE_CV_PREVIEW": 0.8077689406903469,
+            "MATCHED_STATE_CA_PREVIEW": 0.24566481538577867
+          },
+          "910219": {
+            "HARMONIC_PREVIEW": 0.008998860542687124,
+            "MATCHED_STATE_CV_PREVIEW": 0.4083603376884591,
+            "MATCHED_STATE_CA_PREVIEW": 0.43878897736734707
+          },
+          "910220": {
+            "HARMONIC_PREVIEW": 0.012234458650087278,
+            "MATCHED_STATE_CV_PREVIEW": 0.5468674732759634,
+            "MATCHED_STATE_CA_PREVIEW": 0.3613827492731993
+          },
+          "910221": {
+            "HARMONIC_PREVIEW": 0.015367461323915928,
+            "MATCHED_STATE_CV_PREVIEW": 0.5579735667783092,
+            "MATCHED_STATE_CA_PREVIEW": 0.35484696117621983
+          },
+          "910222": {
+            "HARMONIC_PREVIEW": 0.010155822600920761,
+            "MATCHED_STATE_CV_PREVIEW": 1.362702077347962,
+            "MATCHED_STATE_CA_PREVIEW": 0.12058667615443303
+          },
+          "910223": {
+            "HARMONIC_PREVIEW": 0.01310665438775289,
+            "MATCHED_STATE_CV_PREVIEW": 0.9719554093688035,
+            "MATCHED_STATE_CA_PREVIEW": 0.3593455472164353
+          },
+          "910224": {
+            "HARMONIC_PREVIEW": 0.008970789496367343,
+            "MATCHED_STATE_CV_PREVIEW": 1.0554904850439608,
+            "MATCHED_STATE_CA_PREVIEW": 0.34144963327143996
+          }
+        },
+        "equal_identity_average": {
+          "HARMONIC_PREVIEW": 0.009685461508148231,
+          "MATCHED_STATE_CV_PREVIEW": 0.750402186029027,
+          "MATCHED_STATE_CA_PREVIEW": 0.31017686447469417
+        },
+        "relative_loss_reduction": 0.968774390944498,
+        "improved_identities": 24
+      },
+      "well_supported": {
+        "identity": {
+          "910201": {
+            "HARMONIC_PREVIEW": 0.00779462832500628,
+            "MATCHED_STATE_CV_PREVIEW": 0.4257238013374494,
+            "MATCHED_STATE_CA_PREVIEW": 0.3582914039454541
+          },
+          "910202": {
+            "HARMONIC_PREVIEW": 0.017411024407951593,
+            "MATCHED_STATE_CV_PREVIEW": 1.2415619348130975,
+            "MATCHED_STATE_CA_PREVIEW": 0.20805870020253503
+          },
+          "910203": {
+            "HARMONIC_PREVIEW": 0.009507805066267885,
+            "MATCHED_STATE_CV_PREVIEW": 1.182815731472513,
+            "MATCHED_STATE_CA_PREVIEW": 0.13118355123690495
+          },
+          "910204": {
+            "HARMONIC_PREVIEW": 0.011157803027590115,
+            "MATCHED_STATE_CV_PREVIEW": 0.5928003221507208,
+            "MATCHED_STATE_CA_PREVIEW": 0.3174180989946343
+          },
+          "910205": {
+            "HARMONIC_PREVIEW": 0.012738328923762518,
+            "MATCHED_STATE_CV_PREVIEW": 0.4798092098668197,
+            "MATCHED_STATE_CA_PREVIEW": 0.3905483290642934
+          },
+          "910206": {
+            "HARMONIC_PREVIEW": 0.00992781468533518,
+            "MATCHED_STATE_CV_PREVIEW": 0.47463717473372513,
+            "MATCHED_STATE_CA_PREVIEW": 0.4225411971668668
+          },
+          "910207": {
+            "HARMONIC_PREVIEW": 0.00594600007237534,
+            "MATCHED_STATE_CV_PREVIEW": 0.4485655096207175,
+            "MATCHED_STATE_CA_PREVIEW": 0.4291818643061529
+          },
+          "910208": {
+            "HARMONIC_PREVIEW": 0.008030531990872614,
+            "MATCHED_STATE_CV_PREVIEW": 0.4103768976720219,
+            "MATCHED_STATE_CA_PREVIEW": 0.4544933561686291
+          },
+          "910209": {
+            "HARMONIC_PREVIEW": 0.008537855692524798,
+            "MATCHED_STATE_CV_PREVIEW": 0.6431594236067647,
+            "MATCHED_STATE_CA_PREVIEW": 0.41146006373257704
+          },
+          "910210": {
+            "HARMONIC_PREVIEW": 0.008459881444948622,
+            "MATCHED_STATE_CV_PREVIEW": 0.38506792795140565,
+            "MATCHED_STATE_CA_PREVIEW": 0.3622366713380706
+          },
+          "910211": {
+            "HARMONIC_PREVIEW": 0.009964128658165695,
+            "MATCHED_STATE_CV_PREVIEW": 0.9918200137052092,
+            "MATCHED_STATE_CA_PREVIEW": 0.17617472780474308
+          },
+          "910212": {
+            "HARMONIC_PREVIEW": 0.0065543316642556635,
+            "MATCHED_STATE_CV_PREVIEW": 0.46483077215971214,
+            "MATCHED_STATE_CA_PREVIEW": 0.41429151174027185
+          },
+          "910213": {
+            "HARMONIC_PREVIEW": 0.006304289630069924,
+            "MATCHED_STATE_CV_PREVIEW": 0.9091045775000469,
+            "MATCHED_STATE_CA_PREVIEW": 0.3105684053035289
+          },
+          "910214": {
+            "HARMONIC_PREVIEW": 0.009755161738929641,
+            "MATCHED_STATE_CV_PREVIEW": 0.4744636203780524,
+            "MATCHED_STATE_CA_PREVIEW": 0.36267315130100514
+          },
+          "910215": {
+            "HARMONIC_PREVIEW": 0.007407279297180639,
+            "MATCHED_STATE_CV_PREVIEW": 0.9075780325837348,
+            "MATCHED_STATE_CA_PREVIEW": 0.1775559681264031
+          },
+          "910216": {
+            "HARMONIC_PREVIEW": 0.007227935121818924,
+            "MATCHED_STATE_CV_PREVIEW": 1.1328321602780913,
+            "MATCHED_STATE_CA_PREVIEW": 0.14842957868960113
+          },
+          "910217": {
+            "HARMONIC_PREVIEW": 0.009461279058587136,
+            "MATCHED_STATE_CV_PREVIEW": 1.1333870646727597,
+            "MATCHED_STATE_CA_PREVIEW": 0.14707280842613538
+          },
+          "910218": {
+            "HARMONIC_PREVIEW": 0.0074309503881836705,
+            "MATCHED_STATE_CV_PREVIEW": 0.8077689406903469,
+            "MATCHED_STATE_CA_PREVIEW": 0.24566481538577867
+          },
+          "910219": {
+            "HARMONIC_PREVIEW": 0.008998860542687124,
+            "MATCHED_STATE_CV_PREVIEW": 0.4083603376884591,
+            "MATCHED_STATE_CA_PREVIEW": 0.43878897736734707
+          },
+          "910220": {
+            "HARMONIC_PREVIEW": 0.012234458650087278,
+            "MATCHED_STATE_CV_PREVIEW": 0.5468674732759634,
+            "MATCHED_STATE_CA_PREVIEW": 0.3613827492731993
+          },
+          "910221": {
+            "HARMONIC_PREVIEW": 0.015367461323915928,
+            "MATCHED_STATE_CV_PREVIEW": 0.5579735667783092,
+            "MATCHED_STATE_CA_PREVIEW": 0.35484696117621983
+          },
+          "910222": {
+            "HARMONIC_PREVIEW": 0.010155822600920761,
+            "MATCHED_STATE_CV_PREVIEW": 1.362702077347962,
+            "MATCHED_STATE_CA_PREVIEW": 0.12058667615443303
+          },
+          "910223": {
+            "HARMONIC_PREVIEW": 0.01310665438775289,
+            "MATCHED_STATE_CV_PREVIEW": 0.9719554093688035,
+            "MATCHED_STATE_CA_PREVIEW": 0.3593455472164353
+          },
+          "910224": {
+            "HARMONIC_PREVIEW": 0.008970789496367343,
+            "MATCHED_STATE_CV_PREVIEW": 1.0554904850439608,
+            "MATCHED_STATE_CA_PREVIEW": 0.34144963327143996
+          }
+        },
+        "equal_identity_average": {
+          "HARMONIC_PREVIEW": 0.009685461508148231,
+          "MATCHED_STATE_CV_PREVIEW": 0.750402186029027,
+          "MATCHED_STATE_CA_PREVIEW": 0.31017686447469417
+        },
+        "relative_loss_reduction": 0.968774390944498,
+        "improved_identities": 24
+      }
+    },
+    "normal": {
+      "HARMONIC_PREVIEW": {
+        "attempted": 3769,
+        "normal": 3769,
+        "ratio": 1.0
+      },
+      "MATCHED_STATE_CV_PREVIEW": {
+        "attempted": 4199,
+        "normal": 4199,
+        "ratio": 1.0
+      },
+      "MATCHED_STATE_CA_PREVIEW": {
+        "attempted": 3795,
+        "normal": 3795,
+        "ratio": 1.0
+      }
+    },
+    "common_endpoints": {
+      "20": 864,
+      "180": 864,
+      "240": 864
+    },
+    "passed": true
+  },
+  "mechanism_witnesses": {
+    "reference": "MATCHED_STATE_CA_PREVIEW",
+    "strict": [
+      [
+        910203,
+        "LE"
+      ],
+      [
+        910220,
+        "EE"
+      ]
+    ],
+    "H_only": [
+      [
+        910203,
+        "LE"
+      ]
+    ],
+    "strict_deadline_H_only": [
+      [
+        910203,
+        "LE"
+      ]
+    ],
+    "strict_identities": [
+      910203,
+      910220
+    ],
+    "H_only_identities": [
+      910203
+    ],
+    "strict_deadline_H_only_identities": [
+      910203
+    ]
+  },
+  "mismatch": {
+    "reference": "MATCHED_STATE_CV_PREVIEW",
+    "combined": {
+      "gain": 1,
+      "loss": 6,
+      "net": -5,
+      "gain_identities": [
+        910313
+      ],
+      "gains": [
+        [
+          910313,
+          "EL"
+        ]
+      ],
+      "losses": [
+        [
+          910302,
+          "LE"
+        ],
+        [
+          910303,
+          "EE"
+        ],
+        [
+          910303,
+          "EL"
+        ],
+        [
+          910304,
+          "EE"
+        ],
+        [
+          910304,
+          "LE"
+        ],
+        [
+          910304,
+          "LL"
+        ]
+      ]
+    },
+    "directions": {
+      "LOWER": {
+        "gain": 0,
+        "loss": 6,
+        "net": -6,
+        "gain_identities": [],
+        "gains": [],
+        "losses": [
+          [
+            910302,
+            "LE"
+          ],
+          [
+            910303,
+            "EE"
+          ],
+          [
+            910303,
+            "EL"
+          ],
+          [
+            910304,
+            "EE"
+          ],
+          [
+            910304,
+            "LE"
+          ],
+          [
+            910304,
+            "LL"
+          ]
+        ]
+      },
+      "HIGHER": {
+        "gain": 1,
+        "loss": 0,
+        "net": 1,
+        "gain_identities": [
+          910313
+        ],
+        "gains": [
+          [
+            910313,
+            "EL"
+          ]
+        ],
+        "losses": []
+      }
+    }
+  },
+  "new_H_severe_events": [],
+  "counts": {
+    "operations": {
+      "episodes": 480,
+      "mpc_episodes": 480,
+      "measurement": 138240,
+      "outer": 63595,
+      "solves": 63595,
+      "bottom_start": 63595,
+      "bottom_iter": 470303,
+      "bottom_returns": 63595,
+      "inner": 254304,
+      "phys": 1382400
+    },
+    "online_SVD_fits": 23308,
+    "independent_QR_fits": 23308
+  },
+  "wrapped_execution_job_sha256": "8e323a303b1218c3aa7b378f4abc050202696993e771b92c7ac8f1ccf9c7da8a",
+  "hard_utc": "2026-11-28T18:06:30.513000+00:00",
+  "old_sealed_assets": "PRESERVED_UNACCESSED",
+  "model_training": 0,
+  "historical_physics_replays": 0
+}

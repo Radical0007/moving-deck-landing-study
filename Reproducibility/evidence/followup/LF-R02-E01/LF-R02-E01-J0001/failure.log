@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "D:\项目\UAV-Compute-Aware-Planning\Landing-Research-Followup-20261130\LF-R02-E01\native_factor.py", line 239, in execute
+    result=examine(cases,lookup,block[0]["base"],block[0]["contract"])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\项目\UAV-Compute-Aware-Planning\Landing-Research-Followup-20261130\LF-R02-E01\diagnostics.py", line 88, in examine
+    assert np.array_equal(a["forecast"][fallback,0],a["forecast"][fallback,1],equal_nan=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

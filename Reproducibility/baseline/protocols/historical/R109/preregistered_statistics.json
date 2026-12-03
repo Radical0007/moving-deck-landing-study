@@ -1,0 +1,178 @@
+{
+  "claim": {
+    "primary_claim": "在固定0.225Hz失配条件下，首次合法下降后省略目标加速度前视，能够在两个不同的共同前段条件下分别产生材料性的完整降落收益，并伴随后续原生资格保持及复升差异。",
+    "co_primary_contrasts": [
+      {
+        "id": "P1",
+        "contrast": "CV minus CC",
+        "interpretation": "共同CA前段之后移除加速度前视的实际任务总效应。"
+      },
+      {
+        "id": "P2",
+        "contrast": "VV minus VC",
+        "interpretation": "共同CV前段之后保持不含加速度项，而不是重新引入该项的实际任务总效应。"
+      }
+    ],
+    "conjunction_required": true,
+    "secondary_claims": [
+      "后段作用是否伴随原生资格退出及复升损失。",
+      "后段作用是否受到前段策略影响。",
+      "名义条件下是否复现作用反号或前段依赖。",
+      "高频失配及恒速条件是否限制候选适用范围。"
+    ],
+    "not_confirmed_by_this_design": [
+      "真实运动频率对后段策略作用的独立因果效应。",
+      "退出和复升是唯一因果中介。",
+      "统一使用CV后段具有普适任务收益。",
+      "模型切换优于成熟鲁棒跟踪。",
+      "真实硬件或跨平台部署能力。"
+    ]
+  },
+  "statistics": {
+    "independent_unit": "基础身份。主要统计人口为16个低频基础身份。",
+    "identity_effect": {
+      "P1": "d_i=0.5*sum_over_EE_LL(Y_CV-Y_CC)",
+      "P2": "e_i=0.5*sum_over_EE_LL(Y_VV-Y_VC)"
+    },
+    "primary_effect_estimates": "分别计算16个身份的d_i与e_i等权平均。全部32个固定合同区块均进入分母。",
+    "materiality_rule": {
+      "P1_minimum_net_increment": 10,
+      "P1_denominator": 32,
+      "P1_minimum_percentage_points": 31.25,
+      "P2_minimum_net_increment": 7,
+      "P2_denominator": 32,
+      "P2_minimum_percentage_points": 21.875,
+      "rationale": "保留DEC123原主要30个百分点、反向20个百分点材料尺度，按本次整数分母向上取整，而不是根据R108观察结果重新降低通过门。"
+    },
+    "directional_inference": {
+      "test": "对P1和P2分别执行单侧精确身份级符号检验。",
+      "null": "在存在非零身份效应的条件下，正向身份概率不大于0.5。",
+      "alternative": "正向身份概率大于0.5。",
+      "tie_policy": "零效应身份不进入符号检验的有效n，但必须完整报告，且仍进入主要任务效应分母。",
+      "p_value": "sum_{k=n_positive}^{n_nonzero} binom(n_nonzero,k)/2^n_nonzero。",
+      "required_p_value_each": 0.05,
+      "minimum_nonzero_identities_each": 8,
+      "joint_claim_rule": "采用交并检验逻辑：P1和P2均通过各自方向检验，且均达到材料性门，才确认联合主张。若只有一个通过，不宣称联合确认成功。",
+      "assumption_boundary": "符号检验依赖基础身份独立及相应方向概率模型，不是基于方法随机分配的精确随机化检验，也不直接检验总体均值超过30%或20%。"
+    },
+    "uncertainty_reporting": {
+      "bootstrap_replicates": 20000,
+      "analysis_seed": 109125,
+      "resampling": "按完整基础身份配对重采样，保留该身份内全部合同及四臂。",
+      "required_intervals": [
+        "P1身份等权完整任务差的95%描述区间。",
+        "P2身份等权完整任务差的95%描述区间。",
+        "后段效应交互的95%描述区间。",
+        "共同观察窗退出差的95%描述区间。"
+      ],
+      "interpretation": "区间用于描述实际效果及不确定性，不将有限身份bootstrap区间冒称精确总体置信保证。"
+    },
+    "leave_one_identity_checks": {
+      "count": 16,
+      "rule": "分别删除一个完整低频身份，重新计算两项主要效应和共同窗口退出差。",
+      "purpose": "检查是否完全依赖单一基础身份，不据此删除任何正式样本。"
+    },
+    "secondary_strata_policy": "名义8身份、高频4身份、恒速2身份仅用于预定适用边界及反例分析。不能声称这些规模足以建立普适非劣效或跨频率统计交互证明。",
+    "multiplicity_boundary": "主要联合结论仅依赖P1/P2共同通过。其他分层、交互及机制分析明确标记为辅助或描述性，不根据多个结果选择最有利的论文主张。"
+  },
+  "mechanism": {
+    "binding": "完整继承DEC123的共同观察窗、真实监督事件及strict_post_stage_task_witness定义。",
+    "common_window": "同前段两臂首次实际消费后段算子开始，至较早的首次真实平台接触、竞争终止或2724tick。",
+    "required_actual_outputs": [
+      "共同前段及下降转移快照。",
+      "首次后段算子消费及实际命令分叉时钟。",
+      "原位置、不确定性、速度和年龄守卫分量。",
+      "首次及全部后续原生资格退出。",
+      "实际复升、等待、重新资格及再次下降。",
+      "参考高度及真实垂向状态。",
+      "实际合格接触、迟接触、无接触及完整任务。",
+      "原严重事件及全部反向结果。"
+    ],
+    "strict_witness": [
+      "同前段共同快照及唯一直接干预完整。",
+      "CV后段实际完成而CA后段实际失败。",
+      "真实不同应用命令发生在资格或监督分叉之前。",
+      "在双方均未接触的共同窗口内，CA后段出现额外退出而CV后段仍合法下降。",
+      "随后出现至少60tick非下降时间差或至少0.0625米参考进度差。",
+      "实际参考、真实垂向运动及原任务结果可独立复核。"
+    ],
+    "strict_witness_boundary": "该事件链支持后段预测总效应与监督变化的联系，但不能单独证明退出或复升是唯一中介。共同窗口的结束也受到实际接触时钟影响，不能将窗口计数直接作为无偏中介效应。"
+  },
+  "thresholds": {
+    "F0_SOURCE_AND_PREREGISTRATION": {
+      "condition": "新身份、完整名单、科学实现、原控制合同、统计方案和所有阈值均在第一次World初始化前冻结。实际正式入口及数字夹具通过。",
+      "failure_status": "BLOCKED_FORMAL_PHASE_CONFIRMATION_ADMISSION"
+    },
+    "F1_COMPLETE_FIXED_POPULATION": {
+      "condition": "240/240真实任务、60/60四元组、30个独立基础身份及全部独立评分完整。"
+    },
+    "F2_CAUSAL_AND_INFORMATION_INTEGRITY": {
+      "condition": "全部120对同前段前缀、真实切换、原预测公式、合法输入、原安全规则及原任务评分完整通过。"
+    },
+    "F3_ACTUAL_POST_STAGE_EXPOSURE": {
+      "conditions": [
+        "P1至少26/32个低频配对实际消费不同后段算子，覆盖至少13个基础身份。",
+        "P2至少26/32个低频配对实际消费不同后段算子，覆盖至少13个基础身份。",
+        "各对比至少10个低频基础身份存在实际不同消费目标及应用命令。",
+        "无触发及退化任务仍进入固定任务分母。"
+      ]
+    },
+    "F4_MATERIAL_CO_PRIMARY_TASK_EFFECT": {
+      "P1": [
+        "CV相对CC净增至少10/32。",
+        "毛恢复至少覆盖10个不同低频身份。",
+        "毛损失不超过3/32。"
+      ],
+      "P2": [
+        "VV相对VC净增至少7/32。",
+        "毛恢复至少覆盖7个不同低频身份。",
+        "毛损失不超过3/32。"
+      ],
+      "condition": "P1和P2分别通过，不允许通过合并对比补偿失败。"
+    },
+    "F5_IDENTITY_LEVEL_DIRECTIONAL_CONFIRMATION": {
+      "conditions": [
+        "P1和P2各至少8个非零独立身份效应。",
+        "两项单侧身份符号检验均p不超过0.05。",
+        "删除任一个完整低频身份后，两项平均任务效果仍为正。",
+        "原完整效应、全部零效应和反向身份完整报告。"
+      ],
+      "important_boundary": "F5通过不等于精确证明总体平均效果达到预设材料阈值。联合确认由F4的经验材料性和F5的方向证据共同约束。"
+    },
+    "F6_REPLICATED_SUPERVISOR_MECHANISM": {
+      "conditions": [
+        "CV相对CC共同窗退出减少至少10个低频区块，覆盖至少10个不同低频身份。",
+        "CV相对CC退出增加不超过3个区块。",
+        "CV/CC至少7个不同低频身份具有完整严格任务事件链。",
+        "VV/VC至少4个不同低频身份具有同方向严格任务事件链。",
+        "两个后段对比的实际共同窗退出总差均支持CV后段。",
+        "全部材料性任务收益与损失均核对后续监督及其他竞争解释。"
+      ],
+      "rationale": "按DEC123原机制门的身份覆盖和合同区块比例进行整数扩展，避免正式确认时任意降低机制要求。"
+    },
+    "F7_SAFETY_AND_NATIVE_PROTECTION": {
+      "hard_conditions": [
+        "原物理、合法信息及安全监督合同完整。",
+        "全部240条任务无严重安全事件。",
+        "恒速16条任务保持完整成功。",
+        "没有通过降低评分、放宽资格或改变接触期限获得收益。"
+      ],
+      "nominal_scope_guard": "名义CV相对CC的毛损失、净损失及VV相对VC的反向作用完整报告。任何名义损失均限制统一后段CV策略的主张，但不自动抹除低频条件下已经成立的因果效应。",
+      "higher_frequency_scope_guard": "高频是否仍全部失败、是否存在反向效果及全部接触证据完整保留。"
+    },
+    "F8_INDEPENDENT_EVIDENCE_AND_EXPORT": {
+      "condition": "全部独立评分、共同前缀、实际干预、事件链、统计、固定人口、原失败保存及真实资源完整，标准JSON实际写盘回读通过。"
+    },
+    "scope_gate_U": {
+      "name": "UNIFIED_POST_DESCENT_CV_STRATEGY_ADMISSION",
+      "required_for_low_frequency_mechanism_confirmation": false,
+      "conditions": [
+        "名义CV相对CC的16个固定区块没有毛任务损失。",
+        "高频CV相对CC没有毛任务损失。",
+        "所有低频正式确认门通过。"
+      ],
+      "interpretation": "即使U通过，也仅获得统一阶段策略的进一步研究准入，不建立统计非劣效。若U失败，则关闭统一阶段策略叙事，保留低频条件机制。"
+    },
+    "threshold_disclosure": "F4、F6的尺度继承DEC123材料性及覆盖比例；F5身份级方向推断和本次完整分层规模为新正式确认设计。所有阈值在新样本产生之前锁定，不根据R109结果调整。"
+  }
+}

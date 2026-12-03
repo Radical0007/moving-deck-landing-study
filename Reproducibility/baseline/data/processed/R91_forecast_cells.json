@@ -1,0 +1,1754 @@
+[
+  {
+    "base": 910201,
+    "schedule": "EE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.004007272343305903,
+      "MATCHED_STATE_CV_PREVIEW": 0.4248382321568855,
+      "MATCHED_STATE_CA_PREVIEW": 0.3953286884290781
+    }
+  },
+  {
+    "base": 910201,
+    "schedule": "EL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.0044959051191732526,
+      "MATCHED_STATE_CV_PREVIEW": 0.40264333423799836,
+      "MATCHED_STATE_CA_PREVIEW": 0.3421059355358617
+    }
+  },
+  {
+    "base": 910201,
+    "schedule": "LE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.009046472217289912,
+      "MATCHED_STATE_CV_PREVIEW": 0.41389380552887856,
+      "MATCHED_STATE_CA_PREVIEW": 0.37480466141507507
+    }
+  },
+  {
+    "base": 910201,
+    "schedule": "LL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.013628863620256053,
+      "MATCHED_STATE_CV_PREVIEW": 0.46151983342603525,
+      "MATCHED_STATE_CA_PREVIEW": 0.32092633040180146
+    }
+  },
+  {
+    "base": 910202,
+    "schedule": "EE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.00444262678372266,
+      "MATCHED_STATE_CV_PREVIEW": 1.524477031510869,
+      "MATCHED_STATE_CA_PREVIEW": 0.06542730153075368
+    }
+  },
+  {
+    "base": 910202,
+    "schedule": "EL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.009748375685234937,
+      "MATCHED_STATE_CV_PREVIEW": 0.9231729852322308,
+      "MATCHED_STATE_CA_PREVIEW": 0.3330951718314956
+    }
+  },
+  {
+    "base": 910202,
+    "schedule": "LE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.040849605609542976,
+      "MATCHED_STATE_CV_PREVIEW": 1.6583193196471453,
+      "MATCHED_STATE_CA_PREVIEW": 0.14588851258341404
+    }
+  },
+  {
+    "base": 910202,
+    "schedule": "LL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.0146034895533058,
+      "MATCHED_STATE_CV_PREVIEW": 0.8602784028621444,
+      "MATCHED_STATE_CA_PREVIEW": 0.2878238148644768
+    }
+  },
+  {
+    "base": 910203,
+    "schedule": "EE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.0045157833858072705,
+      "MATCHED_STATE_CV_PREVIEW": 1.0895337938374245,
+      "MATCHED_STATE_CA_PREVIEW": 0.11912777554105038
+    }
+  },
+  {
+    "base": 910203,
+    "schedule": "EL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.004260165605433418,
+      "MATCHED_STATE_CV_PREVIEW": 1.3575386872035289,
+      "MATCHED_STATE_CA_PREVIEW": 0.10470750829982886
+    }
+  },
+  {
+    "base": 910203,
+    "schedule": "LE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.024443467698112887,
+      "MATCHED_STATE_CV_PREVIEW": 0.8588955596625569,
+      "MATCHED_STATE_CA_PREVIEW": 0.17706996389425494
+    }
+  },
+  {
+    "base": 910203,
+    "schedule": "LL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.004811803575717961,
+      "MATCHED_STATE_CV_PREVIEW": 1.425294885186541,
+      "MATCHED_STATE_CA_PREVIEW": 0.12382895721248557
+    }
+  },
+  {
+    "base": 910301,
+    "schedule": "EE",
+    "stratum": "LOWER",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.3499411772588044,
+      "MATCHED_STATE_CV_PREVIEW": 0.07190706373402601,
+      "MATCHED_STATE_CA_PREVIEW": 0.0966628896382689
+    }
+  },
+  {
+    "base": 910301,
+    "schedule": "EL",
+    "stratum": "LOWER",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.2901054115419704,
+      "MATCHED_STATE_CV_PREVIEW": 0.18993150876109904,
+      "MATCHED_STATE_CA_PREVIEW": 0.9205822281622272
+    }
+  },
+  {
+    "base": 910301,
+    "schedule": "LE",
+    "stratum": "LOWER",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.2521169975205159,
+      "MATCHED_STATE_CV_PREVIEW": 0.12647089285662602,
+      "MATCHED_STATE_CA_PREVIEW": 0.24501116234676676
+    }
+  },
+  {
+    "base": 910301,
+    "schedule": "LL",
+    "stratum": "LOWER",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.24352178724305013,
+      "MATCHED_STATE_CV_PREVIEW": 0.23062268868691108,
+      "MATCHED_STATE_CA_PREVIEW": 0.7765952648202815
+    }
+  },
+  {
+    "base": 910101,
+    "schedule": "EE",
+    "stratum": "CONSTANT",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.004320067752795655,
+      "MATCHED_STATE_CV_PREVIEW": 0.006157918282937838,
+      "MATCHED_STATE_CA_PREVIEW": 0.006462110091516007
+    }
+  },
+  {
+    "base": 910101,
+    "schedule": "EL",
+    "stratum": "CONSTANT",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.009054179982235252,
+      "MATCHED_STATE_CV_PREVIEW": 0.01265929783172489,
+      "MATCHED_STATE_CA_PREVIEW": 0.010625511434485486
+    }
+  },
+  {
+    "base": 910101,
+    "schedule": "LE",
+    "stratum": "CONSTANT",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.027693999532116865,
+      "MATCHED_STATE_CV_PREVIEW": 0.04416783083095472,
+      "MATCHED_STATE_CA_PREVIEW": 0.04563072990049162
+    }
+  },
+  {
+    "base": 910101,
+    "schedule": "LL",
+    "stratum": "CONSTANT",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.006533513742018337,
+      "MATCHED_STATE_CV_PREVIEW": 0.00935145866111004,
+      "MATCHED_STATE_CA_PREVIEW": 0.007338467015928866
+    }
+  },
+  {
+    "base": 910204,
+    "schedule": "EE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.006785173030993136,
+      "MATCHED_STATE_CV_PREVIEW": 1.0807888023480243,
+      "MATCHED_STATE_CA_PREVIEW": 0.3111268088131011
+    }
+  },
+  {
+    "base": 910204,
+    "schedule": "EL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.004583357078837122,
+      "MATCHED_STATE_CV_PREVIEW": 0.21988378194844885,
+      "MATCHED_STATE_CA_PREVIEW": 0.4204948998793354
+    }
+  },
+  {
+    "base": 910204,
+    "schedule": "LE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.014929302792963336,
+      "MATCHED_STATE_CV_PREVIEW": 0.8231416872180667,
+      "MATCHED_STATE_CA_PREVIEW": 0.18296077194387492
+    }
+  },
+  {
+    "base": 910204,
+    "schedule": "LL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.018333379207566863,
+      "MATCHED_STATE_CV_PREVIEW": 0.24738701708834318,
+      "MATCHED_STATE_CA_PREVIEW": 0.3550899153422258
+    }
+  },
+  {
+    "base": 910205,
+    "schedule": "EE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.0068072369394530565,
+      "MATCHED_STATE_CV_PREVIEW": 0.6017522345417055,
+      "MATCHED_STATE_CA_PREVIEW": 0.3983901599122123
+    }
+  },
+  {
+    "base": 910205,
+    "schedule": "EL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.008819818384729873,
+      "MATCHED_STATE_CV_PREVIEW": 0.3367217158774348,
+      "MATCHED_STATE_CA_PREVIEW": 0.4196373740784705
+    }
+  },
+  {
+    "base": 910205,
+    "schedule": "LE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.009594410458673335,
+      "MATCHED_STATE_CV_PREVIEW": 0.5672346874484608,
+      "MATCHED_STATE_CA_PREVIEW": 0.35228756644732406
+    }
+  },
+  {
+    "base": 910205,
+    "schedule": "LL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.02573184991219381,
+      "MATCHED_STATE_CV_PREVIEW": 0.4135282015996776,
+      "MATCHED_STATE_CA_PREVIEW": 0.39187821581916654
+    }
+  },
+  {
+    "base": 910206,
+    "schedule": "EE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.009935204534794288,
+      "MATCHED_STATE_CV_PREVIEW": 0.7000792590664066,
+      "MATCHED_STATE_CA_PREVIEW": 0.2763987463040612
+    }
+  },
+  {
+    "base": 910206,
+    "schedule": "EL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.0071202446107064875,
+      "MATCHED_STATE_CV_PREVIEW": 0.16973571219756708,
+      "MATCHED_STATE_CA_PREVIEW": 0.4640423109030088
+    }
+  },
+  {
+    "base": 910206,
+    "schedule": "LE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.008651943542166111,
+      "MATCHED_STATE_CV_PREVIEW": 0.8790819724959416,
+      "MATCHED_STATE_CA_PREVIEW": 0.42310335871934224
+    }
+  },
+  {
+    "base": 910206,
+    "schedule": "LL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.014003866053673831,
+      "MATCHED_STATE_CV_PREVIEW": 0.1496517551749854,
+      "MATCHED_STATE_CA_PREVIEW": 0.5266203727410548
+    }
+  },
+  {
+    "base": 910311,
+    "schedule": "EE",
+    "stratum": "HIGHER",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.17251332970181216,
+      "MATCHED_STATE_CV_PREVIEW": 0.5560861585433471,
+      "MATCHED_STATE_CA_PREVIEW": 0.9328669940700574
+    }
+  },
+  {
+    "base": 910311,
+    "schedule": "EL",
+    "stratum": "HIGHER",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.16376319673999581,
+      "MATCHED_STATE_CV_PREVIEW": 1.0557887606288157,
+      "MATCHED_STATE_CA_PREVIEW": 0.3711756831287947
+    }
+  },
+  {
+    "base": 910311,
+    "schedule": "LE",
+    "stratum": "HIGHER",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.15780109479547155,
+      "MATCHED_STATE_CV_PREVIEW": 0.5801000808331582,
+      "MATCHED_STATE_CA_PREVIEW": 0.8522567748832246
+    }
+  },
+  {
+    "base": 910311,
+    "schedule": "LL",
+    "stratum": "HIGHER",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.07334019232920043,
+      "MATCHED_STATE_CV_PREVIEW": 0.529763362178686,
+      "MATCHED_STATE_CA_PREVIEW": 0.5605028198090979
+    }
+  },
+  {
+    "base": 910102,
+    "schedule": "EE",
+    "stratum": "CONSTANT",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.0071047766275952095,
+      "MATCHED_STATE_CV_PREVIEW": 0.007736986005616179,
+      "MATCHED_STATE_CA_PREVIEW": 0.00766030227172076
+    }
+  },
+  {
+    "base": 910102,
+    "schedule": "EL",
+    "stratum": "CONSTANT",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.0013988886828693921,
+      "MATCHED_STATE_CV_PREVIEW": 0.002652116583119234,
+      "MATCHED_STATE_CA_PREVIEW": 0.0016247388491968816
+    }
+  },
+  {
+    "base": 910102,
+    "schedule": "LE",
+    "stratum": "CONSTANT",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.008726983240569825,
+      "MATCHED_STATE_CV_PREVIEW": 0.014769965030379341,
+      "MATCHED_STATE_CA_PREVIEW": 0.011351462176502736
+    }
+  },
+  {
+    "base": 910102,
+    "schedule": "LL",
+    "stratum": "CONSTANT",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.0029275722741637536,
+      "MATCHED_STATE_CV_PREVIEW": 0.005399055345559473,
+      "MATCHED_STATE_CA_PREVIEW": 0.003702771554684538
+    }
+  },
+  {
+    "base": 910207,
+    "schedule": "EE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.0033987037527034437,
+      "MATCHED_STATE_CV_PREVIEW": 0.49207722267913057,
+      "MATCHED_STATE_CA_PREVIEW": 0.4006534331780107
+    }
+  },
+  {
+    "base": 910207,
+    "schedule": "EL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.002171904072440802,
+      "MATCHED_STATE_CV_PREVIEW": 0.3246439452021746,
+      "MATCHED_STATE_CA_PREVIEW": 0.3640353829079118
+    }
+  },
+  {
+    "base": 910207,
+    "schedule": "LE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.014733233445085885,
+      "MATCHED_STATE_CV_PREVIEW": 0.6787928063946677,
+      "MATCHED_STATE_CA_PREVIEW": 0.5621771196574776
+    }
+  },
+  {
+    "base": 910207,
+    "schedule": "LL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.00348015901927123,
+      "MATCHED_STATE_CV_PREVIEW": 0.29874806420689715,
+      "MATCHED_STATE_CA_PREVIEW": 0.38986152148121145
+    }
+  },
+  {
+    "base": 910208,
+    "schedule": "EE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.0021299517150454124,
+      "MATCHED_STATE_CV_PREVIEW": 0.32415895748376683,
+      "MATCHED_STATE_CA_PREVIEW": 0.5024038418995507
+    }
+  },
+  {
+    "base": 910208,
+    "schedule": "EL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.0033372177616106725,
+      "MATCHED_STATE_CV_PREVIEW": 0.4837424159048257,
+      "MATCHED_STATE_CA_PREVIEW": 0.31705598344470337
+    }
+  },
+  {
+    "base": 910208,
+    "schedule": "LE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.02281770714641072,
+      "MATCHED_STATE_CV_PREVIEW": 0.38483054964709934,
+      "MATCHED_STATE_CA_PREVIEW": 0.6794438345609285
+    }
+  },
+  {
+    "base": 910208,
+    "schedule": "LL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.0038372513404236483,
+      "MATCHED_STATE_CV_PREVIEW": 0.44877566765239585,
+      "MATCHED_STATE_CA_PREVIEW": 0.319069764769334
+    }
+  },
+  {
+    "base": 910209,
+    "schedule": "EE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.004989173670190892,
+      "MATCHED_STATE_CV_PREVIEW": 1.0396747777918671,
+      "MATCHED_STATE_CA_PREVIEW": 0.3584254914398619
+    }
+  },
+  {
+    "base": 910209,
+    "schedule": "EL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.004483718909219605,
+      "MATCHED_STATE_CV_PREVIEW": 0.23249280549265391,
+      "MATCHED_STATE_CA_PREVIEW": 0.48528738575382235
+    }
+  },
+  {
+    "base": 910209,
+    "schedule": "LE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.011111191845892932,
+      "MATCHED_STATE_CV_PREVIEW": 1.0380269332819774,
+      "MATCHED_STATE_CA_PREVIEW": 0.33958091838590865
+    }
+  },
+  {
+    "base": 910209,
+    "schedule": "LL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.013567338344795767,
+      "MATCHED_STATE_CV_PREVIEW": 0.2624431778605606,
+      "MATCHED_STATE_CA_PREVIEW": 0.46254645935071514
+    }
+  },
+  {
+    "base": 910302,
+    "schedule": "EE",
+    "stratum": "LOWER",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.45334713744369254,
+      "MATCHED_STATE_CV_PREVIEW": 0.23620547530981126,
+      "MATCHED_STATE_CA_PREVIEW": 1.1045402044119033
+    }
+  },
+  {
+    "base": 910302,
+    "schedule": "EL",
+    "stratum": "LOWER",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.8893044808546617,
+      "MATCHED_STATE_CV_PREVIEW": 0.1984816365605705,
+      "MATCHED_STATE_CA_PREVIEW": 0.6782338905082823
+    }
+  },
+  {
+    "base": 910302,
+    "schedule": "LE",
+    "stratum": "LOWER",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.3594478895060136,
+      "MATCHED_STATE_CV_PREVIEW": 0.29095773802335306,
+      "MATCHED_STATE_CA_PREVIEW": 0.9147452297289482
+    }
+  },
+  {
+    "base": 910302,
+    "schedule": "LL",
+    "stratum": "LOWER",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.861927261169105,
+      "MATCHED_STATE_CV_PREVIEW": 0.21570482636086463,
+      "MATCHED_STATE_CA_PREVIEW": 0.6302184919955964
+    }
+  },
+  {
+    "base": 910103,
+    "schedule": "EE",
+    "stratum": "CONSTANT",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.009577909321239817,
+      "MATCHED_STATE_CV_PREVIEW": 0.013350996885697037,
+      "MATCHED_STATE_CA_PREVIEW": 0.010846941587765259
+    }
+  },
+  {
+    "base": 910103,
+    "schedule": "EL",
+    "stratum": "CONSTANT",
+    "no_fork": true,
+    "loss180": {}
+  },
+  {
+    "base": 910103,
+    "schedule": "LE",
+    "stratum": "CONSTANT",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.007831462343280788,
+      "MATCHED_STATE_CV_PREVIEW": 0.012601597114116122,
+      "MATCHED_STATE_CA_PREVIEW": 0.009572418366047889
+    }
+  },
+  {
+    "base": 910103,
+    "schedule": "LL",
+    "stratum": "CONSTANT",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.007356313138995092,
+      "MATCHED_STATE_CV_PREVIEW": 0.01164095191840684,
+      "MATCHED_STATE_CA_PREVIEW": 0.012050248465979822
+    }
+  },
+  {
+    "base": 910210,
+    "schedule": "EE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.003730445687548203,
+      "MATCHED_STATE_CV_PREVIEW": 0.23396655546585052,
+      "MATCHED_STATE_CA_PREVIEW": 0.4419961895154957
+    }
+  },
+  {
+    "base": 910210,
+    "schedule": "EL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.004875451430663827,
+      "MATCHED_STATE_CV_PREVIEW": 0.5966455667464058,
+      "MATCHED_STATE_CA_PREVIEW": 0.2636636760687521
+    }
+  },
+  {
+    "base": 910210,
+    "schedule": "LE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.00830444396980417,
+      "MATCHED_STATE_CV_PREVIEW": 0.22556669794981607,
+      "MATCHED_STATE_CA_PREVIEW": 0.39925481713267363
+    }
+  },
+  {
+    "base": 910210,
+    "schedule": "LL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.016929184691778287,
+      "MATCHED_STATE_CV_PREVIEW": 0.4840928916435503,
+      "MATCHED_STATE_CA_PREVIEW": 0.3440320026353608
+    }
+  },
+  {
+    "base": 910211,
+    "schedule": "EE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.006957461314370143,
+      "MATCHED_STATE_CV_PREVIEW": 0.6342626942562783,
+      "MATCHED_STATE_CA_PREVIEW": 0.2871462606016466
+    }
+  },
+  {
+    "base": 910211,
+    "schedule": "EL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.0072393965553118516,
+      "MATCHED_STATE_CV_PREVIEW": 1.3352353937799395,
+      "MATCHED_STATE_CA_PREVIEW": 0.061562059087277486
+    }
+  },
+  {
+    "base": 910211,
+    "schedule": "LE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.007126104976371849,
+      "MATCHED_STATE_CV_PREVIEW": 0.6994466011202078,
+      "MATCHED_STATE_CA_PREVIEW": 0.27851237924818584
+    }
+  },
+  {
+    "base": 910211,
+    "schedule": "LL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.018533551786608937,
+      "MATCHED_STATE_CV_PREVIEW": 1.2983353656644112,
+      "MATCHED_STATE_CA_PREVIEW": 0.07747821228186237
+    }
+  },
+  {
+    "base": 910212,
+    "schedule": "EE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.0028981011022316404,
+      "MATCHED_STATE_CV_PREVIEW": 0.7302956721362053,
+      "MATCHED_STATE_CA_PREVIEW": 0.40869175833482707
+    }
+  },
+  {
+    "base": 910212,
+    "schedule": "EL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.007602110153298252,
+      "MATCHED_STATE_CV_PREVIEW": 0.2102550835605112,
+      "MATCHED_STATE_CA_PREVIEW": 0.5070930493427754
+    }
+  },
+  {
+    "base": 910212,
+    "schedule": "LE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.009346034143256592,
+      "MATCHED_STATE_CV_PREVIEW": 0.6563827980068968,
+      "MATCHED_STATE_CA_PREVIEW": 0.342955712297522
+    }
+  },
+  {
+    "base": 910212,
+    "schedule": "LL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.006371081258236168,
+      "MATCHED_STATE_CV_PREVIEW": 0.2623895349352352,
+      "MATCHED_STATE_CA_PREVIEW": 0.39842552698596295
+    }
+  },
+  {
+    "base": 910312,
+    "schedule": "EE",
+    "stratum": "HIGHER",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.14269268402768273,
+      "MATCHED_STATE_CV_PREVIEW": 0.6490419897351665,
+      "MATCHED_STATE_CA_PREVIEW": 0.5916297108575004
+    }
+  },
+  {
+    "base": 910312,
+    "schedule": "EL",
+    "stratum": "HIGHER",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.36903580756950244,
+      "MATCHED_STATE_CV_PREVIEW": 2.2524438703924954,
+      "MATCHED_STATE_CA_PREVIEW": 0.4336325395074994
+    }
+  },
+  {
+    "base": 910312,
+    "schedule": "LE",
+    "stratum": "HIGHER",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.10923368742945655,
+      "MATCHED_STATE_CV_PREVIEW": 0.5886694683499951,
+      "MATCHED_STATE_CA_PREVIEW": 0.6355120200402256
+    }
+  },
+  {
+    "base": 910312,
+    "schedule": "LL",
+    "stratum": "HIGHER",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.20128325416336376,
+      "MATCHED_STATE_CV_PREVIEW": 1.6972480822366842,
+      "MATCHED_STATE_CA_PREVIEW": 0.35157248961635595
+    }
+  },
+  {
+    "base": 910104,
+    "schedule": "EE",
+    "stratum": "CONSTANT",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.0020531365190381247,
+      "MATCHED_STATE_CV_PREVIEW": 0.002359854196990149,
+      "MATCHED_STATE_CA_PREVIEW": 0.0021242318041696405
+    }
+  },
+  {
+    "base": 910104,
+    "schedule": "EL",
+    "stratum": "CONSTANT",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.00929438915959633,
+      "MATCHED_STATE_CV_PREVIEW": 0.017621041322775272,
+      "MATCHED_STATE_CA_PREVIEW": 0.012944383183718412
+    }
+  },
+  {
+    "base": 910104,
+    "schedule": "LE",
+    "stratum": "CONSTANT",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.003204752470084893,
+      "MATCHED_STATE_CV_PREVIEW": 0.006933910534066559,
+      "MATCHED_STATE_CA_PREVIEW": 0.0042281803602173445
+    }
+  },
+  {
+    "base": 910104,
+    "schedule": "LL",
+    "stratum": "CONSTANT",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.007489023171030003,
+      "MATCHED_STATE_CV_PREVIEW": 0.014649508654918018,
+      "MATCHED_STATE_CA_PREVIEW": 0.0096114365746708
+    }
+  },
+  {
+    "base": 910213,
+    "schedule": "EE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.00312821186764791,
+      "MATCHED_STATE_CV_PREVIEW": 1.3652817589810307,
+      "MATCHED_STATE_CA_PREVIEW": 0.15707843918238573
+    }
+  },
+  {
+    "base": 910213,
+    "schedule": "EL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.0022611749292499013,
+      "MATCHED_STATE_CV_PREVIEW": 0.43202378547344256,
+      "MATCHED_STATE_CA_PREVIEW": 0.4329043725741855
+    }
+  },
+  {
+    "base": 910213,
+    "schedule": "LE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.015110016385970072,
+      "MATCHED_STATE_CV_PREVIEW": 1.3694447206207958,
+      "MATCHED_STATE_CA_PREVIEW": 0.15436328399202803
+    }
+  },
+  {
+    "base": 910213,
+    "schedule": "LL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.004717755337411813,
+      "MATCHED_STATE_CV_PREVIEW": 0.4696680449249187,
+      "MATCHED_STATE_CA_PREVIEW": 0.49792752546551633
+    }
+  },
+  {
+    "base": 910214,
+    "schedule": "EE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.007868721040287236,
+      "MATCHED_STATE_CV_PREVIEW": 0.7706502577254646,
+      "MATCHED_STATE_CA_PREVIEW": 0.3327815117953951
+    }
+  },
+  {
+    "base": 910214,
+    "schedule": "EL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.003684732570265346,
+      "MATCHED_STATE_CV_PREVIEW": 0.1856817098058818,
+      "MATCHED_STATE_CA_PREVIEW": 0.41460947308512136
+    }
+  },
+  {
+    "base": 910214,
+    "schedule": "LE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.007145983706495394,
+      "MATCHED_STATE_CV_PREVIEW": 0.728361416245952,
+      "MATCHED_STATE_CA_PREVIEW": 0.29653563640083913
+    }
+  },
+  {
+    "base": 910214,
+    "schedule": "LL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.020321209638670592,
+      "MATCHED_STATE_CV_PREVIEW": 0.21316109773491115,
+      "MATCHED_STATE_CA_PREVIEW": 0.4067659839226649
+    }
+  },
+  {
+    "base": 910215,
+    "schedule": "EE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.0018549199245146012,
+      "MATCHED_STATE_CV_PREVIEW": 0.37118339614138685,
+      "MATCHED_STATE_CA_PREVIEW": 0.34086547617304475
+    }
+  },
+  {
+    "base": 910215,
+    "schedule": "EL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.00298585746568353,
+      "MATCHED_STATE_CV_PREVIEW": 1.2508513931317142,
+      "MATCHED_STATE_CA_PREVIEW": 0.08047218445531847
+    }
+  },
+  {
+    "base": 910215,
+    "schedule": "LE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.019515657472602466,
+      "MATCHED_STATE_CV_PREVIEW": 0.6088395348434053,
+      "MATCHED_STATE_CA_PREVIEW": 0.21838919582502048
+    }
+  },
+  {
+    "base": 910215,
+    "schedule": "LL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.005272682325921957,
+      "MATCHED_STATE_CV_PREVIEW": 1.3994378062184332,
+      "MATCHED_STATE_CA_PREVIEW": 0.07049701605222865
+    }
+  },
+  {
+    "base": 910303,
+    "schedule": "EE",
+    "stratum": "LOWER",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.40291221347378875,
+      "MATCHED_STATE_CV_PREVIEW": 0.18255467886038265,
+      "MATCHED_STATE_CA_PREVIEW": 1.1158765322541082
+    }
+  },
+  {
+    "base": 910303,
+    "schedule": "EL",
+    "stratum": "LOWER",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.9915108680693682,
+      "MATCHED_STATE_CV_PREVIEW": 0.20825696062028215,
+      "MATCHED_STATE_CA_PREVIEW": 0.9291929612349296
+    }
+  },
+  {
+    "base": 910303,
+    "schedule": "LE",
+    "stratum": "LOWER",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.2947898145724742,
+      "MATCHED_STATE_CV_PREVIEW": 0.2729445869292432,
+      "MATCHED_STATE_CA_PREVIEW": 0.8725425562994855
+    }
+  },
+  {
+    "base": 910303,
+    "schedule": "LL",
+    "stratum": "LOWER",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.8290703243039338,
+      "MATCHED_STATE_CV_PREVIEW": 0.23681535477757532,
+      "MATCHED_STATE_CA_PREVIEW": 0.7174252830925705
+    }
+  },
+  {
+    "base": 910105,
+    "schedule": "EE",
+    "stratum": "CONSTANT",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.0048034113913198164,
+      "MATCHED_STATE_CV_PREVIEW": 0.00971267208156964,
+      "MATCHED_STATE_CA_PREVIEW": 0.007323690364213231
+    }
+  },
+  {
+    "base": 910105,
+    "schedule": "EL",
+    "stratum": "CONSTANT",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.006107673523683282,
+      "MATCHED_STATE_CV_PREVIEW": 0.006258892353873525,
+      "MATCHED_STATE_CA_PREVIEW": 0.007041238696734755
+    }
+  },
+  {
+    "base": 910105,
+    "schedule": "LE",
+    "stratum": "CONSTANT",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.0278708023065306,
+      "MATCHED_STATE_CV_PREVIEW": 0.05786046450020135,
+      "MATCHED_STATE_CA_PREVIEW": 0.05631407990838858
+    }
+  },
+  {
+    "base": 910105,
+    "schedule": "LL",
+    "stratum": "CONSTANT",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.01443718040634749,
+      "MATCHED_STATE_CV_PREVIEW": 0.020606354096020692,
+      "MATCHED_STATE_CA_PREVIEW": 0.019118101368350713
+    }
+  },
+  {
+    "base": 910216,
+    "schedule": "EE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.001925724911756648,
+      "MATCHED_STATE_CV_PREVIEW": 0.845155692150565,
+      "MATCHED_STATE_CA_PREVIEW": 0.2353639470156924
+    }
+  },
+  {
+    "base": 910216,
+    "schedule": "EL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.009500132552810363,
+      "MATCHED_STATE_CV_PREVIEW": 1.3970571506147311,
+      "MATCHED_STATE_CA_PREVIEW": 0.058887303185169486
+    }
+  },
+  {
+    "base": 910216,
+    "schedule": "LE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.0035453964291899,
+      "MATCHED_STATE_CV_PREVIEW": 0.843074504527274,
+      "MATCHED_STATE_CA_PREVIEW": 0.23272876378860424
+    }
+  },
+  {
+    "base": 910216,
+    "schedule": "LL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.013940486593518785,
+      "MATCHED_STATE_CV_PREVIEW": 1.4460412938197953,
+      "MATCHED_STATE_CA_PREVIEW": 0.06673830076893841
+    }
+  },
+  {
+    "base": 910217,
+    "schedule": "EE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.008230647489808035,
+      "MATCHED_STATE_CV_PREVIEW": 0.6762507441293374,
+      "MATCHED_STATE_CA_PREVIEW": 0.25100728305327397
+    }
+  },
+  {
+    "base": 910217,
+    "schedule": "EL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.0065602359770487555,
+      "MATCHED_STATE_CV_PREVIEW": 1.4397254960720827,
+      "MATCHED_STATE_CA_PREVIEW": 0.05175558034147429
+    }
+  },
+  {
+    "base": 910217,
+    "schedule": "LE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.008498549300677215,
+      "MATCHED_STATE_CV_PREVIEW": 0.7516192402495953,
+      "MATCHED_STATE_CA_PREVIEW": 0.21227891479728317
+    }
+  },
+  {
+    "base": 910217,
+    "schedule": "LL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.014555683466814538,
+      "MATCHED_STATE_CV_PREVIEW": 1.6659527782400236,
+      "MATCHED_STATE_CA_PREVIEW": 0.07324945551251008
+    }
+  },
+  {
+    "base": 910218,
+    "schedule": "EE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.0022533972596325783,
+      "MATCHED_STATE_CV_PREVIEW": 0.3678736951655268,
+      "MATCHED_STATE_CA_PREVIEW": 0.3534035628948192
+    }
+  },
+  {
+    "base": 910218,
+    "schedule": "EL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.008052482264858135,
+      "MATCHED_STATE_CV_PREVIEW": 1.3224829481935154,
+      "MATCHED_STATE_CA_PREVIEW": 0.08891923587647856
+    }
+  },
+  {
+    "base": 910218,
+    "schedule": "LE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.010618205549461184,
+      "MATCHED_STATE_CV_PREVIEW": 0.32208353498982256,
+      "MATCHED_STATE_CA_PREVIEW": 0.4421098476981986
+    }
+  },
+  {
+    "base": 910218,
+    "schedule": "LL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.008799716478782785,
+      "MATCHED_STATE_CV_PREVIEW": 1.2186355844125227,
+      "MATCHED_STATE_CA_PREVIEW": 0.09822661507361825
+    }
+  },
+  {
+    "base": 910313,
+    "schedule": "EE",
+    "stratum": "HIGHER",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.8347115063334729,
+      "MATCHED_STATE_CV_PREVIEW": 4.459933091462262,
+      "MATCHED_STATE_CA_PREVIEW": 1.2646577220855586
+    }
+  },
+  {
+    "base": 910313,
+    "schedule": "EL",
+    "stratum": "HIGHER",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.7791509335921456,
+      "MATCHED_STATE_CV_PREVIEW": 3.835978426029644,
+      "MATCHED_STATE_CA_PREVIEW": 1.7775299466431624
+    }
+  },
+  {
+    "base": 910313,
+    "schedule": "LE",
+    "stratum": "HIGHER",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.7758579153101062,
+      "MATCHED_STATE_CV_PREVIEW": 4.00778265623801,
+      "MATCHED_STATE_CA_PREVIEW": 1.1945587120662433
+    }
+  },
+  {
+    "base": 910313,
+    "schedule": "LL",
+    "stratum": "HIGHER",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 1.135660481233153,
+      "MATCHED_STATE_CV_PREVIEW": 4.704275840406519,
+      "MATCHED_STATE_CA_PREVIEW": 2.513611635885203
+    }
+  },
+  {
+    "base": 910106,
+    "schedule": "EE",
+    "stratum": "CONSTANT",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.0036900877103237337,
+      "MATCHED_STATE_CV_PREVIEW": 0.005715602833125892,
+      "MATCHED_STATE_CA_PREVIEW": 0.004053073371679349
+    }
+  },
+  {
+    "base": 910106,
+    "schedule": "EL",
+    "stratum": "CONSTANT",
+    "no_fork": true,
+    "loss180": {}
+  },
+  {
+    "base": 910106,
+    "schedule": "LE",
+    "stratum": "CONSTANT",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.02355412731660958,
+      "MATCHED_STATE_CV_PREVIEW": 0.040448930668069996,
+      "MATCHED_STATE_CA_PREVIEW": 0.04283416658621204
+    }
+  },
+  {
+    "base": 910106,
+    "schedule": "LL",
+    "stratum": "CONSTANT",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.01789022270356678,
+      "MATCHED_STATE_CV_PREVIEW": 0.020652031104922083,
+      "MATCHED_STATE_CA_PREVIEW": 0.020681100663936823
+    }
+  },
+  {
+    "base": 910219,
+    "schedule": "EE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.0028856523386864945,
+      "MATCHED_STATE_CV_PREVIEW": 0.6291566618092979,
+      "MATCHED_STATE_CA_PREVIEW": 0.3867701534589357
+    }
+  },
+  {
+    "base": 910219,
+    "schedule": "EL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.003115720113911445,
+      "MATCHED_STATE_CV_PREVIEW": 0.20402714500347993,
+      "MATCHED_STATE_CA_PREVIEW": 0.44863668332668294
+    }
+  },
+  {
+    "base": 910219,
+    "schedule": "LE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.019360979249889696,
+      "MATCHED_STATE_CV_PREVIEW": 0.6197235597693538,
+      "MATCHED_STATE_CA_PREVIEW": 0.3932172198129702
+    }
+  },
+  {
+    "base": 910219,
+    "schedule": "LL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.010633090468260857,
+      "MATCHED_STATE_CV_PREVIEW": 0.18053398417170485,
+      "MATCHED_STATE_CA_PREVIEW": 0.5265318528707995
+    }
+  },
+  {
+    "base": 910220,
+    "schedule": "EE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.01131796263941416,
+      "MATCHED_STATE_CV_PREVIEW": 0.9028089786206951,
+      "MATCHED_STATE_CA_PREVIEW": 0.24419019759680088
+    }
+  },
+  {
+    "base": 910220,
+    "schedule": "EL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.008690088234828038,
+      "MATCHED_STATE_CV_PREVIEW": 0.19202693644980628,
+      "MATCHED_STATE_CA_PREVIEW": 0.5200613368286552
+    }
+  },
+  {
+    "base": 910220,
+    "schedule": "LE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.018858538426542518,
+      "MATCHED_STATE_CV_PREVIEW": 0.911961976007933,
+      "MATCHED_STATE_CA_PREVIEW": 0.23260331450825758
+    }
+  },
+  {
+    "base": 910220,
+    "schedule": "LL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.010071245299564394,
+      "MATCHED_STATE_CV_PREVIEW": 0.1806720020254191,
+      "MATCHED_STATE_CA_PREVIEW": 0.44867614815908347
+    }
+  },
+  {
+    "base": 910221,
+    "schedule": "EE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.01239968493903402,
+      "MATCHED_STATE_CV_PREVIEW": 0.7812459355225609,
+      "MATCHED_STATE_CA_PREVIEW": 0.24471784740710228
+    }
+  },
+  {
+    "base": 910221,
+    "schedule": "EL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.01032943300406895,
+      "MATCHED_STATE_CV_PREVIEW": 0.20077620093841214,
+      "MATCHED_STATE_CA_PREVIEW": 0.4262827154755824
+    }
+  },
+  {
+    "base": 910221,
+    "schedule": "LE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.018105518437595555,
+      "MATCHED_STATE_CV_PREVIEW": 1.027141593771131,
+      "MATCHED_STATE_CA_PREVIEW": 0.36761813830644735
+    }
+  },
+  {
+    "base": 910221,
+    "schedule": "LL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.02063520891496519,
+      "MATCHED_STATE_CV_PREVIEW": 0.22273053688113287,
+      "MATCHED_STATE_CA_PREVIEW": 0.3807691435157474
+    }
+  },
+  {
+    "base": 910304,
+    "schedule": "EE",
+    "stratum": "LOWER",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.09840337304617683,
+      "MATCHED_STATE_CV_PREVIEW": 0.09314680753489066,
+      "MATCHED_STATE_CA_PREVIEW": 0.33316810272112357
+    }
+  },
+  {
+    "base": 910304,
+    "schedule": "EL",
+    "stratum": "LOWER",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.6906667807601968,
+      "MATCHED_STATE_CV_PREVIEW": 0.23930340216643234,
+      "MATCHED_STATE_CA_PREVIEW": 1.2638495614900687
+    }
+  },
+  {
+    "base": 910304,
+    "schedule": "LE",
+    "stratum": "LOWER",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.10426462169016086,
+      "MATCHED_STATE_CV_PREVIEW": 0.07670574450572443,
+      "MATCHED_STATE_CA_PREVIEW": 0.4442291924569188
+    }
+  },
+  {
+    "base": 910304,
+    "schedule": "LL",
+    "stratum": "LOWER",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.4513797272098764,
+      "MATCHED_STATE_CV_PREVIEW": 0.3214039877703558,
+      "MATCHED_STATE_CA_PREVIEW": 0.853231500428691
+    }
+  },
+  {
+    "base": 910107,
+    "schedule": "EE",
+    "stratum": "CONSTANT",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.0029368446721787607,
+      "MATCHED_STATE_CV_PREVIEW": 0.006041998722948609,
+      "MATCHED_STATE_CA_PREVIEW": 0.005337966054038017
+    }
+  },
+  {
+    "base": 910107,
+    "schedule": "EL",
+    "stratum": "CONSTANT",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.0031885564129178223,
+      "MATCHED_STATE_CV_PREVIEW": 0.005356558417863613,
+      "MATCHED_STATE_CA_PREVIEW": 0.004752829343106657
+    }
+  },
+  {
+    "base": 910107,
+    "schedule": "LE",
+    "stratum": "CONSTANT",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.018818704484584732,
+      "MATCHED_STATE_CV_PREVIEW": 0.04387621126847305,
+      "MATCHED_STATE_CA_PREVIEW": 0.04345926246737004
+    }
+  },
+  {
+    "base": 910107,
+    "schedule": "LL",
+    "stratum": "CONSTANT",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.006476810260508545,
+      "MATCHED_STATE_CV_PREVIEW": 0.011585142854256075,
+      "MATCHED_STATE_CA_PREVIEW": 0.010129522711445859
+    }
+  },
+  {
+    "base": 910222,
+    "schedule": "EE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.007033209971444352,
+      "MATCHED_STATE_CV_PREVIEW": 1.5673302004371263,
+      "MATCHED_STATE_CA_PREVIEW": 0.07472224685847442
+    }
+  },
+  {
+    "base": 910222,
+    "schedule": "EL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.0016049342207659387,
+      "MATCHED_STATE_CV_PREVIEW": 1.4285474743843418,
+      "MATCHED_STATE_CA_PREVIEW": 0.19375999650406248
+    }
+  },
+  {
+    "base": 910222,
+    "schedule": "LE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.009321699666216746,
+      "MATCHED_STATE_CV_PREVIEW": 1.303412147993766,
+      "MATCHED_STATE_CA_PREVIEW": 0.09840249018042456
+    }
+  },
+  {
+    "base": 910222,
+    "schedule": "LL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.022663446545256007,
+      "MATCHED_STATE_CV_PREVIEW": 1.1515184865766137,
+      "MATCHED_STATE_CA_PREVIEW": 0.11546197107477063
+    }
+  },
+  {
+    "base": 910223,
+    "schedule": "EE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.006820981050933917,
+      "MATCHED_STATE_CV_PREVIEW": 1.4677806925845938,
+      "MATCHED_STATE_CA_PREVIEW": 0.2469940922561407
+    }
+  },
+  {
+    "base": 910223,
+    "schedule": "EL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.007967882674083295,
+      "MATCHED_STATE_CV_PREVIEW": 0.3706475951419266,
+      "MATCHED_STATE_CA_PREVIEW": 0.455203648026504
+    }
+  },
+  {
+    "base": 910223,
+    "schedule": "LE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.019239750681651388,
+      "MATCHED_STATE_CV_PREVIEW": 1.669471131042027,
+      "MATCHED_STATE_CA_PREVIEW": 0.3371096366892649
+    }
+  },
+  {
+    "base": 910223,
+    "schedule": "LL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.018398003144342957,
+      "MATCHED_STATE_CV_PREVIEW": 0.37992221870666687,
+      "MATCHED_STATE_CA_PREVIEW": 0.39807481189383154
+    }
+  },
+  {
+    "base": 910224,
+    "schedule": "EE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.007076266223756301,
+      "MATCHED_STATE_CV_PREVIEW": 1.5511903580841901,
+      "MATCHED_STATE_CA_PREVIEW": 0.17932895147508024
+    }
+  },
+  {
+    "base": 910224,
+    "schedule": "EL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.004828996206296931,
+      "MATCHED_STATE_CV_PREVIEW": 0.5049166473354979,
+      "MATCHED_STATE_CA_PREVIEW": 0.47366755779359543
+    }
+  },
+  {
+    "base": 910224,
+    "schedule": "LE",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.015286256436772703,
+      "MATCHED_STATE_CV_PREVIEW": 1.6526847798302358,
+      "MATCHED_STATE_CA_PREVIEW": 0.22167791682588117
+    }
+  },
+  {
+    "base": 910224,
+    "schedule": "LL",
+    "stratum": "NOMINAL",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.008691639118643438,
+      "MATCHED_STATE_CV_PREVIEW": 0.5131701549259199,
+      "MATCHED_STATE_CA_PREVIEW": 0.4911241069912029
+    }
+  },
+  {
+    "base": 910314,
+    "schedule": "EE",
+    "stratum": "HIGHER",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.1189217555922505,
+      "MATCHED_STATE_CV_PREVIEW": 0.5405094553212,
+      "MATCHED_STATE_CA_PREVIEW": 0.6043739661704433
+    }
+  },
+  {
+    "base": 910314,
+    "schedule": "EL",
+    "stratum": "HIGHER",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.36804325549496625,
+      "MATCHED_STATE_CV_PREVIEW": 2.131406005610404,
+      "MATCHED_STATE_CA_PREVIEW": 0.418411121201405
+    }
+  },
+  {
+    "base": 910314,
+    "schedule": "LE",
+    "stratum": "HIGHER",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.17351147934947142,
+      "MATCHED_STATE_CV_PREVIEW": 0.7608815605823712,
+      "MATCHED_STATE_CA_PREVIEW": 0.5407462651403216
+    }
+  },
+  {
+    "base": 910314,
+    "schedule": "LL",
+    "stratum": "HIGHER",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.2547064896493298,
+      "MATCHED_STATE_CV_PREVIEW": 1.7685204937719001,
+      "MATCHED_STATE_CA_PREVIEW": 0.3651812764703204
+    }
+  },
+  {
+    "base": 910108,
+    "schedule": "EE",
+    "stratum": "CONSTANT",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.0023492413150494485,
+      "MATCHED_STATE_CV_PREVIEW": 0.0036183578798547065,
+      "MATCHED_STATE_CA_PREVIEW": 0.0027602072529740933
+    }
+  },
+  {
+    "base": 910108,
+    "schedule": "EL",
+    "stratum": "CONSTANT",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.0062767037007196,
+      "MATCHED_STATE_CV_PREVIEW": 0.011707624802235663,
+      "MATCHED_STATE_CA_PREVIEW": 0.008008511832252386
+    }
+  },
+  {
+    "base": 910108,
+    "schedule": "LE",
+    "stratum": "CONSTANT",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.01207742618141631,
+      "MATCHED_STATE_CV_PREVIEW": 0.023079870663772515,
+      "MATCHED_STATE_CA_PREVIEW": 0.02045878837132007
+    }
+  },
+  {
+    "base": 910108,
+    "schedule": "LL",
+    "stratum": "CONSTANT",
+    "no_fork": false,
+    "loss180": {
+      "HARMONIC_PREVIEW": 0.007746963812570062,
+      "MATCHED_STATE_CV_PREVIEW": 0.015434621069539713,
+      "MATCHED_STATE_CA_PREVIEW": 0.010074034910176213
+    }
+  }
+]

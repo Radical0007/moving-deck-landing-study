@@ -1,0 +1,85 @@
+{
+  "DOI": "10.3390/drones8060232",
+  "title": [
+    "A Robust Strategy for UAV Autonomous Landing on a Moving Platform under Partial Observability"
+  ],
+  "author": [
+    {
+      "given": "Godwyll",
+      "family": "Aikins",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Department of Mechanical and Civil Engineering, Florida Institute of Technology, Melbourne, FL 32901, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Sagar",
+      "family": "Jagtap",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Mechanical and Civil Engineering, Florida Institute of Technology, Melbourne, FL 32901, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-6230-2432",
+      "authenticated-orcid": false,
+      "given": "Kim-Doang",
+      "family": "Nguyen",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Mechanical and Civil Engineering, Florida Institute of Technology, Melbourne, FL 32901, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2024,
+        5,
+        30
+      ]
+    ]
+  },
+  "published": {
+    "date-parts": [
+      [
+        2024,
+        5,
+        30
+      ]
+    ]
+  },
+  "container-title": [
+    "Drones"
+  ],
+  "volume": "8",
+  "issue": "6",
+  "page": "232",
+  "article-number": null,
+  "publisher": "MDPI AG",
+  "URL": "https://doi.org/10.3390/drones8060232"
+}

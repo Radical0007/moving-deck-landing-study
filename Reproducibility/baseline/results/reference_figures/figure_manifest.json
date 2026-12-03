@@ -1,0 +1,29 @@
+{
+  "source": "recomputed archive metrics and fixed published traces",
+  "figures": {
+    "figure1_task_design.png": {
+      "bytes": 317762,
+      "sha256": "b16686d910f1dc5dd57f74c8f34e869b28bfedb670d2ed21af0e58cbe9d86ef9"
+    },
+    "figure1_task_design.svg": {
+      "bytes": 24308,
+      "sha256": "82f547a44eb3b55b96aab4eec4688bf960f512052cbdac3aaa330ccb3b7daaad"
+    },
+    "figure2_motion_interaction.png": {
+      "bytes": 147119,
+      "sha256": "31db407293e09edd23163b086e879762fbce0891aff0ec73e5a5583de936581a"
+    },
+    "figure2_motion_interaction.svg": {
+      "bytes": 40751,
+      "sha256": "4f77f360e016bf4e282fa11c7792e7fea5031ea5804318b01dcec60fd22ccd18"
+    },
+    "figure3_repair_persistence.png": {
+      "bytes": 297374,
+      "sha256": "9aa53ec6d5c9604d04693c95337893d13842387809c79c8fd5e1add026a3d4a5"
+    },
+    "figure3_repair_persistence.svg": {
+      "bytes": 89648,
+      "sha256": "923c44362e6a9753471de0e54e28c78d9e0832909c0be252357636b5e5730229"
+    }
+  }
+}

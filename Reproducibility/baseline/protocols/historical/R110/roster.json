@@ -1,0 +1,477 @@
+{
+  "namespace": "DISCOVERY_M04/R110/E01/MOTION_INTERACTION_DEVELOPMENT/v1",
+  "rows": [
+    {
+      "id": "R110-110201",
+      "fixed_seed": 110201,
+      "index": 110201,
+      "role": "prospective_development",
+      "motion": "NONUNIFORM",
+      "frequency": 0.25,
+      "seeds": {
+        "identity": 3551635620422720044,
+        "phase": 17707386057164839635,
+        "noise": 10067807506427829892,
+        "initial_y": 8328629993445030113,
+        "replay": 11739633602146630475
+      }
+    },
+    {
+      "id": "R110-110202",
+      "fixed_seed": 110202,
+      "index": 110202,
+      "role": "prospective_development",
+      "motion": "NONUNIFORM",
+      "frequency": 0.25,
+      "seeds": {
+        "identity": 1539946508793191442,
+        "phase": 14238337838353662615,
+        "noise": 1703040365842605675,
+        "initial_y": 1474813674933664006,
+        "replay": 565311055725027525
+      }
+    },
+    {
+      "id": "R110-110203",
+      "fixed_seed": 110203,
+      "index": 110203,
+      "role": "prospective_development",
+      "motion": "NONUNIFORM",
+      "frequency": 0.25,
+      "seeds": {
+        "identity": 15048867805220089632,
+        "phase": 7160269612012006657,
+        "noise": 16707925426920821708,
+        "initial_y": 3984636180310504772,
+        "replay": 12005401755750753324
+      }
+    },
+    {
+      "id": "R110-110204",
+      "fixed_seed": 110204,
+      "index": 110204,
+      "role": "prospective_development",
+      "motion": "NONUNIFORM",
+      "frequency": 0.25,
+      "seeds": {
+        "identity": 13261303311303119034,
+        "phase": 16921777420095850289,
+        "noise": 16586984740210095023,
+        "initial_y": 110502657562408568,
+        "replay": 16812303255863192376
+      }
+    },
+    {
+      "id": "R110-110205",
+      "fixed_seed": 110205,
+      "index": 110205,
+      "role": "prospective_development",
+      "motion": "NONUNIFORM",
+      "frequency": 0.25,
+      "seeds": {
+        "identity": 10453644639701987004,
+        "phase": 8078424183734365056,
+        "noise": 13184535276721900205,
+        "initial_y": 5751612736191256470,
+        "replay": 14453892853385378785
+      }
+    },
+    {
+      "id": "R110-110206",
+      "fixed_seed": 110206,
+      "index": 110206,
+      "role": "prospective_development",
+      "motion": "NONUNIFORM",
+      "frequency": 0.25,
+      "seeds": {
+        "identity": 11364809025300135846,
+        "phase": 18351430131410562762,
+        "noise": 10577623937179511872,
+        "initial_y": 3346348831386940413,
+        "replay": 13246812179007092120
+      }
+    },
+    {
+      "id": "R110-110207",
+      "fixed_seed": 110207,
+      "index": 110207,
+      "role": "prospective_development",
+      "motion": "NONUNIFORM",
+      "frequency": 0.25,
+      "seeds": {
+        "identity": 18378566049541698099,
+        "phase": 5876701512110078002,
+        "noise": 4425738861888687595,
+        "initial_y": 3022551357737104702,
+        "replay": 3206627996512948463
+      }
+    },
+    {
+      "id": "R110-110208",
+      "fixed_seed": 110208,
+      "index": 110208,
+      "role": "prospective_development",
+      "motion": "NONUNIFORM",
+      "frequency": 0.25,
+      "seeds": {
+        "identity": 2769188241671349833,
+        "phase": 10627464343738329745,
+        "noise": 6517097855414926330,
+        "initial_y": 3229056790634100365,
+        "replay": 14302751179465759266
+      }
+    },
+    {
+      "id": "R110-110209",
+      "fixed_seed": 110209,
+      "index": 110209,
+      "role": "prospective_development",
+      "motion": "NONUNIFORM",
+      "frequency": 0.25,
+      "seeds": {
+        "identity": 6997136260725396601,
+        "phase": 7763407406743880379,
+        "noise": 10824161141059345776,
+        "initial_y": 14271319430671509664,
+        "replay": 10614657161403034834
+      }
+    },
+    {
+      "id": "R110-110210",
+      "fixed_seed": 110210,
+      "index": 110210,
+      "role": "prospective_development",
+      "motion": "NONUNIFORM",
+      "frequency": 0.25,
+      "seeds": {
+        "identity": 5593279343060862499,
+        "phase": 10325134610507040505,
+        "noise": 16973322457767309338,
+        "initial_y": 4231671834453536971,
+        "replay": 7330707543185823740
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "base": 110201,
+      "contract": "EE",
+      "methods": [
+        "NC",
+        "NV",
+        "LC",
+        "LV"
+      ],
+      "tags": {
+        "NC": "R110_110201_EE_NC",
+        "NV": "R110_110201_EE_NV",
+        "LC": "R110_110201_EE_LC",
+        "LV": "R110_110201_EE_LV"
+      }
+    },
+    {
+      "base": 110201,
+      "contract": "LL",
+      "methods": [
+        "NV",
+        "LC",
+        "LV",
+        "NC"
+      ],
+      "tags": {
+        "NV": "R110_110201_LL_NV",
+        "LC": "R110_110201_LL_LC",
+        "LV": "R110_110201_LL_LV",
+        "NC": "R110_110201_LL_NC"
+      }
+    },
+    {
+      "base": 110202,
+      "contract": "EE",
+      "methods": [
+        "LC",
+        "LV",
+        "NC",
+        "NV"
+      ],
+      "tags": {
+        "LC": "R110_110202_EE_LC",
+        "LV": "R110_110202_EE_LV",
+        "NC": "R110_110202_EE_NC",
+        "NV": "R110_110202_EE_NV"
+      }
+    },
+    {
+      "base": 110202,
+      "contract": "LL",
+      "methods": [
+        "LV",
+        "NC",
+        "NV",
+        "LC"
+      ],
+      "tags": {
+        "LV": "R110_110202_LL_LV",
+        "NC": "R110_110202_LL_NC",
+        "NV": "R110_110202_LL_NV",
+        "LC": "R110_110202_LL_LC"
+      }
+    },
+    {
+      "base": 110203,
+      "contract": "EE",
+      "methods": [
+        "NC",
+        "NV",
+        "LC",
+        "LV"
+      ],
+      "tags": {
+        "NC": "R110_110203_EE_NC",
+        "NV": "R110_110203_EE_NV",
+        "LC": "R110_110203_EE_LC",
+        "LV": "R110_110203_EE_LV"
+      }
+    },
+    {
+      "base": 110203,
+      "contract": "LL",
+      "methods": [
+        "NV",
+        "LC",
+        "LV",
+        "NC"
+      ],
+      "tags": {
+        "NV": "R110_110203_LL_NV",
+        "LC": "R110_110203_LL_LC",
+        "LV": "R110_110203_LL_LV",
+        "NC": "R110_110203_LL_NC"
+      }
+    },
+    {
+      "base": 110204,
+      "contract": "EE",
+      "methods": [
+        "LC",
+        "LV",
+        "NC",
+        "NV"
+      ],
+      "tags": {
+        "LC": "R110_110204_EE_LC",
+        "LV": "R110_110204_EE_LV",
+        "NC": "R110_110204_EE_NC",
+        "NV": "R110_110204_EE_NV"
+      }
+    },
+    {
+      "base": 110204,
+      "contract": "LL",
+      "methods": [
+        "LV",
+        "NC",
+        "NV",
+        "LC"
+      ],
+      "tags": {
+        "LV": "R110_110204_LL_LV",
+        "NC": "R110_110204_LL_NC",
+        "NV": "R110_110204_LL_NV",
+        "LC": "R110_110204_LL_LC"
+      }
+    },
+    {
+      "base": 110205,
+      "contract": "EE",
+      "methods": [
+        "NC",
+        "NV",
+        "LC",
+        "LV"
+      ],
+      "tags": {
+        "NC": "R110_110205_EE_NC",
+        "NV": "R110_110205_EE_NV",
+        "LC": "R110_110205_EE_LC",
+        "LV": "R110_110205_EE_LV"
+      }
+    },
+    {
+      "base": 110205,
+      "contract": "LL",
+      "methods": [
+        "NV",
+        "LC",
+        "LV",
+        "NC"
+      ],
+      "tags": {
+        "NV": "R110_110205_LL_NV",
+        "LC": "R110_110205_LL_LC",
+        "LV": "R110_110205_LL_LV",
+        "NC": "R110_110205_LL_NC"
+      }
+    },
+    {
+      "base": 110206,
+      "contract": "EE",
+      "methods": [
+        "LC",
+        "LV",
+        "NC",
+        "NV"
+      ],
+      "tags": {
+        "LC": "R110_110206_EE_LC",
+        "LV": "R110_110206_EE_LV",
+        "NC": "R110_110206_EE_NC",
+        "NV": "R110_110206_EE_NV"
+      }
+    },
+    {
+      "base": 110206,
+      "contract": "LL",
+      "methods": [
+        "LV",
+        "NC",
+        "NV",
+        "LC"
+      ],
+      "tags": {
+        "LV": "R110_110206_LL_LV",
+        "NC": "R110_110206_LL_NC",
+        "NV": "R110_110206_LL_NV",
+        "LC": "R110_110206_LL_LC"
+      }
+    },
+    {
+      "base": 110207,
+      "contract": "EE",
+      "methods": [
+        "NC",
+        "NV",
+        "LC",
+        "LV"
+      ],
+      "tags": {
+        "NC": "R110_110207_EE_NC",
+        "NV": "R110_110207_EE_NV",
+        "LC": "R110_110207_EE_LC",
+        "LV": "R110_110207_EE_LV"
+      }
+    },
+    {
+      "base": 110207,
+      "contract": "LL",
+      "methods": [
+        "NV",
+        "LC",
+        "LV",
+        "NC"
+      ],
+      "tags": {
+        "NV": "R110_110207_LL_NV",
+        "LC": "R110_110207_LL_LC",
+        "LV": "R110_110207_LL_LV",
+        "NC": "R110_110207_LL_NC"
+      }
+    },
+    {
+      "base": 110208,
+      "contract": "EE",
+      "methods": [
+        "LC",
+        "LV",
+        "NC",
+        "NV"
+      ],
+      "tags": {
+        "LC": "R110_110208_EE_LC",
+        "LV": "R110_110208_EE_LV",
+        "NC": "R110_110208_EE_NC",
+        "NV": "R110_110208_EE_NV"
+      }
+    },
+    {
+      "base": 110208,
+      "contract": "LL",
+      "methods": [
+        "LV",
+        "NC",
+        "NV",
+        "LC"
+      ],
+      "tags": {
+        "LV": "R110_110208_LL_LV",
+        "NC": "R110_110208_LL_NC",
+        "NV": "R110_110208_LL_NV",
+        "LC": "R110_110208_LL_LC"
+      }
+    },
+    {
+      "base": 110209,
+      "contract": "EE",
+      "methods": [
+        "NC",
+        "NV",
+        "LC",
+        "LV"
+      ],
+      "tags": {
+        "NC": "R110_110209_EE_NC",
+        "NV": "R110_110209_EE_NV",
+        "LC": "R110_110209_EE_LC",
+        "LV": "R110_110209_EE_LV"
+      }
+    },
+    {
+      "base": 110209,
+      "contract": "LL",
+      "methods": [
+        "NV",
+        "LC",
+        "LV",
+        "NC"
+      ],
+      "tags": {
+        "NV": "R110_110209_LL_NV",
+        "LC": "R110_110209_LL_LC",
+        "LV": "R110_110209_LL_LV",
+        "NC": "R110_110209_LL_NC"
+      }
+    },
+    {
+      "base": 110210,
+      "contract": "EE",
+      "methods": [
+        "LC",
+        "LV",
+        "NC",
+        "NV"
+      ],
+      "tags": {
+        "LC": "R110_110210_EE_LC",
+        "LV": "R110_110210_EE_LV",
+        "NC": "R110_110210_EE_NC",
+        "NV": "R110_110210_EE_NV"
+      }
+    },
+    {
+      "base": 110210,
+      "contract": "LL",
+      "methods": [
+        "LV",
+        "NC",
+        "NV",
+        "LC"
+      ],
+      "tags": {
+        "LV": "R110_110210_LL_LV",
+        "NC": "R110_110210_LL_NC",
+        "NV": "R110_110210_LL_NV",
+        "LC": "R110_110210_LL_LC"
+      }
+    }
+  ]
+}

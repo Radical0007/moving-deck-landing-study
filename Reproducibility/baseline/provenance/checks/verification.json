@@ -1,0 +1,259 @@
+{
+  "status": "PASS",
+  "source_integrity": {
+    "exact_copies": 69,
+    "adapted_sources": 4
+  },
+  "archive_metrics_match": true,
+  "roster_counts": {
+    "R88": 144,
+    "R91": 480,
+    "R108": 80,
+    "R109": 240,
+    "R110": 80,
+    "R111": 120
+  },
+  "bundled_scores": [
+    {
+      "case_id": "R88-880202_FULL_PRE_FIXED_EARLY_HISTORY_EXCLUSION_POST_LE",
+      "round": "R88",
+      "raw_sha256": "0d20db769d2eef09119bf0052c8ac995430a427ea15059e594cd808a4f196ba7",
+      "score": {
+        "success": false,
+        "contact_tick": null,
+        "stable_ticks": 0,
+        "completion_tick": null,
+        "severe": {
+          "ground": false,
+          "impact": false,
+          "tilt": false,
+          "numerical": false
+        },
+        "qualifying_contact": false,
+        "failure": "F2"
+      }
+    },
+    {
+      "case_id": "R88-880202_FULL_HISTORY_SUSTAINED_LE",
+      "round": "R88",
+      "raw_sha256": "dc372553759602f8f8a44fa12407fd9b239eacbd65789b0bbe243c619e2ea4c2",
+      "score": {
+        "success": false,
+        "contact_tick": 2757,
+        "stable_ticks": 87,
+        "completion_tick": null,
+        "severe": {
+          "ground": false,
+          "impact": false,
+          "tilt": false,
+          "numerical": false
+        },
+        "qualifying_contact": true,
+        "failure": "F5"
+      }
+    },
+    {
+      "case_id": "R91-910203_MATCHED_STATE_CA_PREVIEW_LE",
+      "round": "R91",
+      "raw_sha256": "ff5e20d03ef63a78d636f2088750a5cb330324da3d8018944582d3e9fcdc83d4",
+      "score": {
+        "success": false,
+        "contact_tick": 2856,
+        "stable_ticks": 0,
+        "completion_tick": null,
+        "severe": {
+          "ground": false,
+          "impact": false,
+          "tilt": false,
+          "numerical": false
+        },
+        "qualifying_contact": true,
+        "failure": "F5"
+      }
+    },
+    {
+      "case_id": "R91-910203_HARMONIC_PREVIEW_LE",
+      "round": "R91",
+      "raw_sha256": "c560b2ef3a1366904370fa23aa8defbd7c832340d1c1a87bbeff061ab46b8873",
+      "score": {
+        "success": true,
+        "contact_tick": 2615,
+        "stable_ticks": 229,
+        "completion_tick": 2771,
+        "severe": {
+          "ground": false,
+          "impact": false,
+          "tilt": false,
+          "numerical": false
+        },
+        "qualifying_contact": true,
+        "failure": null
+      }
+    },
+    {
+      "case_id": "R111_111204_EE_LC",
+      "round": "R111",
+      "raw_sha256": "da218b1aa8aa7b7fa4ed7c70a5ecb735ac3ac3b6c162b92ed05c62d88ba1ef35",
+      "score": {
+        "success": false,
+        "contact_tick": null,
+        "stable_ticks": 0,
+        "completion_tick": null,
+        "severe": {
+          "ground": false,
+          "impact": false,
+          "tilt": false,
+          "numerical": false
+        },
+        "qualifying_contact": false,
+        "failure": "F2"
+      }
+    },
+    {
+      "case_id": "R111_111204_EE_LV",
+      "round": "R111",
+      "raw_sha256": "179c87f979e32c9723259b119eee224e92f36fecb73b0b0ba21c03a12006f4c9",
+      "score": {
+        "success": true,
+        "contact_tick": 2694,
+        "stable_ticks": 150,
+        "completion_tick": 2850,
+        "severe": {
+          "ground": false,
+          "impact": false,
+          "tilt": false,
+          "numerical": false
+        },
+        "qualifying_contact": true,
+        "failure": null
+      }
+    },
+    {
+      "case_id": "R111_111204_EE_LK",
+      "round": "R111",
+      "raw_sha256": "9a808fdfd882f499f9c60779c87c403324d81192dca12661c612a2ce9ee26992",
+      "score": {
+        "success": false,
+        "contact_tick": null,
+        "stable_ticks": 0,
+        "completion_tick": null,
+        "severe": {
+          "ground": false,
+          "impact": false,
+          "tilt": false,
+          "numerical": false
+        },
+        "qualifying_contact": false,
+        "failure": "F2"
+      }
+    },
+    {
+      "case_id": "R111_111204_LL_LC",
+      "round": "R111",
+      "raw_sha256": "29eaaef4815ef51e9a57ec46d87087ce9d024cdb1c152c9779ef1a02b8e79466",
+      "score": {
+        "success": false,
+        "contact_tick": null,
+        "stable_ticks": 0,
+        "completion_tick": null,
+        "severe": {
+          "ground": false,
+          "impact": false,
+          "tilt": false,
+          "numerical": false
+        },
+        "qualifying_contact": false,
+        "failure": "F2"
+      }
+    },
+    {
+      "case_id": "R111_111204_LL_LV",
+      "round": "R111",
+      "raw_sha256": "a109be93f70f91956f215a54e6911a421e808bab0ed695e51436d157825264d5",
+      "score": {
+        "success": true,
+        "contact_tick": 2696,
+        "stable_ticks": 148,
+        "completion_tick": 2852,
+        "severe": {
+          "ground": false,
+          "impact": false,
+          "tilt": false,
+          "numerical": false
+        },
+        "qualifying_contact": true,
+        "failure": null
+      }
+    },
+    {
+      "case_id": "R111_111204_LL_LK",
+      "round": "R111",
+      "raw_sha256": "7b32b4d2325f087236e8ee15bc133b58f548e4c23e5cefe0428f2c63e8cf472e",
+      "score": {
+        "success": true,
+        "contact_tick": 2697,
+        "stable_ticks": 147,
+        "completion_tick": 2853,
+        "severe": {
+          "ground": false,
+          "impact": false,
+          "tilt": false,
+          "numerical": false
+        },
+        "qualifying_contact": true,
+        "failure": null
+      }
+    }
+  ],
+  "two_saved_R111_forks": {
+    "state_and_command_prefix": {
+      "EE": {
+        "LC": {
+          "last_common_state_tick": 1960,
+          "contact_tick": null,
+          "complete": false
+        },
+        "LV": {
+          "last_common_state_tick": 1960,
+          "contact_tick": 2694,
+          "complete": true
+        },
+        "LK": {
+          "last_common_state_tick": 1960,
+          "contact_tick": null,
+          "complete": false
+        }
+      },
+      "LL": {
+        "LC": {
+          "last_common_state_tick": 2120,
+          "contact_tick": null,
+          "complete": false
+        },
+        "LV": {
+          "last_common_state_tick": 2120,
+          "contact_tick": 2696,
+          "complete": true
+        },
+        "LK": {
+          "last_common_state_tick": 2120,
+          "contact_tick": 2697,
+          "complete": true
+        }
+      }
+    },
+    "forecast_rows_matching": {
+      "LC": 84,
+      "LV": 66,
+      "LK": 75
+    },
+    "coefficients": "existing saved fits",
+    "new_fits": 0
+  },
+  "historical_archive_check": null,
+  "simulation_worlds_created": 0,
+  "solver_calls": 0,
+  "optimizer_updates": 0,
+  "measured_wall_seconds": 0.19459580001421273,
+  "measured_process_CPU_seconds": 0.171875
+}

@@ -1,0 +1,56 @@
+{
+  "verified": true,
+  "checks": {
+    "11_12": {
+      "newly_complete": 45,
+      "by_contract": {
+        "EE": 6,
+        "LL": 5
+      },
+      "by_contact_band": {
+        "qualified_before_or_at_lower_deadline": 35,
+        "first_contact_in_added_time": 10
+      },
+      "signed": {
+        "NC": 16,
+        "LC": -13,
+        "LV": 12,
+        "NV": -4
+      }
+    },
+    "12_13": {
+      "newly_complete": 41,
+      "by_contract": {
+        "LL": 3,
+        "EE": 0
+      },
+      "by_contact_band": {
+        "qualified_before_or_at_lower_deadline": 29,
+        "first_contact_in_added_time": 12
+      },
+      "signed": {
+        "NC": 12,
+        "NV": -9,
+        "LC": -10,
+        "LV": 10
+      }
+    }
+  },
+  "completion_lags": {
+    "156": 110
+  },
+  "output_sha256": {
+    "metrics.json": "8991096256c3b2d270963ca985603205d3dfe3f8909ff86bdd1402e10d458d5b",
+    "resource_receipt.json": "6885d4ceb2010aebfcbb0d89008c05cc1e839bd98d01b7d0584248d1504505c7",
+    "input_cases.json": "5a6f42a4371c075ac7a2c6a9e628817b3970379c5a4fc153f39915c158ffc0c7",
+    "prefix_pairs.jsonl": "fa238537a6759b23725edfee6c7b95f101ba208087db6d4fa4684f22d8830f43",
+    "triangular_scores.json": "437c55768c58b28f321de6770a94b4e3cf4219bef90c50e7b0b337f355bed183",
+    "individual_contributions.json": "055514f9f28d30e165acf62b5e2983869a55cf194db7f6bc1835beecf52027c2",
+    "interaction_by_tick.csv": "db2d31d98544ce4570a99b5a283deff29d384b71b3eb4f4afa875131eb03a59c",
+    "long_trajectory_clocks.json": "aaa77a2a8d31cea3d971e8a238847b636f9f726922e7475713f9ea22aec238e8",
+    "scenarios.json": "78ed1e01f1b053ca961c26618116ea02de8994f5ec8e634178da2512c3ff7b1e",
+    "zero_at_11.json": "dcefb40e1c7d0547a374ab99e040f6e6ed49326b12d8e435b84a542cc8715182"
+  },
+  "UTC": "2026-11-30T04:53:49.534415+00:00",
+  "process_cpu_seconds": 0.046875
+}
