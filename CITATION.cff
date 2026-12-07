@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the accompanying paper when using this study's code or data."
 title: "Forecast Accuracy, Reference-Channel Sensitivity, and Endpoint Divergence in Moving-Deck Quadrotor Landing under Intermittent Observations"
 type: software
+license: MIT
 abstract: "Code, tables and figures for 2,744 simulated flights across 178 independent moving-deck landing scenarios."
 authors:
   - family-names: Jiang

@@ -1,8 +1,6 @@
 # Moving-deck landing under intermittent observations
 
-Code and data for *Forecast Accuracy, Reference-Channel Sensitivity, and Endpoint Divergence in Moving-Deck Quadrotor Landing under Intermittent Observations*.
-
-Yi Jiang, Boling Wang and Yanan Luo. For correspondence about this study, contact [Boling Wang](mailto:wbling@ncist.edu.cn).
+I’m Yi Jiang, the first author of *Forecast Accuracy, Reference-Channel Sensitivity, and Endpoint Divergence in Moving-Deck Quadrotor Landing under Intermittent Observations*. I co-authored this study with Boling Wang and Yanan Luo and maintain this repository so readers can inspect and reproduce our results. Boling Wang is the corresponding author. [Contact Boling Wang](mailto:wbling@ncist.edu.cn)
 
 [Supplement (PDF)](Supplement/Supplement.pdf) · [Guide to figures and tables](figures/README.md) · [Raw trajectories](https://github.com/Radical0007/moving-deck-landing-study/releases/tag/data-v1) · [Citation](CITATION.cff)
 
@@ -58,4 +56,8 @@ To rebuild the [supplement](Supplement/Supplement.tex), run `--stage typeset` wi
 
 The [baseline package](Reproducibility/baseline) preserves the historical and extension experiments and their original documentation, which covers 2,424 flights. The [follow-up protocol](Reproducibility/evidence/followup/protocol.json), [failed diagnostic](Reproducibility/evidence/followup/LF-R02-E01/incident.md) and [channel audit](Reproducibility/evidence/followup/channel-audit/report.md) document the later experiments. The original Chinese reports include paths from the study workstation. Use the [raw-trajectory instructions](#recalculate-from-raw-trajectories) to rerun the analysis. To check the registered follow-up inputs from the repository root, run `& $studyPython .\Reproducibility\reproduce.py --stage sources`.
 
-Third-party components carry their [original licenses](Reproducibility/baseline/provenance/SOURCES_AND_LICENSES.md). The authors have not assigned a public reuse license to their original code or data.
+## License
+
+I release the original reproduction code under the MIT License and the original research data under Creative Commons Attribution 4.0 International. The data license covers the supplementary CSV tables and all four `data-v1` trajectory archives. [MIT License](LICENSE) · [Data license and attribution](LICENSE-DATA.md)
+
+These terms cover the original study code and data supplied in the historical baseline. The packaged baseline notice records the terms at the time of that review. Third-party components retain their original licenses. [Third-party sources and licenses](Reproducibility/baseline/provenance/SOURCES_AND_LICENSES.md)
